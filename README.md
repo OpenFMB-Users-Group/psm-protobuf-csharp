@@ -6,9 +6,8 @@ This repository contains the [C#](https://docs.microsoft.com/en-us/dotnet/csharp
 
 Add an 'openfmb' folder inside of your project, and copy the OpenFMB C# Platform Specific *.cs files into it.
 
-You'll also need to pull a couple of Nuget packages; an MQTT client like [MQTTNet](https://www.nuget.org/packages/MQTTnet/) and [Google Protocol Buffers](https://www.nuget.org/packages/Google.Protobuf/)
+You'll also need to pull the [Google Protocol Buffers](https://www.nuget.org/packages/Google.Protobuf/) Nuget package.
     
-
 
 ## Using
 
@@ -16,152 +15,48 @@ Add the folowing namespaces:
 
 ```c++
 using Google.Protobuf;
-using MQTTnet;
-using MQTTnet.Client;
-using MQTTnet.Client.Options;
 using openfmb.commonmodule;
 using openfmb.metermodule;
-//TODO: other OpenFMB modules here
+//TODO: other OpenFMB modules here as needed
 ```
 
-Connecting to the MQTT Broker and setting some event handlers via anonymous methods:
+Deserializing pubsub payload into an OpenFMB Profile instance:
 
 ```c++
-private async void mqttBrokerConnect(String brokerURL, int port)
+private MeterReadingProfile deserializeMeterReadingProfile(byte[] payload)
 {
-    if (!isConnected)
-    {
-        var factory = new MqttFactory();
-        this.mqttClient = factory.CreateMqttClient();
-        var options = new MqttClientOptionsBuilder()
-            .WithTcpServer(brokerURL, port)
-            //.WithCredentials("foo", "bar")
-            //.WithTls()
-            .WithCleanSession()
-            .Build();
-
-        mqttClient.UseDisconnectedHandler(async e =>
-        {
-            writeMessage("DISCONNECTED FROM SERVER");
-            await Task.Delay(TimeSpan.FromSeconds(5));
-
-            try
-            {
-                await mqttClient.ConnectAsync(options);
-            }
-            catch
-            {
-                writeMessage("RECONNECTING FAILED!");
-            }
-        });
-
-        mqttClient.UseConnectedHandler(e =>
-        {
-            writeMessage(String.Format("Connected to broker"));
-        });
-        mqttClient.UseDisconnectedHandler(e =>
-        {
-            writeMessage(String.Format("Disonnected from broker"));
-        });
-
-        mqttClient.UseApplicationMessageReceivedHandler(e =>
-        {
-            parseTopic(e.ApplicationMessage.Topic, e.ApplicationMessage.Payload);
-        });
-
-        await mqttClient.ConnectAsync(options);
-    }
+    return MeterReadingProfile.Parser.ParseFrom(payload);
 }
-
-//Deserializing MQTT payload into an OpenFMB Profile instance
-private void parseTopic(String topic, byte[] payload)
-{
-    String[] topicSplit = topic.Split('/');
-    String topicPrefix = (topicSplit.Length > 2) ? topicSplit[0] + "/" + topicSplit[1] : topic;
-
-    switch (topicPrefix)
-    {
-        case @"openfmb/metermodule":
-            MeterReadingProfile p = MeterReadingProfile.Parser.ParseFrom(payload);
-           //TODO: do something with recieved and deserialized OpenFMB profile!
-            break;
-
-             //TODO: other OpenFMB topics
-
-        default:
-            return;
-    } 
-}
-
 ```
 
-Publishing an OpenFMB profile:
+Creating & serializing an OpenFMB profile instance:
 
 ```c++
-//Randomize some values
-private void publishRandomMeterReadingProfile()
+private MeterReadingProfile getMeterReadingProfile()
 {
-    Random rand = new Random();
-
     MeterReadingProfile profile = new MeterReadingProfile();
     profile.Meter = new Meter();
     profile.Meter.ConductingEquipment = new ConductingEquipment();
     profile.Meter.ConductingEquipment.NamedObject = new NamedObject();
-    profile.Meter.ConductingEquipment.NamedObject.Name = "C121" + rand.Next(99999).ToString(); //meternumber
+    profile.Meter.ConductingEquipment.NamedObject.Name = "name";
     profile.Meter.ConductingEquipment.MRID = Guid.NewGuid().ToString();
     profile.MeterReading = new MeterReading();
     profile.MeterReading.ConductingEquipmentTerminalReading = new ConductingEquipmentTerminalReading();
     profile.MeterReading.ConductingEquipmentTerminalReading.Terminal = new Terminal();
     profile.MeterReading.ConductingEquipmentTerminalReading.Terminal.Phases = new Optional_PhaseCodeKind();
-            
-    //Pick random phase
-    Array vals = Enum.GetValues(typeof(PhaseCodeKind));
-    profile.MeterReading.ConductingEquipmentTerminalReading.Terminal.Phases.Value = (PhaseCodeKind)vals.GetValue(rand.Next(vals.Length));
-
-    //  PhaseMMTN 
+    profile.MeterReading.ConductingEquipmentTerminalReading.Terminal.Phases.Value = PhaseCodeKind.AN;
     profile.MeterReading.PhaseMMTN = new PhaseMMTN();
     profile.MeterReading.PhaseMMTN.PhsA = new ReadingMMTN();
     profile.MeterReading.PhaseMMTN.PhsA.DmdWh = new BCR();
     //profile.MeterReading.PhaseMMTN.PhsA.DmdVAh
     //profile.MeterReading.PhaseMMTN.PhsA.DmdVArh
-    profile.MeterReading.PhaseMMTN.PhsA.DmdWh.ActVal = (long)rand.Next(99999);
+    profile.MeterReading.PhaseMMTN.PhsA.DmdWh.ActVal = (long)123.45;
     profile.MeterReading.PhaseMMTN.PhsA.DmdWh.T = new Timestamp();
     profile.MeterReading.PhaseMMTN.PhsA.DmdWh.T.Seconds = (ulong)(DateTime.Now - new DateTime(1970, 1, 1)).TotalSeconds;
-    //profile.MeterReading.PhaseMMTN.PhsA.DmdWh.Units.Value = UnitSymbolKind.Wh;
-    //profile.MeterReading.PhaseMMTN.PhsA.DmdWh.Q.DetailQual.....
-    //profile.MeterReading.PhaseMMTN.PhsA.SupVAh
-    //profile.MeterReading.PhaseMMTN.PhsA.SupVArh
-    //profile.MeterReading.PhaseMMTN.PhsA.SupWh
-    //profile.MeterReading.PhaseMMTN.PhsA.TotVAh
-    //profile.MeterReading.PhaseMMTN.PhsA.TotVArh
-    //profile.MeterReading.PhaseMMTN.PhsA.TotWh.ActVal = 2000;
-
-    //  ReadingMMTR 
-    //TODO: ctors
-    //profile.MeterReading.ReadingMMTR.DmdVAh
-    //profile.MeterReading.ReadingMMTR.DmdVArh
-    //profile.MeterReading.ReadingMMTR.DmdWh
-    //profile.MeterReading.ReadingMMTR.LogicalNode ??
-    //profile.MeterReading.ReadingMMTR.SupVAh
-    //profile.MeterReading.ReadingMMTR.SupVArh
-    //profile.MeterReading.ReadingMMTR.SupWh
-
-    //  ReadingMMXU
-    //TODO: ctors
-    //profile.MeterReading.ReadingMMXU.A.PhsA.....
-    //profile.MeterReading.ReadingMMXU.W.Net
-    //profile.MeterReading.ReadingMMXU.Hz.Mag.F = 60;
-    //profile.MeterReading.ReadingMMXU.PF.PhsA.CVal.Mag.F
-    //profile.MeterReading.ReadingMMXU.W.....
-
-    this.publishOpenFMBProfile(profile);
+    return profile;
 }
 
-/// <summary>
-/// Encodes the profile object into a protobuf string, 
-/// then publishes it to the topic "\openfmb\MeterReadingProfile\[MRID]"
-/// </summary>
-private void publishOpenFMBProfile(MeterReadingProfile profile)
+private byte[] serializeProfile(MeterReadingProfile profile)
 {
     byte[] payload = null;
 
@@ -171,19 +66,10 @@ private void publishOpenFMBProfile(MeterReadingProfile profile)
         payload = stream.ToArray();
     }
 
-    String topic = String.Format(@"openfmb/metermodule/MeterReadingProfile/{0}", profile.Meter.ConductingEquipment.MRID);
-    publishMqttMessage(topic, payload);
+    return payload;
 }
 
-private void publishMqttMessage(String topic, byte[] payload)
-{
-    var message = new MqttApplicationMessageBuilder()
-        .WithTopic(topic)
-        .WithPayload(payload)
-        .Build();
 
-    this.mqttClient.PublishAsync(message);
-}
 ```
 
 
