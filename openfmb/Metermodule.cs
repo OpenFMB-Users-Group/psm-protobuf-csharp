@@ -31,21 +31,20 @@ namespace openfmb.metermodule {
             "bWVudFRlcm1pbmFsUmVhZGluZ0IEgLUYARIqCglwaGFzZU1NVE4YAiABKAsy",
             "Fy5jb21tb25tb2R1bGUuUGhhc2VNTVROEi4KC3JlYWRpbmdNTVRSGAMgASgL",
             "MhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVRSEi4KC3JlYWRpbmdNTVhVGAQg",
-            "ASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVIvIBChNNZXRlclJlYWRp",
+            "ASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVIsgBChNNZXRlclJlYWRp",
             "bmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1v",
-            "bm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgL",
-            "MhEuY29tbW9ubW9kdWxlLklFREIIiLUYAZC1GAESLAoFbWV0ZXIYAyABKAsy",
-            "Ey5jb21tb25tb2R1bGUuTWV0ZXJCCIi1GAGQtRgBEjkKDG1ldGVyUmVhZGlu",
-            "ZxgEIAEoCzIZLm1ldGVybW9kdWxlLk1ldGVyUmVhZGluZ0IIiLUYAZC1GAE6",
-            "BMDzGAFCfgoTb3BlbmZtYi5tZXRlcm1vZHVsZVABWk9naXRsYWIuY29tL29w",
-            "ZW5mbWIvcHNtL29wcy9wcm90b2J1Zi9nby1vcGVuZm1iLW9wcy1wcm90b2J1",
-            "Zi9vcGVuZm1iL21ldGVybW9kdWxlqgITb3BlbmZtYi5tZXRlcm1vZHVsZWIG",
-            "cHJvdG8z"));
+            "bm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1GAESLAoFbWV0ZXIYAiAB",
+            "KAsyEy5jb21tb25tb2R1bGUuTWV0ZXJCCIi1GAGQtRgBEjkKDG1ldGVyUmVh",
+            "ZGluZxgDIAEoCzIZLm1ldGVybW9kdWxlLk1ldGVyUmVhZGluZ0IIiLUYAZC1",
+            "GAE6BMDzGAFCgQEKE29wZW5mbWIubWV0ZXJtb2R1bGVQAVpSZ2l0bGFiLmNv",
+            "bS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMtcHJv",
+            "dG9idWYvdjIvb3BlbmZtYi9tZXRlcm1vZHVsZaoCE29wZW5mbWIubWV0ZXJt",
+            "b2R1bGViBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReading), global::openfmb.metermodule.MeterReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReadingProfile), global::openfmb.metermodule.MeterReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Ied", "Meter", "MeterReading" }, null, null, null)
+          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReading), global::openfmb.metermodule.MeterReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReadingProfile), global::openfmb.metermodule.MeterReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Meter", "MeterReading" }, null, null, null, null)
           }));
     }
     #endregion
@@ -55,7 +54,11 @@ namespace openfmb.metermodule {
   /// <summary>
   /// Resource reading value
   /// </summary>
-  public sealed partial class MeterReading : pb::IMessage<MeterReading> {
+  public sealed partial class MeterReading : pb::IMessage<MeterReading>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<MeterReading> _parser = new pb::MessageParser<MeterReading>(() => new MeterReading());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -188,6 +191,9 @@ namespace openfmb.metermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipmentTerminalReading_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipmentTerminalReading);
@@ -207,7 +213,33 @@ namespace openfmb.metermodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipmentTerminalReading_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipmentTerminalReading);
+      }
+      if (phaseMMTN_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PhaseMMTN);
+      }
+      if (readingMMTR_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ReadingMMTR);
+      }
+      if (readingMMXU_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ReadingMMXU);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -264,6 +296,9 @@ namespace openfmb.metermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -300,14 +335,61 @@ namespace openfmb.metermodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipmentTerminalReading_ == null) {
+              ConductingEquipmentTerminalReading = new global::openfmb.commonmodule.ConductingEquipmentTerminalReading();
+            }
+            input.ReadMessage(ConductingEquipmentTerminalReading);
+            break;
+          }
+          case 18: {
+            if (phaseMMTN_ == null) {
+              PhaseMMTN = new global::openfmb.commonmodule.PhaseMMTN();
+            }
+            input.ReadMessage(PhaseMMTN);
+            break;
+          }
+          case 26: {
+            if (readingMMTR_ == null) {
+              ReadingMMTR = new global::openfmb.commonmodule.ReadingMMTR();
+            }
+            input.ReadMessage(ReadingMMTR);
+            break;
+          }
+          case 34: {
+            if (readingMMXU_ == null) {
+              ReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(ReadingMMXU);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Resource reading profile
   /// </summary>
-  public sealed partial class MeterReadingProfile : pb::IMessage<MeterReadingProfile> {
+  public sealed partial class MeterReadingProfile : pb::IMessage<MeterReadingProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<MeterReadingProfile> _parser = new pb::MessageParser<MeterReadingProfile>(() => new MeterReadingProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -333,7 +415,6 @@ namespace openfmb.metermodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public MeterReadingProfile(MeterReadingProfile other) : this() {
       readingMessageInfo_ = other.readingMessageInfo_ != null ? other.readingMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       meter_ = other.meter_ != null ? other.meter_.Clone() : null;
       meterReading_ = other.meterReading_ != null ? other.meterReading_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -358,22 +439,8 @@ namespace openfmb.metermodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "meter" field.</summary>
-    public const int MeterFieldNumber = 3;
+    public const int MeterFieldNumber = 2;
     private global::openfmb.commonmodule.Meter meter_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -387,7 +454,7 @@ namespace openfmb.metermodule {
     }
 
     /// <summary>Field number for the "meterReading" field.</summary>
-    public const int MeterReadingFieldNumber = 4;
+    public const int MeterReadingFieldNumber = 3;
     private global::openfmb.metermodule.MeterReading meterReading_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -414,7 +481,6 @@ namespace openfmb.metermodule {
         return true;
       }
       if (!object.Equals(ReadingMessageInfo, other.ReadingMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(Meter, other.Meter)) return false;
       if (!object.Equals(MeterReading, other.MeterReading)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -424,7 +490,6 @@ namespace openfmb.metermodule {
     public override int GetHashCode() {
       int hash = 1;
       if (readingMessageInfo_ != null) hash ^= ReadingMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (meter_ != null) hash ^= Meter.GetHashCode();
       if (meterReading_ != null) hash ^= MeterReading.GetHashCode();
       if (_unknownFields != null) {
@@ -440,35 +505,53 @@ namespace openfmb.metermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (readingMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ReadingMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (meter_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(Meter);
       }
       if (meterReading_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(MeterReading);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (readingMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ReadingMessageInfo);
+      }
+      if (meter_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Meter);
+      }
+      if (meterReading_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(MeterReading);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (readingMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (meter_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Meter);
@@ -493,12 +576,6 @@ namespace openfmb.metermodule {
         }
         ReadingMessageInfo.MergeFrom(other.ReadingMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.meter_ != null) {
         if (meter_ == null) {
           Meter = new global::openfmb.commonmodule.Meter();
@@ -516,6 +593,9 @@ namespace openfmb.metermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -530,20 +610,48 @@ namespace openfmb.metermodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (meter_ == null) {
               Meter = new global::openfmb.commonmodule.Meter();
             }
             input.ReadMessage(Meter);
             break;
           }
-          case 34: {
+          case 26: {
+            if (meterReading_ == null) {
+              MeterReading = new global::openfmb.metermodule.MeterReading();
+            }
+            input.ReadMessage(MeterReading);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (readingMessageInfo_ == null) {
+              ReadingMessageInfo = new global::openfmb.commonmodule.ReadingMessageInfo();
+            }
+            input.ReadMessage(ReadingMessageInfo);
+            break;
+          }
+          case 18: {
+            if (meter_ == null) {
+              Meter = new global::openfmb.commonmodule.Meter();
+            }
+            input.ReadMessage(Meter);
+            break;
+          }
+          case 26: {
             if (meterReading_ == null) {
               MeterReading = new global::openfmb.metermodule.MeterReading();
             }
@@ -553,6 +661,7 @@ namespace openfmb.metermodule {
         }
       }
     }
+    #endif
 
   }
 

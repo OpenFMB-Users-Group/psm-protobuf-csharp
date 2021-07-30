@@ -26,89 +26,67 @@ namespace openfmb.reclosermodule {
           string.Concat(
             "CiNyZWNsb3Nlcm1vZHVsZS9yZWNsb3Nlcm1vZHVsZS5wcm90bxIOcmVjbG9z",
             "ZXJtb2R1bGUaCXVtbC5wcm90bxoeZ29vZ2xlL3Byb3RvYnVmL3dyYXBwZXJz",
-            "LnByb3RvGh9jb21tb25tb2R1bGUvY29tbW9ubW9kdWxlLnByb3RvIqsBChNS",
-            "ZWNsb3NlckNvbnRyb2xGU0NDEkgKFWxvZ2ljYWxOb2RlRm9yQ29udHJvbBgB",
-            "IAEoCzIjLmNvbW1vbm1vZHVsZS5Mb2dpY2FsTm9kZUZvckNvbnRyb2xCBIC1",
-            "GAESSgoZc3dpdGNoQ29udHJvbFNjaGVkdWxlRlNDSBgCIAEoCzInLmNvbW1v",
-            "bm1vZHVsZS5Td2l0Y2hDb250cm9sU2NoZWR1bGVGU0NIIsMBCg9SZWNsb3Nl",
-            "ckNvbnRyb2wSNgoMY29udHJvbFZhbHVlGAEgASgLMhouY29tbW9ubW9kdWxl",
-            "LkNvbnRyb2xWYWx1ZUIEgLUYARIsCgVjaGVjaxgCIAEoCzIdLmNvbW1vbm1v",
-            "ZHVsZS5DaGVja0NvbmRpdGlvbnMSSgoTcmVjbG9zZXJDb250cm9sRlNDQxgD",
-            "IAEoCzIjLnJlY2xvc2VybW9kdWxlLlJlY2xvc2VyQ29udHJvbEZTQ0NCCIi1",
-            "GAGQtRgBIoABCghSZWNsb3NlchJEChNjb25kdWN0aW5nRXF1aXBtZW50GAEg",
-            "ASgLMiEuY29tbW9ubW9kdWxlLkNvbmR1Y3RpbmdFcXVpcG1lbnRCBIC1GAES",
-            "LgoKbm9ybWFsT3BlbhgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5Cb29sVmFs",
-            "dWUihgIKFlJlY2xvc2VyQ29udHJvbFByb2ZpbGUSQgoSY29udHJvbE1lc3Nh",
-            "Z2VJbmZvGAEgASgLMiAuY29tbW9ubW9kdWxlLkNvbnRyb2xNZXNzYWdlSW5m",
-            "b0IEgLUYARIoCgNpZWQYAiABKAsyES5jb21tb25tb2R1bGUuSUVEQgiItRgB",
-            "kLUYARI0CghyZWNsb3NlchgDIAEoCzIYLnJlY2xvc2VybW9kdWxlLlJlY2xv",
-            "c2VyQgiItRgBkLUYARJCCg9yZWNsb3NlckNvbnRyb2wYBCABKAsyHy5yZWNs",
-            "b3Nlcm1vZHVsZS5SZWNsb3NlckNvbnRyb2xCCIi1GAGQtRgBOgTA8xgBIo4B",
-            "ChtSZWNsb3NlckRpc2NyZXRlQ29udHJvbFhDQlISSAoVbG9naWNhbE5vZGVG",
-            "b3JDb250cm9sGAEgASgLMiMuY29tbW9ubW9kdWxlLkxvZ2ljYWxOb2RlRm9y",
-            "Q29udHJvbEIEgLUYARIlCgNQb3MYAiABKAsyGC5jb21tb25tb2R1bGUuQ29u",
-            "dHJvbERQQyLbAQoXUmVjbG9zZXJEaXNjcmV0ZUNvbnRyb2wSNgoMY29udHJv",
-            "bFZhbHVlGAEgASgLMhouY29tbW9ubW9kdWxlLkNvbnRyb2xWYWx1ZUIEgLUY",
-            "ARIsCgVjaGVjaxgCIAEoCzIdLmNvbW1vbm1vZHVsZS5DaGVja0NvbmRpdGlv",
-            "bnMSWgobcmVjbG9zZXJEaXNjcmV0ZUNvbnRyb2xYQ0JSGAMgASgLMisucmVj",
-            "bG9zZXJtb2R1bGUuUmVjbG9zZXJEaXNjcmV0ZUNvbnRyb2xYQ0JSQgiItRgB",
-            "kLUYASKeAgoeUmVjbG9zZXJEaXNjcmV0ZUNvbnRyb2xQcm9maWxlEkIKEmNv",
-            "bnRyb2xNZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5Db250cm9s",
-            "TWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9ubW9kdWxl",
-            "LklFREIIiLUYAZC1GAESNAoIcmVjbG9zZXIYAyABKAsyGC5yZWNsb3Nlcm1v",
-            "ZHVsZS5SZWNsb3NlckIIiLUYAZC1GAESUgoXcmVjbG9zZXJEaXNjcmV0ZUNv",
-            "bnRyb2wYBCABKAsyJy5yZWNsb3Nlcm1vZHVsZS5SZWNsb3NlckRpc2NyZXRl",
-            "Q29udHJvbEIIiLUYAZC1GAE6BMDzGAEiiwEKDVJlY2xvc2VyRXZlbnQSMgoK",
-            "ZXZlbnRWYWx1ZRgBIAEoCzIYLmNvbW1vbm1vZHVsZS5FdmVudFZhbHVlQgSA",
-            "tRgBEkYKEnN0YXR1c0FuZEV2ZW50WENCUhgCIAEoCzIgLmNvbW1vbm1vZHVs",
-            "ZS5TdGF0dXNBbmRFdmVudFhDQlJCCIi1GAGQtRgBIvwBChRSZWNsb3NlckV2",
-            "ZW50UHJvZmlsZRI+ChBldmVudE1lc3NhZ2VJbmZvGAEgASgLMh4uY29tbW9u",
-            "bW9kdWxlLkV2ZW50TWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEu",
-            "Y29tbW9ubW9kdWxlLklFREIIiLUYAZC1GAESNAoIcmVjbG9zZXIYAyABKAsy",
-            "GC5yZWNsb3Nlcm1vZHVsZS5SZWNsb3NlckIIiLUYAZC1GAESPgoNcmVjbG9z",
-            "ZXJFdmVudBgEIAEoCzIdLnJlY2xvc2VybW9kdWxlLlJlY2xvc2VyRXZlbnRC",
-            "CIi1GAGQtRgBOgTA8xgBIrUCCg9SZWNsb3NlclJlYWRpbmcSYgoiY29uZHVj",
-            "dGluZ0VxdWlwbWVudFRlcm1pbmFsUmVhZGluZxgBIAEoCzIwLmNvbW1vbm1v",
-            "ZHVsZS5Db25kdWN0aW5nRXF1aXBtZW50VGVybWluYWxSZWFkaW5nQgSAtRgB",
-            "EjIKD2RpZmZSZWFkaW5nTU1YVRgCIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFk",
-            "aW5nTU1YVRIqCglwaGFzZU1NVE4YAyABKAsyFy5jb21tb25tb2R1bGUuUGhh",
-            "c2VNTVROEi4KC3JlYWRpbmdNTVRSGAQgASgLMhkuY29tbW9ubW9kdWxlLlJl",
-            "YWRpbmdNTVRSEi4KC3JlYWRpbmdNTVhVGAUgASgLMhkuY29tbW9ubW9kdWxl",
-            "LlJlYWRpbmdNTVhVIooCChZSZWNsb3NlclJlYWRpbmdQcm9maWxlEkIKEnJl",
-            "YWRpbmdNZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5SZWFkaW5n",
-            "TWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9ubW9kdWxl",
-            "LklFREIIiLUYAZC1GAESNAoIcmVjbG9zZXIYAyABKAsyGC5yZWNsb3Nlcm1v",
-            "ZHVsZS5SZWNsb3NlckIIiLUYAZC1GAESRgoPcmVjbG9zZXJSZWFkaW5nGAQg",
-            "AygLMh8ucmVjbG9zZXJtb2R1bGUuUmVjbG9zZXJSZWFkaW5nQgyItRgBkLUY",
-            "AZi1GAI6BMDzGAEijgEKDlJlY2xvc2VyU3RhdHVzEjQKC3N0YXR1c1ZhbHVl",
-            "GAEgASgLMhkuY29tbW9ubW9kdWxlLlN0YXR1c1ZhbHVlQgSAtRgBEkYKEnN0",
-            "YXR1c0FuZEV2ZW50WENCUhgCIAEoCzIgLmNvbW1vbm1vZHVsZS5TdGF0dXNB",
-            "bmRFdmVudFhDQlJCCIi1GAGQtRgBIoECChVSZWNsb3NlclN0YXR1c1Byb2Zp",
-            "bGUSQAoRc3RhdHVzTWVzc2FnZUluZm8YASABKAsyHy5jb21tb25tb2R1bGUu",
-            "U3RhdHVzTWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9u",
-            "bW9kdWxlLklFREIIiLUYAZC1GAESNAoIcmVjbG9zZXIYAyABKAsyGC5yZWNs",
-            "b3Nlcm1vZHVsZS5SZWNsb3NlckIIiLUYAZC1GAESQAoOcmVjbG9zZXJTdGF0",
-            "dXMYBCABKAsyHi5yZWNsb3Nlcm1vZHVsZS5SZWNsb3NlclN0YXR1c0IIiLUY",
-            "AZC1GAE6BMDzGAFChwEKFm9wZW5mbWIucmVjbG9zZXJtb2R1bGVQAVpSZ2l0",
-            "bGFiLmNvbS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1v",
-            "cHMtcHJvdG9idWYvb3BlbmZtYi9yZWNsb3Nlcm1vZHVsZaoCFm9wZW5mbWIu",
-            "cmVjbG9zZXJtb2R1bGViBnByb3RvMw=="));
+            "LnByb3RvGh9jb21tb25tb2R1bGUvY29tbW9ubW9kdWxlLnByb3RvImMKG1Jl",
+            "Y2xvc2VyRGlzY3JldGVDb250cm9sWENCUhJEChNkaXNjcmV0ZUNvbnRyb2xY",
+            "Q0JSGAEgASgLMiEuY29tbW9ubW9kdWxlLkRpc2NyZXRlQ29udHJvbFhDQlJC",
+            "BIC1GAEi0QEKF1JlY2xvc2VyRGlzY3JldGVDb250cm9sEjYKDGNvbnRyb2xW",
+            "YWx1ZRgBIAEoCzIaLmNvbW1vbm1vZHVsZS5Db250cm9sVmFsdWVCBIC1GAES",
+            "LAoFY2hlY2sYAiABKAsyHS5jb21tb25tb2R1bGUuQ2hlY2tDb25kaXRpb25z",
+            "ElAKG3JlY2xvc2VyRGlzY3JldGVDb250cm9sWENCUhgDIAEoCzIrLnJlY2xv",
+            "c2VybW9kdWxlLlJlY2xvc2VyRGlzY3JldGVDb250cm9sWENCUiKAAQoIUmVj",
+            "bG9zZXISRAoTY29uZHVjdGluZ0VxdWlwbWVudBgBIAEoCzIhLmNvbW1vbm1v",
+            "ZHVsZS5Db25kdWN0aW5nRXF1aXBtZW50QgSAtRgBEi4KCm5vcm1hbE9wZW4Y",
+            "AiABKAsyGi5nb29nbGUucHJvdG9idWYuQm9vbFZhbHVlIvQBCh5SZWNsb3Nl",
+            "ckRpc2NyZXRlQ29udHJvbFByb2ZpbGUSQgoSY29udHJvbE1lc3NhZ2VJbmZv",
+            "GAEgASgLMiAuY29tbW9ubW9kdWxlLkNvbnRyb2xNZXNzYWdlSW5mb0IEgLUY",
+            "ARI0CghyZWNsb3NlchgCIAEoCzIYLnJlY2xvc2VybW9kdWxlLlJlY2xvc2Vy",
+            "QgiItRgBkLUYARJSChdyZWNsb3NlckRpc2NyZXRlQ29udHJvbBgDIAEoCzIn",
+            "LnJlY2xvc2VybW9kdWxlLlJlY2xvc2VyRGlzY3JldGVDb250cm9sQgiItRgB",
+            "kLUYAToEwPMYASKBAQoNUmVjbG9zZXJFdmVudBIyCgpldmVudFZhbHVlGAEg",
+            "ASgLMhguY29tbW9ubW9kdWxlLkV2ZW50VmFsdWVCBIC1GAESPAoSc3RhdHVz",
+            "QW5kRXZlbnRYQ0JSGAIgASgLMiAuY29tbW9ubW9kdWxlLlN0YXR1c0FuZEV2",
+            "ZW50WENCUiLSAQoUUmVjbG9zZXJFdmVudFByb2ZpbGUSPgoQZXZlbnRNZXNz",
+            "YWdlSW5mbxgBIAEoCzIeLmNvbW1vbm1vZHVsZS5FdmVudE1lc3NhZ2VJbmZv",
+            "QgSAtRgBEjQKCHJlY2xvc2VyGAIgASgLMhgucmVjbG9zZXJtb2R1bGUuUmVj",
+            "bG9zZXJCCIi1GAGQtRgBEj4KDXJlY2xvc2VyRXZlbnQYAyABKAsyHS5yZWNs",
+            "b3Nlcm1vZHVsZS5SZWNsb3NlckV2ZW50QgiItRgBkLUYAToEwPMYASK1AgoP",
+            "UmVjbG9zZXJSZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5h",
+            "bFJlYWRpbmcYASABKAsyMC5jb21tb25tb2R1bGUuQ29uZHVjdGluZ0VxdWlw",
+            "bWVudFRlcm1pbmFsUmVhZGluZ0IEgLUYARIyCg9kaWZmUmVhZGluZ01NWFUY",
+            "AiABKAsyGS5jb21tb25tb2R1bGUuUmVhZGluZ01NWFUSKgoJcGhhc2VNTVRO",
+            "GAMgASgLMhcuY29tbW9ubW9kdWxlLlBoYXNlTU1UThIuCgtyZWFkaW5nTU1U",
+            "UhgEIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1UUhIuCgtyZWFkaW5n",
+            "TU1YVRgFIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1YVSLgAQoWUmVj",
+            "bG9zZXJSZWFkaW5nUHJvZmlsZRJCChJyZWFkaW5nTWVzc2FnZUluZm8YASAB",
+            "KAsyIC5jb21tb25tb2R1bGUuUmVhZGluZ01lc3NhZ2VJbmZvQgSAtRgBEjQK",
+            "CHJlY2xvc2VyGAIgASgLMhgucmVjbG9zZXJtb2R1bGUuUmVjbG9zZXJCCIi1",
+            "GAGQtRgBEkYKD3JlY2xvc2VyUmVhZGluZxgDIAMoCzIfLnJlY2xvc2VybW9k",
+            "dWxlLlJlY2xvc2VyUmVhZGluZ0IMiLUYAZC1GAGYtRgCOgTA8xgBIoQBCg5S",
+            "ZWNsb3NlclN0YXR1cxI0CgtzdGF0dXNWYWx1ZRgBIAEoCzIZLmNvbW1vbm1v",
+            "ZHVsZS5TdGF0dXNWYWx1ZUIEgLUYARI8ChJzdGF0dXNBbmRFdmVudFhDQlIY",
+            "AiABKAsyIC5jb21tb25tb2R1bGUuU3RhdHVzQW5kRXZlbnRYQ0JSItcBChVS",
+            "ZWNsb3NlclN0YXR1c1Byb2ZpbGUSQAoRc3RhdHVzTWVzc2FnZUluZm8YASAB",
+            "KAsyHy5jb21tb25tb2R1bGUuU3RhdHVzTWVzc2FnZUluZm9CBIC1GAESNAoI",
+            "cmVjbG9zZXIYAiABKAsyGC5yZWNsb3Nlcm1vZHVsZS5SZWNsb3NlckIIiLUY",
+            "AZC1GAESQAoOcmVjbG9zZXJTdGF0dXMYAyABKAsyHi5yZWNsb3Nlcm1vZHVs",
+            "ZS5SZWNsb3NlclN0YXR1c0IIiLUYAZC1GAE6BMDzGAFCigEKFm9wZW5mbWIu",
+            "cmVjbG9zZXJtb2R1bGVQAVpVZ2l0bGFiLmNvbS9vcGVuZm1iL3BzbS9vcHMv",
+            "cHJvdG9idWYvZ28tb3BlbmZtYi1vcHMtcHJvdG9idWYvdjIvb3BlbmZtYi9y",
+            "ZWNsb3Nlcm1vZHVsZaoCFm9wZW5mbWIucmVjbG9zZXJtb2R1bGViBnByb3Rv",
+            "Mw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserControlFSCC), global::openfmb.reclosermodule.RecloserControlFSCC.Parser, new[]{ "LogicalNodeForControl", "SwitchControlScheduleFSCH" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserControl), global::openfmb.reclosermodule.RecloserControl.Parser, new[]{ "ControlValue", "Check", "RecloserControlFSCC" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.Recloser), global::openfmb.reclosermodule.Recloser.Parser, new[]{ "ConductingEquipment", "NormalOpen" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserControlProfile), global::openfmb.reclosermodule.RecloserControlProfile.Parser, new[]{ "ControlMessageInfo", "Ied", "Recloser", "RecloserControl" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserDiscreteControlXCBR), global::openfmb.reclosermodule.RecloserDiscreteControlXCBR.Parser, new[]{ "LogicalNodeForControl", "Pos" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserDiscreteControl), global::openfmb.reclosermodule.RecloserDiscreteControl.Parser, new[]{ "ControlValue", "Check", "RecloserDiscreteControlXCBR" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserDiscreteControlProfile), global::openfmb.reclosermodule.RecloserDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "Ied", "Recloser", "RecloserDiscreteControl" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserEvent), global::openfmb.reclosermodule.RecloserEvent.Parser, new[]{ "EventValue", "StatusAndEventXCBR" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserEventProfile), global::openfmb.reclosermodule.RecloserEventProfile.Parser, new[]{ "EventMessageInfo", "Ied", "Recloser", "RecloserEvent" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserReading), global::openfmb.reclosermodule.RecloserReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserReadingProfile), global::openfmb.reclosermodule.RecloserReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Ied", "Recloser", "RecloserReading" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserStatus), global::openfmb.reclosermodule.RecloserStatus.Parser, new[]{ "StatusValue", "StatusAndEventXCBR" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserStatusProfile), global::openfmb.reclosermodule.RecloserStatusProfile.Parser, new[]{ "StatusMessageInfo", "Ied", "Recloser", "RecloserStatus" }, null, null, null)
+          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserDiscreteControlXCBR), global::openfmb.reclosermodule.RecloserDiscreteControlXCBR.Parser, new[]{ "DiscreteControlXCBR" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserDiscreteControl), global::openfmb.reclosermodule.RecloserDiscreteControl.Parser, new[]{ "ControlValue", "Check", "RecloserDiscreteControlXCBR" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.Recloser), global::openfmb.reclosermodule.Recloser.Parser, new[]{ "ConductingEquipment", "NormalOpen" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserDiscreteControlProfile), global::openfmb.reclosermodule.RecloserDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "Recloser", "RecloserDiscreteControl" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserEvent), global::openfmb.reclosermodule.RecloserEvent.Parser, new[]{ "EventValue", "StatusAndEventXCBR" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserEventProfile), global::openfmb.reclosermodule.RecloserEventProfile.Parser, new[]{ "EventMessageInfo", "Recloser", "RecloserEvent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserReading), global::openfmb.reclosermodule.RecloserReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserReadingProfile), global::openfmb.reclosermodule.RecloserReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Recloser", "RecloserReading" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserStatus), global::openfmb.reclosermodule.RecloserStatus.Parser, new[]{ "StatusValue", "StatusAndEventXCBR" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.reclosermodule.RecloserStatusProfile), global::openfmb.reclosermodule.RecloserStatusProfile.Parser, new[]{ "StatusMessageInfo", "Recloser", "RecloserStatus" }, null, null, null, null)
           }));
     }
     #endregion
@@ -116,835 +94,14 @@ namespace openfmb.reclosermodule {
   }
   #region Messages
   /// <summary>
-  /// Specialized 61850 FSCC class.  LN: Schedule controller   Name: FSCC
+  /// Protection mode such as a group setting or pre-defined curve profile. It is usually pre-defined
+  /// by a circuit segment service.
   /// </summary>
-  public sealed partial class RecloserControlFSCC : pb::IMessage<RecloserControlFSCC> {
-    private static readonly pb::MessageParser<RecloserControlFSCC> _parser = new pb::MessageParser<RecloserControlFSCC>(() => new RecloserControlFSCC());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<RecloserControlFSCC> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[0]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControlFSCC() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControlFSCC(RecloserControlFSCC other) : this() {
-      logicalNodeForControl_ = other.logicalNodeForControl_ != null ? other.logicalNodeForControl_.Clone() : null;
-      switchControlScheduleFSCH_ = other.switchControlScheduleFSCH_ != null ? other.switchControlScheduleFSCH_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControlFSCC Clone() {
-      return new RecloserControlFSCC(this);
-    }
-
-    /// <summary>Field number for the "logicalNodeForControl" field.</summary>
-    public const int LogicalNodeForControlFieldNumber = 1;
-    private global::openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.LogicalNodeForControl LogicalNodeForControl {
-      get { return logicalNodeForControl_; }
-      set {
-        logicalNodeForControl_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "switchControlScheduleFSCH" field.</summary>
-    public const int SwitchControlScheduleFSCHFieldNumber = 2;
-    private global::openfmb.commonmodule.SwitchControlScheduleFSCH switchControlScheduleFSCH_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.SwitchControlScheduleFSCH SwitchControlScheduleFSCH {
-      get { return switchControlScheduleFSCH_; }
-      set {
-        switchControlScheduleFSCH_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as RecloserControlFSCC);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(RecloserControlFSCC other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(LogicalNodeForControl, other.LogicalNodeForControl)) return false;
-      if (!object.Equals(SwitchControlScheduleFSCH, other.SwitchControlScheduleFSCH)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (logicalNodeForControl_ != null) hash ^= LogicalNodeForControl.GetHashCode();
-      if (switchControlScheduleFSCH_ != null) hash ^= SwitchControlScheduleFSCH.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (logicalNodeForControl_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(LogicalNodeForControl);
-      }
-      if (switchControlScheduleFSCH_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(SwitchControlScheduleFSCH);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (logicalNodeForControl_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNodeForControl);
-      }
-      if (switchControlScheduleFSCH_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SwitchControlScheduleFSCH);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(RecloserControlFSCC other) {
-      if (other == null) {
-        return;
-      }
-      if (other.logicalNodeForControl_ != null) {
-        if (logicalNodeForControl_ == null) {
-          LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
-        }
-        LogicalNodeForControl.MergeFrom(other.LogicalNodeForControl);
-      }
-      if (other.switchControlScheduleFSCH_ != null) {
-        if (switchControlScheduleFSCH_ == null) {
-          SwitchControlScheduleFSCH = new global::openfmb.commonmodule.SwitchControlScheduleFSCH();
-        }
-        SwitchControlScheduleFSCH.MergeFrom(other.SwitchControlScheduleFSCH);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (logicalNodeForControl_ == null) {
-              LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
-            }
-            input.ReadMessage(LogicalNodeForControl);
-            break;
-          }
-          case 18: {
-            if (switchControlScheduleFSCH_ == null) {
-              SwitchControlScheduleFSCH = new global::openfmb.commonmodule.SwitchControlScheduleFSCH();
-            }
-            input.ReadMessage(SwitchControlScheduleFSCH);
-            break;
-          }
-        }
-      }
-    }
-
-  }
-
-  /// <summary>
-  /// Recloser discrete control
-  /// </summary>
-  public sealed partial class RecloserControl : pb::IMessage<RecloserControl> {
-    private static readonly pb::MessageParser<RecloserControl> _parser = new pb::MessageParser<RecloserControl>(() => new RecloserControl());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<RecloserControl> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[1]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControl() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControl(RecloserControl other) : this() {
-      controlValue_ = other.controlValue_ != null ? other.controlValue_.Clone() : null;
-      check_ = other.check_ != null ? other.check_.Clone() : null;
-      recloserControlFSCC_ = other.recloserControlFSCC_ != null ? other.recloserControlFSCC_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControl Clone() {
-      return new RecloserControl(this);
-    }
-
-    /// <summary>Field number for the "controlValue" field.</summary>
-    public const int ControlValueFieldNumber = 1;
-    private global::openfmb.commonmodule.ControlValue controlValue_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlValue ControlValue {
-      get { return controlValue_; }
-      set {
-        controlValue_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "check" field.</summary>
-    public const int CheckFieldNumber = 2;
-    private global::openfmb.commonmodule.CheckConditions check_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.CheckConditions Check {
-      get { return check_; }
-      set {
-        check_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "recloserControlFSCC" field.</summary>
-    public const int RecloserControlFSCCFieldNumber = 3;
-    private global::openfmb.reclosermodule.RecloserControlFSCC recloserControlFSCC_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.reclosermodule.RecloserControlFSCC RecloserControlFSCC {
-      get { return recloserControlFSCC_; }
-      set {
-        recloserControlFSCC_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as RecloserControl);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(RecloserControl other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(ControlValue, other.ControlValue)) return false;
-      if (!object.Equals(Check, other.Check)) return false;
-      if (!object.Equals(RecloserControlFSCC, other.RecloserControlFSCC)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (controlValue_ != null) hash ^= ControlValue.GetHashCode();
-      if (check_ != null) hash ^= Check.GetHashCode();
-      if (recloserControlFSCC_ != null) hash ^= RecloserControlFSCC.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (controlValue_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(ControlValue);
-      }
-      if (check_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Check);
-      }
-      if (recloserControlFSCC_ != null) {
-        output.WriteRawTag(26);
-        output.WriteMessage(RecloserControlFSCC);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (controlValue_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlValue);
-      }
-      if (check_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Check);
-      }
-      if (recloserControlFSCC_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RecloserControlFSCC);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(RecloserControl other) {
-      if (other == null) {
-        return;
-      }
-      if (other.controlValue_ != null) {
-        if (controlValue_ == null) {
-          ControlValue = new global::openfmb.commonmodule.ControlValue();
-        }
-        ControlValue.MergeFrom(other.ControlValue);
-      }
-      if (other.check_ != null) {
-        if (check_ == null) {
-          Check = new global::openfmb.commonmodule.CheckConditions();
-        }
-        Check.MergeFrom(other.Check);
-      }
-      if (other.recloserControlFSCC_ != null) {
-        if (recloserControlFSCC_ == null) {
-          RecloserControlFSCC = new global::openfmb.reclosermodule.RecloserControlFSCC();
-        }
-        RecloserControlFSCC.MergeFrom(other.RecloserControlFSCC);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (controlValue_ == null) {
-              ControlValue = new global::openfmb.commonmodule.ControlValue();
-            }
-            input.ReadMessage(ControlValue);
-            break;
-          }
-          case 18: {
-            if (check_ == null) {
-              Check = new global::openfmb.commonmodule.CheckConditions();
-            }
-            input.ReadMessage(Check);
-            break;
-          }
-          case 26: {
-            if (recloserControlFSCC_ == null) {
-              RecloserControlFSCC = new global::openfmb.reclosermodule.RecloserControlFSCC();
-            }
-            input.ReadMessage(RecloserControlFSCC);
-            break;
-          }
-        }
-      }
-    }
-
-  }
-
-  /// <summary>
-  /// Pole-mounted fault interrupter with built-in phase and ground relays, current transformer (CT),
-  /// and supplemental controls.
-  /// </summary>
-  public sealed partial class Recloser : pb::IMessage<Recloser> {
-    private static readonly pb::MessageParser<Recloser> _parser = new pb::MessageParser<Recloser>(() => new Recloser());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<Recloser> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[2]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public Recloser() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public Recloser(Recloser other) : this() {
-      conductingEquipment_ = other.conductingEquipment_ != null ? other.conductingEquipment_.Clone() : null;
-      NormalOpen = other.NormalOpen;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public Recloser Clone() {
-      return new Recloser(this);
-    }
-
-    /// <summary>Field number for the "conductingEquipment" field.</summary>
-    public const int ConductingEquipmentFieldNumber = 1;
-    private global::openfmb.commonmodule.ConductingEquipment conductingEquipment_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ConductingEquipment ConductingEquipment {
-      get { return conductingEquipment_; }
-      set {
-        conductingEquipment_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "normalOpen" field.</summary>
-    public const int NormalOpenFieldNumber = 2;
-    private static readonly pb::FieldCodec<bool?> _single_normalOpen_codec = pb::FieldCodec.ForStructWrapper<bool>(18);
-    private bool? normalOpen_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool? NormalOpen {
-      get { return normalOpen_; }
-      set {
-        normalOpen_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as Recloser);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(Recloser other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(ConductingEquipment, other.ConductingEquipment)) return false;
-      if (NormalOpen != other.NormalOpen) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (conductingEquipment_ != null) hash ^= ConductingEquipment.GetHashCode();
-      if (normalOpen_ != null) hash ^= NormalOpen.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (conductingEquipment_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(ConductingEquipment);
-      }
-      if (normalOpen_ != null) {
-        _single_normalOpen_codec.WriteTagAndValue(output, NormalOpen);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (conductingEquipment_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConductingEquipment);
-      }
-      if (normalOpen_ != null) {
-        size += _single_normalOpen_codec.CalculateSizeWithTag(NormalOpen);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(Recloser other) {
-      if (other == null) {
-        return;
-      }
-      if (other.conductingEquipment_ != null) {
-        if (conductingEquipment_ == null) {
-          ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
-        }
-        ConductingEquipment.MergeFrom(other.ConductingEquipment);
-      }
-      if (other.normalOpen_ != null) {
-        if (normalOpen_ == null || other.NormalOpen != false) {
-          NormalOpen = other.NormalOpen;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (conductingEquipment_ == null) {
-              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
-            }
-            input.ReadMessage(ConductingEquipment);
-            break;
-          }
-          case 18: {
-            bool? value = _single_normalOpen_codec.Read(input);
-            if (normalOpen_ == null || value != false) {
-              NormalOpen = value;
-            }
-            break;
-          }
-        }
-      }
-    }
-
-  }
-
-  /// <summary>
-  /// Recloser control profile.  Instructs an end device (or an end device group) to perform a
-  /// specified action.
-  /// </summary>
-  public sealed partial class RecloserControlProfile : pb::IMessage<RecloserControlProfile> {
-    private static readonly pb::MessageParser<RecloserControlProfile> _parser = new pb::MessageParser<RecloserControlProfile>(() => new RecloserControlProfile());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<RecloserControlProfile> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[3]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControlProfile() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControlProfile(RecloserControlProfile other) : this() {
-      controlMessageInfo_ = other.controlMessageInfo_ != null ? other.controlMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
-      recloser_ = other.recloser_ != null ? other.recloser_.Clone() : null;
-      recloserControl_ = other.recloserControl_ != null ? other.recloserControl_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public RecloserControlProfile Clone() {
-      return new RecloserControlProfile(this);
-    }
-
-    /// <summary>Field number for the "controlMessageInfo" field.</summary>
-    public const int ControlMessageInfoFieldNumber = 1;
-    private global::openfmb.commonmodule.ControlMessageInfo controlMessageInfo_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlMessageInfo ControlMessageInfo {
-      get { return controlMessageInfo_; }
-      set {
-        controlMessageInfo_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "recloser" field.</summary>
-    public const int RecloserFieldNumber = 3;
-    private global::openfmb.reclosermodule.Recloser recloser_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.reclosermodule.Recloser Recloser {
-      get { return recloser_; }
-      set {
-        recloser_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "recloserControl" field.</summary>
-    public const int RecloserControlFieldNumber = 4;
-    private global::openfmb.reclosermodule.RecloserControl recloserControl_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.reclosermodule.RecloserControl RecloserControl {
-      get { return recloserControl_; }
-      set {
-        recloserControl_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as RecloserControlProfile);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(RecloserControlProfile other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(ControlMessageInfo, other.ControlMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
-      if (!object.Equals(Recloser, other.Recloser)) return false;
-      if (!object.Equals(RecloserControl, other.RecloserControl)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (controlMessageInfo_ != null) hash ^= ControlMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
-      if (recloser_ != null) hash ^= Recloser.GetHashCode();
-      if (recloserControl_ != null) hash ^= RecloserControl.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (controlMessageInfo_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
-      if (recloser_ != null) {
-        output.WriteRawTag(26);
-        output.WriteMessage(Recloser);
-      }
-      if (recloserControl_ != null) {
-        output.WriteRawTag(34);
-        output.WriteMessage(RecloserControl);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (controlMessageInfo_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
-      }
-      if (recloser_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Recloser);
-      }
-      if (recloserControl_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RecloserControl);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(RecloserControlProfile other) {
-      if (other == null) {
-        return;
-      }
-      if (other.controlMessageInfo_ != null) {
-        if (controlMessageInfo_ == null) {
-          ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
-        }
-        ControlMessageInfo.MergeFrom(other.ControlMessageInfo);
-      }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
-      if (other.recloser_ != null) {
-        if (recloser_ == null) {
-          Recloser = new global::openfmb.reclosermodule.Recloser();
-        }
-        Recloser.MergeFrom(other.Recloser);
-      }
-      if (other.recloserControl_ != null) {
-        if (recloserControl_ == null) {
-          RecloserControl = new global::openfmb.reclosermodule.RecloserControl();
-        }
-        RecloserControl.MergeFrom(other.RecloserControl);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (controlMessageInfo_ == null) {
-              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
-            }
-            input.ReadMessage(ControlMessageInfo);
-            break;
-          }
-          case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
-            if (recloser_ == null) {
-              Recloser = new global::openfmb.reclosermodule.Recloser();
-            }
-            input.ReadMessage(Recloser);
-            break;
-          }
-          case 34: {
-            if (recloserControl_ == null) {
-              RecloserControl = new global::openfmb.reclosermodule.RecloserControl();
-            }
-            input.ReadMessage(RecloserControl);
-            break;
-          }
-        }
-      }
-    }
-
-  }
-
-  /// <summary>
-  /// OpenFMB specialization for RecloserDiscreteControlProfile: Added blk  LN: Circuit
-  /// breaker   Name: XCBR
-  /// </summary>
-  public sealed partial class RecloserDiscreteControlXCBR : pb::IMessage<RecloserDiscreteControlXCBR> {
+  public sealed partial class RecloserDiscreteControlXCBR : pb::IMessage<RecloserDiscreteControlXCBR>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserDiscreteControlXCBR> _parser = new pb::MessageParser<RecloserDiscreteControlXCBR>(() => new RecloserDiscreteControlXCBR());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -952,7 +109,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[4]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[0]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -969,8 +126,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public RecloserDiscreteControlXCBR(RecloserDiscreteControlXCBR other) : this() {
-      logicalNodeForControl_ = other.logicalNodeForControl_ != null ? other.logicalNodeForControl_.Clone() : null;
-      pos_ = other.pos_ != null ? other.pos_.Clone() : null;
+      discreteControlXCBR_ = other.discreteControlXCBR_ != null ? other.discreteControlXCBR_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -979,31 +135,17 @@ namespace openfmb.reclosermodule {
       return new RecloserDiscreteControlXCBR(this);
     }
 
-    /// <summary>Field number for the "logicalNodeForControl" field.</summary>
-    public const int LogicalNodeForControlFieldNumber = 1;
-    private global::openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
+    /// <summary>Field number for the "discreteControlXCBR" field.</summary>
+    public const int DiscreteControlXCBRFieldNumber = 1;
+    private global::openfmb.commonmodule.DiscreteControlXCBR discreteControlXCBR_;
     /// <summary>
     /// UML inherited base object
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.LogicalNodeForControl LogicalNodeForControl {
-      get { return logicalNodeForControl_; }
+    public global::openfmb.commonmodule.DiscreteControlXCBR DiscreteControlXCBR {
+      get { return discreteControlXCBR_; }
       set {
-        logicalNodeForControl_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "Pos" field.</summary>
-    public const int PosFieldNumber = 2;
-    private global::openfmb.commonmodule.ControlDPC pos_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC Pos {
-      get { return pos_; }
-      set {
-        pos_ = value;
+        discreteControlXCBR_ = value;
       }
     }
 
@@ -1020,16 +162,14 @@ namespace openfmb.reclosermodule {
       if (ReferenceEquals(other, this)) {
         return true;
       }
-      if (!object.Equals(LogicalNodeForControl, other.LogicalNodeForControl)) return false;
-      if (!object.Equals(Pos, other.Pos)) return false;
+      if (!object.Equals(DiscreteControlXCBR, other.DiscreteControlXCBR)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override int GetHashCode() {
       int hash = 1;
-      if (logicalNodeForControl_ != null) hash ^= LogicalNodeForControl.GetHashCode();
-      if (pos_ != null) hash ^= Pos.GetHashCode();
+      if (discreteControlXCBR_ != null) hash ^= DiscreteControlXCBR.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1043,27 +183,37 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
-      if (logicalNodeForControl_ != null) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (discreteControlXCBR_ != null) {
         output.WriteRawTag(10);
-        output.WriteMessage(LogicalNodeForControl);
-      }
-      if (pos_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Pos);
+        output.WriteMessage(DiscreteControlXCBR);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (discreteControlXCBR_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(DiscreteControlXCBR);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
-      if (logicalNodeForControl_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNodeForControl);
-      }
-      if (pos_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Pos);
+      if (discreteControlXCBR_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(DiscreteControlXCBR);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1076,23 +226,20 @@ namespace openfmb.reclosermodule {
       if (other == null) {
         return;
       }
-      if (other.logicalNodeForControl_ != null) {
-        if (logicalNodeForControl_ == null) {
-          LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
+      if (other.discreteControlXCBR_ != null) {
+        if (discreteControlXCBR_ == null) {
+          DiscreteControlXCBR = new global::openfmb.commonmodule.DiscreteControlXCBR();
         }
-        LogicalNodeForControl.MergeFrom(other.LogicalNodeForControl);
-      }
-      if (other.pos_ != null) {
-        if (pos_ == null) {
-          Pos = new global::openfmb.commonmodule.ControlDPC();
-        }
-        Pos.MergeFrom(other.Pos);
+        DiscreteControlXCBR.MergeFrom(other.DiscreteControlXCBR);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1100,29 +247,48 @@ namespace openfmb.reclosermodule {
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
           case 10: {
-            if (logicalNodeForControl_ == null) {
-              LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
+            if (discreteControlXCBR_ == null) {
+              DiscreteControlXCBR = new global::openfmb.commonmodule.DiscreteControlXCBR();
             }
-            input.ReadMessage(LogicalNodeForControl);
+            input.ReadMessage(DiscreteControlXCBR);
             break;
           }
-          case 18: {
-            if (pos_ == null) {
-              Pos = new global::openfmb.commonmodule.ControlDPC();
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (discreteControlXCBR_ == null) {
+              DiscreteControlXCBR = new global::openfmb.commonmodule.DiscreteControlXCBR();
             }
-            input.ReadMessage(Pos);
+            input.ReadMessage(DiscreteControlXCBR);
             break;
           }
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser discrete control
   /// </summary>
-  public sealed partial class RecloserDiscreteControl : pb::IMessage<RecloserDiscreteControl> {
+  public sealed partial class RecloserDiscreteControl : pb::IMessage<RecloserDiscreteControl>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserDiscreteControl> _parser = new pb::MessageParser<RecloserDiscreteControl>(() => new RecloserDiscreteControl());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1130,7 +296,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[5]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[1]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1238,6 +404,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlValue);
@@ -1253,7 +422,29 @@ namespace openfmb.reclosermodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlValue);
+      }
+      if (check_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Check);
+      }
+      if (recloserDiscreteControlXCBR_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(RecloserDiscreteControlXCBR);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1301,6 +492,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1330,7 +524,278 @@ namespace openfmb.reclosermodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlValue_ == null) {
+              ControlValue = new global::openfmb.commonmodule.ControlValue();
+            }
+            input.ReadMessage(ControlValue);
+            break;
+          }
+          case 18: {
+            if (check_ == null) {
+              Check = new global::openfmb.commonmodule.CheckConditions();
+            }
+            input.ReadMessage(Check);
+            break;
+          }
+          case 26: {
+            if (recloserDiscreteControlXCBR_ == null) {
+              RecloserDiscreteControlXCBR = new global::openfmb.reclosermodule.RecloserDiscreteControlXCBR();
+            }
+            input.ReadMessage(RecloserDiscreteControlXCBR);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Pole-mounted fault interrupter with built-in phase and ground relays, current transformer (CT),
+  /// and supplemental controls.
+  /// </summary>
+  public sealed partial class Recloser : pb::IMessage<Recloser>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Recloser> _parser = new pb::MessageParser<Recloser>(() => new Recloser());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<Recloser> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[2]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public Recloser() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public Recloser(Recloser other) : this() {
+      conductingEquipment_ = other.conductingEquipment_ != null ? other.conductingEquipment_.Clone() : null;
+      NormalOpen = other.NormalOpen;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public Recloser Clone() {
+      return new Recloser(this);
+    }
+
+    /// <summary>Field number for the "conductingEquipment" field.</summary>
+    public const int ConductingEquipmentFieldNumber = 1;
+    private global::openfmb.commonmodule.ConductingEquipment conductingEquipment_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ConductingEquipment ConductingEquipment {
+      get { return conductingEquipment_; }
+      set {
+        conductingEquipment_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "normalOpen" field.</summary>
+    public const int NormalOpenFieldNumber = 2;
+    private static readonly pb::FieldCodec<bool?> _single_normalOpen_codec = pb::FieldCodec.ForStructWrapper<bool>(18);
+    private bool? normalOpen_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool? NormalOpen {
+      get { return normalOpen_; }
+      set {
+        normalOpen_ = value;
+      }
+    }
+
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as Recloser);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(Recloser other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ConductingEquipment, other.ConductingEquipment)) return false;
+      if (NormalOpen != other.NormalOpen) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (conductingEquipment_ != null) hash ^= ConductingEquipment.GetHashCode();
+      if (normalOpen_ != null) hash ^= NormalOpen.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (normalOpen_ != null) {
+        _single_normalOpen_codec.WriteTagAndValue(output, NormalOpen);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (normalOpen_ != null) {
+        _single_normalOpen_codec.WriteTagAndValue(ref output, NormalOpen);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (conductingEquipment_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConductingEquipment);
+      }
+      if (normalOpen_ != null) {
+        size += _single_normalOpen_codec.CalculateSizeWithTag(NormalOpen);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(Recloser other) {
+      if (other == null) {
+        return;
+      }
+      if (other.conductingEquipment_ != null) {
+        if (conductingEquipment_ == null) {
+          ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+        }
+        ConductingEquipment.MergeFrom(other.ConductingEquipment);
+      }
+      if (other.normalOpen_ != null) {
+        if (normalOpen_ == null || other.NormalOpen != false) {
+          NormalOpen = other.NormalOpen;
+        }
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 18: {
+            bool? value = _single_normalOpen_codec.Read(input);
+            if (normalOpen_ == null || value != false) {
+              NormalOpen = value;
+            }
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 18: {
+            bool? value = _single_normalOpen_codec.Read(ref input);
+            if (normalOpen_ == null || value != false) {
+              NormalOpen = value;
+            }
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
@@ -1338,7 +803,11 @@ namespace openfmb.reclosermodule {
   /// Recloser control profile.  Instructs an end device (or an end device group) to perform a
   /// specified action.
   /// </summary>
-  public sealed partial class RecloserDiscreteControlProfile : pb::IMessage<RecloserDiscreteControlProfile> {
+  public sealed partial class RecloserDiscreteControlProfile : pb::IMessage<RecloserDiscreteControlProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserDiscreteControlProfile> _parser = new pb::MessageParser<RecloserDiscreteControlProfile>(() => new RecloserDiscreteControlProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1346,7 +815,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[6]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[3]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1364,7 +833,6 @@ namespace openfmb.reclosermodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public RecloserDiscreteControlProfile(RecloserDiscreteControlProfile other) : this() {
       controlMessageInfo_ = other.controlMessageInfo_ != null ? other.controlMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       recloser_ = other.recloser_ != null ? other.recloser_.Clone() : null;
       recloserDiscreteControl_ = other.recloserDiscreteControl_ != null ? other.recloserDiscreteControl_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -1389,22 +857,8 @@ namespace openfmb.reclosermodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "recloser" field.</summary>
-    public const int RecloserFieldNumber = 3;
+    public const int RecloserFieldNumber = 2;
     private global::openfmb.reclosermodule.Recloser recloser_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1418,7 +872,7 @@ namespace openfmb.reclosermodule {
     }
 
     /// <summary>Field number for the "recloserDiscreteControl" field.</summary>
-    public const int RecloserDiscreteControlFieldNumber = 4;
+    public const int RecloserDiscreteControlFieldNumber = 3;
     private global::openfmb.reclosermodule.RecloserDiscreteControl recloserDiscreteControl_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1445,7 +899,6 @@ namespace openfmb.reclosermodule {
         return true;
       }
       if (!object.Equals(ControlMessageInfo, other.ControlMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(Recloser, other.Recloser)) return false;
       if (!object.Equals(RecloserDiscreteControl, other.RecloserDiscreteControl)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -1455,7 +908,6 @@ namespace openfmb.reclosermodule {
     public override int GetHashCode() {
       int hash = 1;
       if (controlMessageInfo_ != null) hash ^= ControlMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (recloser_ != null) hash ^= Recloser.GetHashCode();
       if (recloserDiscreteControl_ != null) hash ^= RecloserDiscreteControl.GetHashCode();
       if (_unknownFields != null) {
@@ -1471,35 +923,53 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (recloser_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(Recloser);
       }
       if (recloserDiscreteControl_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(RecloserDiscreteControl);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlMessageInfo);
+      }
+      if (recloser_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Recloser);
+      }
+      if (recloserDiscreteControl_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(RecloserDiscreteControl);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (controlMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (recloser_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Recloser);
@@ -1524,12 +994,6 @@ namespace openfmb.reclosermodule {
         }
         ControlMessageInfo.MergeFrom(other.ControlMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.recloser_ != null) {
         if (recloser_ == null) {
           Recloser = new global::openfmb.reclosermodule.Recloser();
@@ -1547,6 +1011,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1561,20 +1028,48 @@ namespace openfmb.reclosermodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (recloser_ == null) {
               Recloser = new global::openfmb.reclosermodule.Recloser();
             }
             input.ReadMessage(Recloser);
             break;
           }
-          case 34: {
+          case 26: {
+            if (recloserDiscreteControl_ == null) {
+              RecloserDiscreteControl = new global::openfmb.reclosermodule.RecloserDiscreteControl();
+            }
+            input.ReadMessage(RecloserDiscreteControl);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlMessageInfo_ == null) {
+              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
+            }
+            input.ReadMessage(ControlMessageInfo);
+            break;
+          }
+          case 18: {
+            if (recloser_ == null) {
+              Recloser = new global::openfmb.reclosermodule.Recloser();
+            }
+            input.ReadMessage(Recloser);
+            break;
+          }
+          case 26: {
             if (recloserDiscreteControl_ == null) {
               RecloserDiscreteControl = new global::openfmb.reclosermodule.RecloserDiscreteControl();
             }
@@ -1584,13 +1079,18 @@ namespace openfmb.reclosermodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser event
   /// </summary>
-  public sealed partial class RecloserEvent : pb::IMessage<RecloserEvent> {
+  public sealed partial class RecloserEvent : pb::IMessage<RecloserEvent>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserEvent> _parser = new pb::MessageParser<RecloserEvent>(() => new RecloserEvent());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1598,7 +1098,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[7]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[4]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1689,6 +1189,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (eventValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(EventValue);
@@ -1700,7 +1203,25 @@ namespace openfmb.reclosermodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventValue);
+      }
+      if (statusAndEventXCBR_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(StatusAndEventXCBR);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1739,6 +1260,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1761,14 +1285,47 @@ namespace openfmb.reclosermodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventValue_ == null) {
+              EventValue = new global::openfmb.commonmodule.EventValue();
+            }
+            input.ReadMessage(EventValue);
+            break;
+          }
+          case 18: {
+            if (statusAndEventXCBR_ == null) {
+              StatusAndEventXCBR = new global::openfmb.commonmodule.StatusAndEventXCBR();
+            }
+            input.ReadMessage(StatusAndEventXCBR);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser event profile
   /// </summary>
-  public sealed partial class RecloserEventProfile : pb::IMessage<RecloserEventProfile> {
+  public sealed partial class RecloserEventProfile : pb::IMessage<RecloserEventProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserEventProfile> _parser = new pb::MessageParser<RecloserEventProfile>(() => new RecloserEventProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1776,7 +1333,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[8]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[5]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1794,7 +1351,6 @@ namespace openfmb.reclosermodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public RecloserEventProfile(RecloserEventProfile other) : this() {
       eventMessageInfo_ = other.eventMessageInfo_ != null ? other.eventMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       recloser_ = other.recloser_ != null ? other.recloser_.Clone() : null;
       recloserEvent_ = other.recloserEvent_ != null ? other.recloserEvent_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -1819,22 +1375,8 @@ namespace openfmb.reclosermodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "recloser" field.</summary>
-    public const int RecloserFieldNumber = 3;
+    public const int RecloserFieldNumber = 2;
     private global::openfmb.reclosermodule.Recloser recloser_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1848,7 +1390,7 @@ namespace openfmb.reclosermodule {
     }
 
     /// <summary>Field number for the "recloserEvent" field.</summary>
-    public const int RecloserEventFieldNumber = 4;
+    public const int RecloserEventFieldNumber = 3;
     private global::openfmb.reclosermodule.RecloserEvent recloserEvent_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1875,7 +1417,6 @@ namespace openfmb.reclosermodule {
         return true;
       }
       if (!object.Equals(EventMessageInfo, other.EventMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(Recloser, other.Recloser)) return false;
       if (!object.Equals(RecloserEvent, other.RecloserEvent)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -1885,7 +1426,6 @@ namespace openfmb.reclosermodule {
     public override int GetHashCode() {
       int hash = 1;
       if (eventMessageInfo_ != null) hash ^= EventMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (recloser_ != null) hash ^= Recloser.GetHashCode();
       if (recloserEvent_ != null) hash ^= RecloserEvent.GetHashCode();
       if (_unknownFields != null) {
@@ -1901,35 +1441,53 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (eventMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(EventMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (recloser_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(Recloser);
       }
       if (recloserEvent_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(RecloserEvent);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventMessageInfo);
+      }
+      if (recloser_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Recloser);
+      }
+      if (recloserEvent_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(RecloserEvent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (eventMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(EventMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (recloser_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Recloser);
@@ -1954,12 +1512,6 @@ namespace openfmb.reclosermodule {
         }
         EventMessageInfo.MergeFrom(other.EventMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.recloser_ != null) {
         if (recloser_ == null) {
           Recloser = new global::openfmb.reclosermodule.Recloser();
@@ -1977,6 +1529,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1991,20 +1546,48 @@ namespace openfmb.reclosermodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (recloser_ == null) {
               Recloser = new global::openfmb.reclosermodule.Recloser();
             }
             input.ReadMessage(Recloser);
             break;
           }
-          case 34: {
+          case 26: {
+            if (recloserEvent_ == null) {
+              RecloserEvent = new global::openfmb.reclosermodule.RecloserEvent();
+            }
+            input.ReadMessage(RecloserEvent);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventMessageInfo_ == null) {
+              EventMessageInfo = new global::openfmb.commonmodule.EventMessageInfo();
+            }
+            input.ReadMessage(EventMessageInfo);
+            break;
+          }
+          case 18: {
+            if (recloser_ == null) {
+              Recloser = new global::openfmb.reclosermodule.Recloser();
+            }
+            input.ReadMessage(Recloser);
+            break;
+          }
+          case 26: {
             if (recloserEvent_ == null) {
               RecloserEvent = new global::openfmb.reclosermodule.RecloserEvent();
             }
@@ -2014,13 +1597,18 @@ namespace openfmb.reclosermodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser reading value
   /// </summary>
-  public sealed partial class RecloserReading : pb::IMessage<RecloserReading> {
+  public sealed partial class RecloserReading : pb::IMessage<RecloserReading>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserReading> _parser = new pb::MessageParser<RecloserReading>(() => new RecloserReading());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2028,7 +1616,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[9]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[6]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2170,6 +1758,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipmentTerminalReading_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipmentTerminalReading);
@@ -2193,7 +1784,37 @@ namespace openfmb.reclosermodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipmentTerminalReading_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipmentTerminalReading);
+      }
+      if (diffReadingMMXU_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(DiffReadingMMXU);
+      }
+      if (phaseMMTN_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PhaseMMTN);
+      }
+      if (readingMMTR_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ReadingMMTR);
+      }
+      if (readingMMXU_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMXU);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2259,6 +1880,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2302,14 +1926,68 @@ namespace openfmb.reclosermodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipmentTerminalReading_ == null) {
+              ConductingEquipmentTerminalReading = new global::openfmb.commonmodule.ConductingEquipmentTerminalReading();
+            }
+            input.ReadMessage(ConductingEquipmentTerminalReading);
+            break;
+          }
+          case 18: {
+            if (diffReadingMMXU_ == null) {
+              DiffReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(DiffReadingMMXU);
+            break;
+          }
+          case 26: {
+            if (phaseMMTN_ == null) {
+              PhaseMMTN = new global::openfmb.commonmodule.PhaseMMTN();
+            }
+            input.ReadMessage(PhaseMMTN);
+            break;
+          }
+          case 34: {
+            if (readingMMTR_ == null) {
+              ReadingMMTR = new global::openfmb.commonmodule.ReadingMMTR();
+            }
+            input.ReadMessage(ReadingMMTR);
+            break;
+          }
+          case 42: {
+            if (readingMMXU_ == null) {
+              ReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(ReadingMMXU);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser reading profile
   /// </summary>
-  public sealed partial class RecloserReadingProfile : pb::IMessage<RecloserReadingProfile> {
+  public sealed partial class RecloserReadingProfile : pb::IMessage<RecloserReadingProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserReadingProfile> _parser = new pb::MessageParser<RecloserReadingProfile>(() => new RecloserReadingProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2317,7 +1995,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[10]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2335,7 +2013,6 @@ namespace openfmb.reclosermodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public RecloserReadingProfile(RecloserReadingProfile other) : this() {
       readingMessageInfo_ = other.readingMessageInfo_ != null ? other.readingMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       recloser_ = other.recloser_ != null ? other.recloser_.Clone() : null;
       recloserReading_ = other.recloserReading_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -2360,22 +2037,8 @@ namespace openfmb.reclosermodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "recloser" field.</summary>
-    public const int RecloserFieldNumber = 3;
+    public const int RecloserFieldNumber = 2;
     private global::openfmb.reclosermodule.Recloser recloser_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2389,9 +2052,9 @@ namespace openfmb.reclosermodule {
     }
 
     /// <summary>Field number for the "recloserReading" field.</summary>
-    public const int RecloserReadingFieldNumber = 4;
+    public const int RecloserReadingFieldNumber = 3;
     private static readonly pb::FieldCodec<global::openfmb.reclosermodule.RecloserReading> _repeated_recloserReading_codec
-        = pb::FieldCodec.ForMessage(34, global::openfmb.reclosermodule.RecloserReading.Parser);
+        = pb::FieldCodec.ForMessage(26, global::openfmb.reclosermodule.RecloserReading.Parser);
     private readonly pbc::RepeatedField<global::openfmb.reclosermodule.RecloserReading> recloserReading_ = new pbc::RepeatedField<global::openfmb.reclosermodule.RecloserReading>();
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2415,7 +2078,6 @@ namespace openfmb.reclosermodule {
         return true;
       }
       if (!object.Equals(ReadingMessageInfo, other.ReadingMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(Recloser, other.Recloser)) return false;
       if(!recloserReading_.Equals(other.recloserReading_)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -2425,7 +2087,6 @@ namespace openfmb.reclosermodule {
     public override int GetHashCode() {
       int hash = 1;
       if (readingMessageInfo_ != null) hash ^= ReadingMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (recloser_ != null) hash ^= Recloser.GetHashCode();
       hash ^= recloserReading_.GetHashCode();
       if (_unknownFields != null) {
@@ -2441,32 +2102,47 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (readingMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ReadingMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (recloser_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(Recloser);
       }
       recloserReading_.WriteTo(output, _repeated_recloserReading_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (readingMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ReadingMessageInfo);
+      }
+      if (recloser_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Recloser);
+      }
+      recloserReading_.WriteTo(ref output, _repeated_recloserReading_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (readingMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (recloser_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Recloser);
@@ -2489,12 +2165,6 @@ namespace openfmb.reclosermodule {
         }
         ReadingMessageInfo.MergeFrom(other.ReadingMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.recloser_ != null) {
         if (recloser_ == null) {
           Recloser = new global::openfmb.reclosermodule.Recloser();
@@ -2507,6 +2177,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2521,33 +2194,63 @@ namespace openfmb.reclosermodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (recloser_ == null) {
               Recloser = new global::openfmb.reclosermodule.Recloser();
             }
             input.ReadMessage(Recloser);
             break;
           }
-          case 34: {
+          case 26: {
             recloserReading_.AddEntriesFrom(input, _repeated_recloserReading_codec);
             break;
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (readingMessageInfo_ == null) {
+              ReadingMessageInfo = new global::openfmb.commonmodule.ReadingMessageInfo();
+            }
+            input.ReadMessage(ReadingMessageInfo);
+            break;
+          }
+          case 18: {
+            if (recloser_ == null) {
+              Recloser = new global::openfmb.reclosermodule.Recloser();
+            }
+            input.ReadMessage(Recloser);
+            break;
+          }
+          case 26: {
+            recloserReading_.AddEntriesFrom(ref input, _repeated_recloserReading_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser status
   /// </summary>
-  public sealed partial class RecloserStatus : pb::IMessage<RecloserStatus> {
+  public sealed partial class RecloserStatus : pb::IMessage<RecloserStatus>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserStatus> _parser = new pb::MessageParser<RecloserStatus>(() => new RecloserStatus());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2555,7 +2258,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[11]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[8]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2646,6 +2349,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusValue);
@@ -2657,7 +2363,25 @@ namespace openfmb.reclosermodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusValue);
+      }
+      if (statusAndEventXCBR_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(StatusAndEventXCBR);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2696,6 +2420,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2718,14 +2445,47 @@ namespace openfmb.reclosermodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusValue_ == null) {
+              StatusValue = new global::openfmb.commonmodule.StatusValue();
+            }
+            input.ReadMessage(StatusValue);
+            break;
+          }
+          case 18: {
+            if (statusAndEventXCBR_ == null) {
+              StatusAndEventXCBR = new global::openfmb.commonmodule.StatusAndEventXCBR();
+            }
+            input.ReadMessage(StatusAndEventXCBR);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Recloser status profile
   /// </summary>
-  public sealed partial class RecloserStatusProfile : pb::IMessage<RecloserStatusProfile> {
+  public sealed partial class RecloserStatusProfile : pb::IMessage<RecloserStatusProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<RecloserStatusProfile> _parser = new pb::MessageParser<RecloserStatusProfile>(() => new RecloserStatusProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2733,7 +2493,7 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[12]; }
+      get { return global::openfmb.reclosermodule.ReclosermoduleReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2751,7 +2511,6 @@ namespace openfmb.reclosermodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public RecloserStatusProfile(RecloserStatusProfile other) : this() {
       statusMessageInfo_ = other.statusMessageInfo_ != null ? other.statusMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       recloser_ = other.recloser_ != null ? other.recloser_.Clone() : null;
       recloserStatus_ = other.recloserStatus_ != null ? other.recloserStatus_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -2776,22 +2535,8 @@ namespace openfmb.reclosermodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "recloser" field.</summary>
-    public const int RecloserFieldNumber = 3;
+    public const int RecloserFieldNumber = 2;
     private global::openfmb.reclosermodule.Recloser recloser_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2805,7 +2550,7 @@ namespace openfmb.reclosermodule {
     }
 
     /// <summary>Field number for the "recloserStatus" field.</summary>
-    public const int RecloserStatusFieldNumber = 4;
+    public const int RecloserStatusFieldNumber = 3;
     private global::openfmb.reclosermodule.RecloserStatus recloserStatus_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2832,7 +2577,6 @@ namespace openfmb.reclosermodule {
         return true;
       }
       if (!object.Equals(StatusMessageInfo, other.StatusMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(Recloser, other.Recloser)) return false;
       if (!object.Equals(RecloserStatus, other.RecloserStatus)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -2842,7 +2586,6 @@ namespace openfmb.reclosermodule {
     public override int GetHashCode() {
       int hash = 1;
       if (statusMessageInfo_ != null) hash ^= StatusMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (recloser_ != null) hash ^= Recloser.GetHashCode();
       if (recloserStatus_ != null) hash ^= RecloserStatus.GetHashCode();
       if (_unknownFields != null) {
@@ -2858,35 +2601,53 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (recloser_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(Recloser);
       }
       if (recloserStatus_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(RecloserStatus);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusMessageInfo);
+      }
+      if (recloser_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Recloser);
+      }
+      if (recloserStatus_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(RecloserStatus);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (statusMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(StatusMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (recloser_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Recloser);
@@ -2911,12 +2672,6 @@ namespace openfmb.reclosermodule {
         }
         StatusMessageInfo.MergeFrom(other.StatusMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.recloser_ != null) {
         if (recloser_ == null) {
           Recloser = new global::openfmb.reclosermodule.Recloser();
@@ -2934,6 +2689,9 @@ namespace openfmb.reclosermodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2948,20 +2706,48 @@ namespace openfmb.reclosermodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (recloser_ == null) {
               Recloser = new global::openfmb.reclosermodule.Recloser();
             }
             input.ReadMessage(Recloser);
             break;
           }
-          case 34: {
+          case 26: {
+            if (recloserStatus_ == null) {
+              RecloserStatus = new global::openfmb.reclosermodule.RecloserStatus();
+            }
+            input.ReadMessage(RecloserStatus);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusMessageInfo_ == null) {
+              StatusMessageInfo = new global::openfmb.commonmodule.StatusMessageInfo();
+            }
+            input.ReadMessage(StatusMessageInfo);
+            break;
+          }
+          case 18: {
+            if (recloser_ == null) {
+              Recloser = new global::openfmb.reclosermodule.Recloser();
+            }
+            input.ReadMessage(Recloser);
+            break;
+          }
+          case 26: {
             if (recloserStatus_ == null) {
               RecloserStatus = new global::openfmb.reclosermodule.RecloserStatus();
             }
@@ -2971,6 +2757,7 @@ namespace openfmb.reclosermodule {
         }
       }
     }
+    #endif
 
   }
 

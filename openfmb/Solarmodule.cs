@@ -28,17 +28,17 @@ namespace openfmb.solarmodule {
             "CXVtbC5wcm90bxoeZ29vZ2xlL3Byb3RvYnVmL3dyYXBwZXJzLnByb3RvGh9j",
             "b21tb25tb2R1bGUvY29tbW9ubW9kdWxlLnByb3RvItIECgpTb2xhclBvaW50",
             "EjoKGGZyZXF1ZW5jeVNldFBvaW50RW5hYmxlZBgBIAEoCzIYLmNvbW1vbm1v",
-            "ZHVsZS5Db250cm9sRFBDEjMKBG1vZGUYAiABKAsyJS5jb21tb25tb2R1bGUu",
+            "ZHVsZS5Db250cm9sU1BDEjMKBG1vZGUYAiABKAsyJS5jb21tb25tb2R1bGUu",
             "RU5HX0dyaWRDb25uZWN0TW9kZUtpbmQSLwoKcGN0SHpEcm9vcBgDIAEoCzIb",
             "Lmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEi4KCXBjdFZEcm9vcBgEIAEo",
             "CzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEikKCXJhbXBSYXRlcxgF",
             "IAEoCzIWLmNvbW1vbm1vZHVsZS5SYW1wUmF0ZRI8ChpyZWFjdGl2ZVB3clNl",
-            "dFBvaW50RW5hYmxlZBgGIAEoCzIYLmNvbW1vbm1vZHVsZS5Db250cm9sRFBD",
+            "dFBvaW50RW5hYmxlZBgGIAEoCzIYLmNvbW1vbm1vZHVsZS5Db250cm9sU1BD",
             "EjgKFnJlYWxQd3JTZXRQb2ludEVuYWJsZWQYByABKAsyGC5jb21tb25tb2R1",
-            "bGUuQ29udHJvbERQQxInCgVyZXNldBgIIAEoCzIYLmNvbW1vbm1vZHVsZS5D",
-            "b250cm9sRFBDEi8KBXN0YXRlGAkgASgLMiAuY29tbW9ubW9kdWxlLk9wdGlv",
+            "bGUuQ29udHJvbFNQQxInCgVyZXNldBgIIAEoCzIYLmNvbW1vbm1vZHVsZS5D",
+            "b250cm9sU1BDEi8KBXN0YXRlGAkgASgLMiAuY29tbW9ubW9kdWxlLk9wdGlv",
             "bmFsX1N0YXRlS2luZBI4ChZ2b2x0YWdlU2V0UG9pbnRFbmFibGVkGAogASgL",
-            "MhguY29tbW9ubW9kdWxlLkNvbnRyb2xEUEMSOwoJc3RhcnRUaW1lGAsgASgL",
+            "MhguY29tbW9ubW9kdWxlLkNvbnRyb2xTUEMSOwoJc3RhcnRUaW1lGAsgASgL",
             "Mh4uY29tbW9ubW9kdWxlLkNvbnRyb2xUaW1lc3RhbXBCCIi1GAGQtRgBIj0K",
             "CFNvbGFyQ1NHEjEKBmNydlB0cxgBIAMoCzIXLnNvbGFybW9kdWxlLlNvbGFy",
             "UG9pbnRCCIi1GAGQtRgBIkwKGFNvbGFyQ29udHJvbFNjaGVkdWxlRlNDSBIw",
@@ -52,89 +52,85 @@ namespace openfmb.solarmodule {
             "EjcKEHNvbGFyQ29udHJvbEZTQ0MYAyABKAsyHS5zb2xhcm1vZHVsZS5Tb2xh",
             "ckNvbnRyb2xGU0NDIlUKDVNvbGFySW52ZXJ0ZXISRAoTY29uZHVjdGluZ0Vx",
             "dWlwbWVudBgBIAEoCzIhLmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1aXBt",
-            "ZW50QgSAtRgBIoECChNTb2xhckNvbnRyb2xQcm9maWxlEkIKEmNvbnRyb2xN",
+            "ZW50QgSAtRgBItcBChNTb2xhckNvbnRyb2xQcm9maWxlEkIKEmNvbnRyb2xN",
             "ZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5Db250cm9sTWVzc2Fn",
-            "ZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9ubW9kdWxlLklFREII",
-            "iLUYAZC1GAESOQoMc29sYXJDb250cm9sGAMgASgLMhkuc29sYXJtb2R1bGUu",
-            "U29sYXJDb250cm9sQgiItRgBkLUYARI7Cg1zb2xhckludmVydGVyGAQgASgL",
-            "Mhouc29sYXJtb2R1bGUuU29sYXJJbnZlcnRlckIIiLUYAZC1GAE6BMDzGAEi",
-            "8gMKEFNvbGFyUG9pbnRTdGF0dXMSOgoYZnJlcXVlbmN5U2V0UG9pbnRFbmFi",
-            "bGVkGAEgASgLMhguY29tbW9ubW9kdWxlLkNvbnRyb2xEUEMSMwoEbW9kZRgC",
-            "IAEoCzIlLmNvbW1vbm1vZHVsZS5FTkdfR3JpZENvbm5lY3RNb2RlS2luZBIv",
-            "CgpwY3RIekRyb29wGAMgASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFs",
-            "dWUSLgoJcGN0VkRyb29wGAQgASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0",
-            "VmFsdWUSKQoJcmFtcFJhdGVzGAUgASgLMhYuY29tbW9ubW9kdWxlLlJhbXBS",
-            "YXRlEjwKGnJlYWN0aXZlUHdyU2V0UG9pbnRFbmFibGVkGAYgASgLMhguY29t",
-            "bW9ubW9kdWxlLkNvbnRyb2xEUEMSOAoWcmVhbFB3clNldFBvaW50RW5hYmxl",
-            "ZBgHIAEoCzIYLmNvbW1vbm1vZHVsZS5Db250cm9sRFBDEi8KBXN0YXRlGAgg",
-            "ASgLMiAuY29tbW9ubW9kdWxlLk9wdGlvbmFsX1N0YXRlS2luZBI4ChZ2b2x0",
-            "YWdlU2V0UG9pbnRFbmFibGVkGAkgASgLMhguY29tbW9ubW9kdWxlLkNvbnRy",
-            "b2xEUEMisgIKF1NvbGFyRXZlbnRBbmRTdGF0dXNaR0VOElYKHGxvZ2ljYWxO",
-            "b2RlRm9yRXZlbnRBbmRTdGF0dXMYASABKAsyKi5jb21tb25tb2R1bGUuTG9n",
-            "aWNhbE5vZGVGb3JFdmVudEFuZFN0YXR1c0IEgLUYARIpCghBdXhQd3JTdBgC",
-            "IAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNgoLRHluYW1pY1Rlc3QY",
-            "AyABKAsyIS5jb21tb25tb2R1bGUuRU5TX0R5bmFtaWNUZXN0S2luZBIoCgdF",
-            "bWdTdG9wGAQgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxIyCgtQb2lu",
-            "dFN0YXR1cxgFIAEoCzIdLnNvbGFybW9kdWxlLlNvbGFyUG9pbnRTdGF0dXMi",
-            "lAEKDlNvbGFyRXZlbnRaR0VOEksKF3NvbGFyRXZlbnRBbmRTdGF0dXNaR0VO",
-            "GAEgASgLMiQuc29sYXJtb2R1bGUuU29sYXJFdmVudEFuZFN0YXR1c1pHRU5C",
-            "BIC1GAESNQoGR3JpTW9kGAIgASgLMiUuY29tbW9ubW9kdWxlLkVOR19Hcmlk",
-            "Q29ubmVjdE1vZGVLaW5kIn8KClNvbGFyRXZlbnQSMgoKZXZlbnRWYWx1ZRgB",
-            "IAEoCzIYLmNvbW1vbm1vZHVsZS5FdmVudFZhbHVlQgSAtRgBEj0KDnNvbGFy",
-            "RXZlbnRaR0VOGAIgASgLMhsuc29sYXJtb2R1bGUuU29sYXJFdmVudFpHRU5C",
-            "CIi1GAGQtRgBIvcBChFTb2xhckV2ZW50UHJvZmlsZRI+ChBldmVudE1lc3Nh",
-            "Z2VJbmZvGAEgASgLMh4uY29tbW9ubW9kdWxlLkV2ZW50TWVzc2FnZUluZm9C",
-            "BIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9ubW9kdWxlLklFREIIiLUYAZC1",
-            "GAESNQoKc29sYXJFdmVudBgDIAEoCzIXLnNvbGFybW9kdWxlLlNvbGFyRXZl",
-            "bnRCCIi1GAGQtRgBEjsKDXNvbGFySW52ZXJ0ZXIYBCABKAsyGi5zb2xhcm1v",
-            "ZHVsZS5Tb2xhckludmVydGVyQgiItRgBkLUYAToEwPMYASL+AQoMU29sYXJS",
-            "ZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRpbmcY",
-            "ASABKAsyMC5jb21tb25tb2R1bGUuQ29uZHVjdGluZ0VxdWlwbWVudFRlcm1p",
-            "bmFsUmVhZGluZ0IEgLUYARIqCglwaGFzZU1NVE4YAiABKAsyFy5jb21tb25t",
-            "b2R1bGUuUGhhc2VNTVROEi4KC3JlYWRpbmdNTVRSGAMgASgLMhkuY29tbW9u",
-            "bW9kdWxlLlJlYWRpbmdNTVRSEi4KC3JlYWRpbmdNTVhVGAQgASgLMhkuY29t",
-            "bW9ubW9kdWxlLlJlYWRpbmdNTVhVIoECChNTb2xhclJlYWRpbmdQcm9maWxl",
-            "EkIKEnJlYWRpbmdNZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5S",
-            "ZWFkaW5nTWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9u",
-            "bW9kdWxlLklFREIIiLUYAZC1GAESOwoNc29sYXJJbnZlcnRlchgDIAEoCzIa",
-            "LnNvbGFybW9kdWxlLlNvbGFySW52ZXJ0ZXJCCIi1GAGQtRgBEjkKDHNvbGFy",
-            "UmVhZGluZxgEIAEoCzIZLnNvbGFybW9kdWxlLlNvbGFyUmVhZGluZ0IIiLUY",
-            "AZC1GAE6BMDzGAEilQEKD1NvbGFyU3RhdHVzWkdFThJLChdzb2xhckV2ZW50",
-            "QW5kU3RhdHVzWkdFThgBIAEoCzIkLnNvbGFybW9kdWxlLlNvbGFyRXZlbnRB",
-            "bmRTdGF0dXNaR0VOQgSAtRgBEjUKBkdyaU1vZBgCIAEoCzIlLmNvbW1vbm1v",
-            "ZHVsZS5FTkdfR3JpZENvbm5lY3RNb2RlS2luZCKEAQoLU29sYXJTdGF0dXMS",
-            "NAoLc3RhdHVzVmFsdWUYASABKAsyGS5jb21tb25tb2R1bGUuU3RhdHVzVmFs",
-            "dWVCBIC1GAESPwoPc29sYXJTdGF0dXNaR0VOGAIgASgLMhwuc29sYXJtb2R1",
-            "bGUuU29sYXJTdGF0dXNaR0VOQgiItRgBkLUYASL8AQoSU29sYXJTdGF0dXNQ",
-            "cm9maWxlEkAKEXN0YXR1c01lc3NhZ2VJbmZvGAEgASgLMh8uY29tbW9ubW9k",
-            "dWxlLlN0YXR1c01lc3NhZ2VJbmZvQgSAtRgBEigKA2llZBgCIAEoCzIRLmNv",
-            "bW1vbm1vZHVsZS5JRURCCIi1GAGQtRgBEjsKDXNvbGFySW52ZXJ0ZXIYAyAB",
-            "KAsyGi5zb2xhcm1vZHVsZS5Tb2xhckludmVydGVyQgiItRgBkLUYARI3Cgtz",
-            "b2xhclN0YXR1cxgEIAEoCzIYLnNvbGFybW9kdWxlLlNvbGFyU3RhdHVzQgiI",
-            "tRgBkLUYAToEwPMYAUJ+ChNvcGVuZm1iLnNvbGFybW9kdWxlUAFaT2dpdGxh",
-            "Yi5jb20vb3BlbmZtYi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3Bz",
-            "LXByb3RvYnVmL29wZW5mbWIvc29sYXJtb2R1bGWqAhNvcGVuZm1iLnNvbGFy",
-            "bW9kdWxlYgZwcm90bzM="));
+            "ZUluZm9CBIC1GAESOQoMc29sYXJDb250cm9sGAIgASgLMhkuc29sYXJtb2R1",
+            "bGUuU29sYXJDb250cm9sQgiItRgBkLUYARI7Cg1zb2xhckludmVydGVyGAMg",
+            "ASgLMhouc29sYXJtb2R1bGUuU29sYXJJbnZlcnRlckIIiLUYAZC1GAE6BMDz",
+            "GAEi7gMKEFNvbGFyUG9pbnRTdGF0dXMSOQoYZnJlcXVlbmN5U2V0UG9pbnRF",
+            "bmFibGVkGAEgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxIzCgRtb2Rl",
+            "GAIgASgLMiUuY29tbW9ubW9kdWxlLkVOR19HcmlkQ29ubmVjdE1vZGVLaW5k",
+            "Ei8KCnBjdEh6RHJvb3AYAyABKAsyGy5nb29nbGUucHJvdG9idWYuRmxvYXRW",
+            "YWx1ZRIuCglwY3RWRHJvb3AYBCABKAsyGy5nb29nbGUucHJvdG9idWYuRmxv",
+            "YXRWYWx1ZRIpCglyYW1wUmF0ZXMYBSABKAsyFi5jb21tb25tb2R1bGUuUmFt",
+            "cFJhdGUSOwoacmVhY3RpdmVQd3JTZXRQb2ludEVuYWJsZWQYBiABKAsyFy5j",
+            "b21tb25tb2R1bGUuU3RhdHVzU1BTEjcKFnJlYWxQd3JTZXRQb2ludEVuYWJs",
+            "ZWQYByABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEi8KBXN0YXRlGAgg",
+            "ASgLMiAuY29tbW9ubW9kdWxlLk9wdGlvbmFsX1N0YXRlS2luZBI3ChZ2b2x0",
+            "YWdlU2V0UG9pbnRFbmFibGVkGAkgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1",
+            "c1NQUyKyAgoXU29sYXJFdmVudEFuZFN0YXR1c1pHRU4SVgocbG9naWNhbE5v",
+            "ZGVGb3JFdmVudEFuZFN0YXR1cxgBIAEoCzIqLmNvbW1vbm1vZHVsZS5Mb2dp",
+            "Y2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzQgSAtRgBEikKCEF1eFB3clN0GAIg",
+            "ASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxI2CgtEeW5hbWljVGVzdBgD",
+            "IAEoCzIhLmNvbW1vbm1vZHVsZS5FTlNfRHluYW1pY1Rlc3RLaW5kEigKB0Vt",
+            "Z1N0b3AYBCABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEjIKC1BvaW50",
+            "U3RhdHVzGAUgASgLMh0uc29sYXJtb2R1bGUuU29sYXJQb2ludFN0YXR1cyKU",
+            "AQoOU29sYXJFdmVudFpHRU4SSwoXc29sYXJFdmVudEFuZFN0YXR1c1pHRU4Y",
+            "ASABKAsyJC5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50QW5kU3RhdHVzWkdFTkIE",
+            "gLUYARI1CgZHcmlNb2QYAiABKAsyJS5jb21tb25tb2R1bGUuRU5HX0dyaWRD",
+            "b25uZWN0TW9kZUtpbmQidQoKU29sYXJFdmVudBIyCgpldmVudFZhbHVlGAEg",
+            "ASgLMhguY29tbW9ubW9kdWxlLkV2ZW50VmFsdWVCBIC1GAESMwoOc29sYXJF",
+            "dmVudFpHRU4YAiABKAsyGy5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50WkdFTiLN",
+            "AQoRU29sYXJFdmVudFByb2ZpbGUSPgoQZXZlbnRNZXNzYWdlSW5mbxgBIAEo",
+            "CzIeLmNvbW1vbm1vZHVsZS5FdmVudE1lc3NhZ2VJbmZvQgSAtRgBEjUKCnNv",
+            "bGFyRXZlbnQYAiABKAsyFy5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50QgiItRgB",
+            "kLUYARI7Cg1zb2xhckludmVydGVyGAMgASgLMhouc29sYXJtb2R1bGUuU29s",
+            "YXJJbnZlcnRlckIIiLUYAZC1GAE6BMDzGAEi/gEKDFNvbGFyUmVhZGluZxJi",
+            "CiJjb25kdWN0aW5nRXF1aXBtZW50VGVybWluYWxSZWFkaW5nGAEgASgLMjAu",
+            "Y29tbW9ubW9kdWxlLkNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRp",
+            "bmdCBIC1GAESKgoJcGhhc2VNTVROGAIgASgLMhcuY29tbW9ubW9kdWxlLlBo",
+            "YXNlTU1UThIuCgtyZWFkaW5nTU1UUhgDIAEoCzIZLmNvbW1vbm1vZHVsZS5S",
+            "ZWFkaW5nTU1UUhIuCgtyZWFkaW5nTU1YVRgEIAEoCzIZLmNvbW1vbm1vZHVs",
+            "ZS5SZWFkaW5nTU1YVSLXAQoTU29sYXJSZWFkaW5nUHJvZmlsZRJCChJyZWFk",
+            "aW5nTWVzc2FnZUluZm8YASABKAsyIC5jb21tb25tb2R1bGUuUmVhZGluZ01l",
+            "c3NhZ2VJbmZvQgSAtRgBEjsKDXNvbGFySW52ZXJ0ZXIYAiABKAsyGi5zb2xh",
+            "cm1vZHVsZS5Tb2xhckludmVydGVyQgiItRgBkLUYARI5Cgxzb2xhclJlYWRp",
+            "bmcYAyABKAsyGS5zb2xhcm1vZHVsZS5Tb2xhclJlYWRpbmdCCIi1GAGQtRgB",
+            "OgTA8xgBIpUBCg9Tb2xhclN0YXR1c1pHRU4SSwoXc29sYXJFdmVudEFuZFN0",
+            "YXR1c1pHRU4YASABKAsyJC5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50QW5kU3Rh",
+            "dHVzWkdFTkIEgLUYARI1CgZHcmlNb2QYAiABKAsyJS5jb21tb25tb2R1bGUu",
+            "RU5HX0dyaWRDb25uZWN0TW9kZUtpbmQiegoLU29sYXJTdGF0dXMSNAoLc3Rh",
+            "dHVzVmFsdWUYASABKAsyGS5jb21tb25tb2R1bGUuU3RhdHVzVmFsdWVCBIC1",
+            "GAESNQoPc29sYXJTdGF0dXNaR0VOGAIgASgLMhwuc29sYXJtb2R1bGUuU29s",
+            "YXJTdGF0dXNaR0VOItIBChJTb2xhclN0YXR1c1Byb2ZpbGUSQAoRc3RhdHVz",
+            "TWVzc2FnZUluZm8YASABKAsyHy5jb21tb25tb2R1bGUuU3RhdHVzTWVzc2Fn",
+            "ZUluZm9CBIC1GAESOwoNc29sYXJJbnZlcnRlchgCIAEoCzIaLnNvbGFybW9k",
+            "dWxlLlNvbGFySW52ZXJ0ZXJCCIi1GAGQtRgBEjcKC3NvbGFyU3RhdHVzGAMg",
+            "ASgLMhguc29sYXJtb2R1bGUuU29sYXJTdGF0dXNCCIi1GAGQtRgBOgTA8xgB",
+            "QoEBChNvcGVuZm1iLnNvbGFybW9kdWxlUAFaUmdpdGxhYi5jb20vb3BlbmZt",
+            "Yi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3RvYnVmL3Yy",
+            "L29wZW5mbWIvc29sYXJtb2R1bGWqAhNvcGVuZm1iLnNvbGFybW9kdWxlYgZw",
+            "cm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarPoint), global::openfmb.solarmodule.SolarPoint.Parser, new[]{ "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "Reset", "State", "VoltageSetPointEnabled", "StartTime" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarCSG), global::openfmb.solarmodule.SolarCSG.Parser, new[]{ "CrvPts" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControlScheduleFSCH), global::openfmb.solarmodule.SolarControlScheduleFSCH.Parser, new[]{ "ValDCSG" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControlFSCC), global::openfmb.solarmodule.SolarControlFSCC.Parser, new[]{ "ControlFSCC", "SolarControlScheduleFSCH" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControl), global::openfmb.solarmodule.SolarControl.Parser, new[]{ "ControlValue", "Check", "SolarControlFSCC" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarInverter), global::openfmb.solarmodule.SolarInverter.Parser, new[]{ "ConductingEquipment" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControlProfile), global::openfmb.solarmodule.SolarControlProfile.Parser, new[]{ "ControlMessageInfo", "Ied", "SolarControl", "SolarInverter" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarPointStatus), global::openfmb.solarmodule.SolarPointStatus.Parser, new[]{ "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "VoltageSetPointEnabled" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventAndStatusZGEN), global::openfmb.solarmodule.SolarEventAndStatusZGEN.Parser, new[]{ "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "PointStatus" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventZGEN), global::openfmb.solarmodule.SolarEventZGEN.Parser, new[]{ "SolarEventAndStatusZGEN", "GriMod" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEvent), global::openfmb.solarmodule.SolarEvent.Parser, new[]{ "EventValue", "SolarEventZGEN" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventProfile), global::openfmb.solarmodule.SolarEventProfile.Parser, new[]{ "EventMessageInfo", "Ied", "SolarEvent", "SolarInverter" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReading), global::openfmb.solarmodule.SolarReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReadingProfile), global::openfmb.solarmodule.SolarReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Ied", "SolarInverter", "SolarReading" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatusZGEN), global::openfmb.solarmodule.SolarStatusZGEN.Parser, new[]{ "SolarEventAndStatusZGEN", "GriMod" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatus), global::openfmb.solarmodule.SolarStatus.Parser, new[]{ "StatusValue", "SolarStatusZGEN" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatusProfile), global::openfmb.solarmodule.SolarStatusProfile.Parser, new[]{ "StatusMessageInfo", "Ied", "SolarInverter", "SolarStatus" }, null, null, null)
+          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarPoint), global::openfmb.solarmodule.SolarPoint.Parser, new[]{ "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "Reset", "State", "VoltageSetPointEnabled", "StartTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarCSG), global::openfmb.solarmodule.SolarCSG.Parser, new[]{ "CrvPts" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControlScheduleFSCH), global::openfmb.solarmodule.SolarControlScheduleFSCH.Parser, new[]{ "ValDCSG" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControlFSCC), global::openfmb.solarmodule.SolarControlFSCC.Parser, new[]{ "ControlFSCC", "SolarControlScheduleFSCH" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControl), global::openfmb.solarmodule.SolarControl.Parser, new[]{ "ControlValue", "Check", "SolarControlFSCC" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarInverter), global::openfmb.solarmodule.SolarInverter.Parser, new[]{ "ConductingEquipment" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarControlProfile), global::openfmb.solarmodule.SolarControlProfile.Parser, new[]{ "ControlMessageInfo", "SolarControl", "SolarInverter" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarPointStatus), global::openfmb.solarmodule.SolarPointStatus.Parser, new[]{ "FrequencySetPointEnabled", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "VoltageSetPointEnabled" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventAndStatusZGEN), global::openfmb.solarmodule.SolarEventAndStatusZGEN.Parser, new[]{ "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "PointStatus" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventZGEN), global::openfmb.solarmodule.SolarEventZGEN.Parser, new[]{ "SolarEventAndStatusZGEN", "GriMod" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEvent), global::openfmb.solarmodule.SolarEvent.Parser, new[]{ "EventValue", "SolarEventZGEN" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventProfile), global::openfmb.solarmodule.SolarEventProfile.Parser, new[]{ "EventMessageInfo", "SolarEvent", "SolarInverter" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReading), global::openfmb.solarmodule.SolarReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReadingProfile), global::openfmb.solarmodule.SolarReadingProfile.Parser, new[]{ "ReadingMessageInfo", "SolarInverter", "SolarReading" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatusZGEN), global::openfmb.solarmodule.SolarStatusZGEN.Parser, new[]{ "SolarEventAndStatusZGEN", "GriMod" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatus), global::openfmb.solarmodule.SolarStatus.Parser, new[]{ "StatusValue", "SolarStatusZGEN" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatusProfile), global::openfmb.solarmodule.SolarStatusProfile.Parser, new[]{ "StatusMessageInfo", "SolarInverter", "SolarStatus" }, null, null, null, null)
           }));
     }
     #endregion
@@ -144,7 +140,11 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
-  public sealed partial class SolarPoint : pb::IMessage<SolarPoint> {
+  public sealed partial class SolarPoint : pb::IMessage<SolarPoint>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarPoint> _parser = new pb::MessageParser<SolarPoint>(() => new SolarPoint());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -190,12 +190,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "frequencySetPointEnabled" field.</summary>
     public const int FrequencySetPointEnabledFieldNumber = 1;
-    private global::openfmb.commonmodule.ControlDPC frequencySetPointEnabled_;
+    private global::openfmb.commonmodule.ControlSPC frequencySetPointEnabled_;
     /// <summary>
     /// Enable frequency set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC FrequencySetPointEnabled {
+    public global::openfmb.commonmodule.ControlSPC FrequencySetPointEnabled {
       get { return frequencySetPointEnabled_; }
       set {
         frequencySetPointEnabled_ = value;
@@ -264,12 +264,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "reactivePwrSetPointEnabled" field.</summary>
     public const int ReactivePwrSetPointEnabledFieldNumber = 6;
-    private global::openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
+    private global::openfmb.commonmodule.ControlSPC reactivePwrSetPointEnabled_;
     /// <summary>
     /// Enable reactive power set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC ReactivePwrSetPointEnabled {
+    public global::openfmb.commonmodule.ControlSPC ReactivePwrSetPointEnabled {
       get { return reactivePwrSetPointEnabled_; }
       set {
         reactivePwrSetPointEnabled_ = value;
@@ -278,12 +278,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "realPwrSetPointEnabled" field.</summary>
     public const int RealPwrSetPointEnabledFieldNumber = 7;
-    private global::openfmb.commonmodule.ControlDPC realPwrSetPointEnabled_;
+    private global::openfmb.commonmodule.ControlSPC realPwrSetPointEnabled_;
     /// <summary>
     /// Enable real power set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC RealPwrSetPointEnabled {
+    public global::openfmb.commonmodule.ControlSPC RealPwrSetPointEnabled {
       get { return realPwrSetPointEnabled_; }
       set {
         realPwrSetPointEnabled_ = value;
@@ -292,12 +292,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "reset" field.</summary>
     public const int ResetFieldNumber = 8;
-    private global::openfmb.commonmodule.ControlDPC reset_;
+    private global::openfmb.commonmodule.ControlSPC reset_;
     /// <summary>
     /// Reset device
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC Reset {
+    public global::openfmb.commonmodule.ControlSPC Reset {
       get { return reset_; }
       set {
         reset_ = value;
@@ -320,12 +320,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "voltageSetPointEnabled" field.</summary>
     public const int VoltageSetPointEnabledFieldNumber = 10;
-    private global::openfmb.commonmodule.ControlDPC voltageSetPointEnabled_;
+    private global::openfmb.commonmodule.ControlSPC voltageSetPointEnabled_;
     /// <summary>
     /// Enable voltage set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC VoltageSetPointEnabled {
+    public global::openfmb.commonmodule.ControlSPC VoltageSetPointEnabled {
       get { return voltageSetPointEnabled_; }
       set {
         voltageSetPointEnabled_ = value;
@@ -400,6 +400,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (frequencySetPointEnabled_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(FrequencySetPointEnabled);
@@ -445,7 +448,59 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (frequencySetPointEnabled_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(FrequencySetPointEnabled);
+      }
+      if (mode_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Mode);
+      }
+      if (pctHzDroop_ != null) {
+        _single_pctHzDroop_codec.WriteTagAndValue(ref output, PctHzDroop);
+      }
+      if (pctVDroop_ != null) {
+        _single_pctVDroop_codec.WriteTagAndValue(ref output, PctVDroop);
+      }
+      if (rampRates_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(RampRates);
+      }
+      if (reactivePwrSetPointEnabled_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ReactivePwrSetPointEnabled);
+      }
+      if (realPwrSetPointEnabled_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(RealPwrSetPointEnabled);
+      }
+      if (reset_ != null) {
+        output.WriteRawTag(66);
+        output.WriteMessage(Reset);
+      }
+      if (state_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(State);
+      }
+      if (voltageSetPointEnabled_ != null) {
+        output.WriteRawTag(82);
+        output.WriteMessage(VoltageSetPointEnabled);
+      }
+      if (startTime_ != null) {
+        output.WriteRawTag(90);
+        output.WriteMessage(StartTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -496,7 +551,7 @@ namespace openfmb.solarmodule {
       }
       if (other.frequencySetPointEnabled_ != null) {
         if (frequencySetPointEnabled_ == null) {
-          FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
         }
         FrequencySetPointEnabled.MergeFrom(other.FrequencySetPointEnabled);
       }
@@ -524,19 +579,19 @@ namespace openfmb.solarmodule {
       }
       if (other.reactivePwrSetPointEnabled_ != null) {
         if (reactivePwrSetPointEnabled_ == null) {
-          ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
         }
         ReactivePwrSetPointEnabled.MergeFrom(other.ReactivePwrSetPointEnabled);
       }
       if (other.realPwrSetPointEnabled_ != null) {
         if (realPwrSetPointEnabled_ == null) {
-          RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
         }
         RealPwrSetPointEnabled.MergeFrom(other.RealPwrSetPointEnabled);
       }
       if (other.reset_ != null) {
         if (reset_ == null) {
-          Reset = new global::openfmb.commonmodule.ControlDPC();
+          Reset = new global::openfmb.commonmodule.ControlSPC();
         }
         Reset.MergeFrom(other.Reset);
       }
@@ -548,7 +603,7 @@ namespace openfmb.solarmodule {
       }
       if (other.voltageSetPointEnabled_ != null) {
         if (voltageSetPointEnabled_ == null) {
-          VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
         }
         VoltageSetPointEnabled.MergeFrom(other.VoltageSetPointEnabled);
       }
@@ -563,6 +618,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -571,7 +629,7 @@ namespace openfmb.solarmodule {
             break;
           case 10: {
             if (frequencySetPointEnabled_ == null) {
-              FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
             }
             input.ReadMessage(FrequencySetPointEnabled);
             break;
@@ -606,21 +664,21 @@ namespace openfmb.solarmodule {
           }
           case 50: {
             if (reactivePwrSetPointEnabled_ == null) {
-              ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
             }
             input.ReadMessage(ReactivePwrSetPointEnabled);
             break;
           }
           case 58: {
             if (realPwrSetPointEnabled_ == null) {
-              RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
             }
             input.ReadMessage(RealPwrSetPointEnabled);
             break;
           }
           case 66: {
             if (reset_ == null) {
-              Reset = new global::openfmb.commonmodule.ControlDPC();
+              Reset = new global::openfmb.commonmodule.ControlSPC();
             }
             input.ReadMessage(Reset);
             break;
@@ -634,7 +692,98 @@ namespace openfmb.solarmodule {
           }
           case 82: {
             if (voltageSetPointEnabled_ == null) {
-              VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(VoltageSetPointEnabled);
+            break;
+          }
+          case 90: {
+            if (startTime_ == null) {
+              StartTime = new global::openfmb.commonmodule.ControlTimestamp();
+            }
+            input.ReadMessage(StartTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (frequencySetPointEnabled_ == null) {
+              FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(FrequencySetPointEnabled);
+            break;
+          }
+          case 18: {
+            if (mode_ == null) {
+              Mode = new global::openfmb.commonmodule.ENG_GridConnectModeKind();
+            }
+            input.ReadMessage(Mode);
+            break;
+          }
+          case 26: {
+            float? value = _single_pctHzDroop_codec.Read(ref input);
+            if (pctHzDroop_ == null || value != 0F) {
+              PctHzDroop = value;
+            }
+            break;
+          }
+          case 34: {
+            float? value = _single_pctVDroop_codec.Read(ref input);
+            if (pctVDroop_ == null || value != 0F) {
+              PctVDroop = value;
+            }
+            break;
+          }
+          case 42: {
+            if (rampRates_ == null) {
+              RampRates = new global::openfmb.commonmodule.RampRate();
+            }
+            input.ReadMessage(RampRates);
+            break;
+          }
+          case 50: {
+            if (reactivePwrSetPointEnabled_ == null) {
+              ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(ReactivePwrSetPointEnabled);
+            break;
+          }
+          case 58: {
+            if (realPwrSetPointEnabled_ == null) {
+              RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(RealPwrSetPointEnabled);
+            break;
+          }
+          case 66: {
+            if (reset_ == null) {
+              Reset = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(Reset);
+            break;
+          }
+          case 74: {
+            if (state_ == null) {
+              State = new global::openfmb.commonmodule.Optional_StateKind();
+            }
+            input.ReadMessage(State);
+            break;
+          }
+          case 82: {
+            if (voltageSetPointEnabled_ == null) {
+              VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlSPC();
             }
             input.ReadMessage(VoltageSetPointEnabled);
             break;
@@ -649,13 +798,18 @@ namespace openfmb.solarmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
-  public sealed partial class SolarCSG : pb::IMessage<SolarCSG> {
+  public sealed partial class SolarCSG : pb::IMessage<SolarCSG>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarCSG> _parser = new pb::MessageParser<SolarCSG>(() => new SolarCSG());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -736,11 +890,25 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       crvPts_.WriteTo(output, _repeated_crvPts_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      crvPts_.WriteTo(ref output, _repeated_crvPts_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -763,6 +931,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -775,14 +946,37 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            crvPts_.AddEntriesFrom(ref input, _repeated_crvPts_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// OpenFMB specialization for control schedule using:  LN: Schedule   Name: FSCH
   /// </summary>
-  public sealed partial class SolarControlScheduleFSCH : pb::IMessage<SolarControlScheduleFSCH> {
+  public sealed partial class SolarControlScheduleFSCH : pb::IMessage<SolarControlScheduleFSCH>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarControlScheduleFSCH> _parser = new pb::MessageParser<SolarControlScheduleFSCH>(() => new SolarControlScheduleFSCH());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -864,6 +1058,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (valDCSG_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ValDCSG);
@@ -871,7 +1068,21 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (valDCSG_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ValDCSG);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -901,6 +1112,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -916,14 +1130,40 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (valDCSG_ == null) {
+              ValDCSG = new global::openfmb.solarmodule.SolarCSG();
+            }
+            input.ReadMessage(ValDCSG);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Specialized 61850 FSCC class.  LN: Schedule controller   Name: FSCC
   /// </summary>
-  public sealed partial class SolarControlFSCC : pb::IMessage<SolarControlFSCC> {
+  public sealed partial class SolarControlFSCC : pb::IMessage<SolarControlFSCC>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarControlFSCC> _parser = new pb::MessageParser<SolarControlFSCC>(() => new SolarControlFSCC());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1022,6 +1262,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlFSCC_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlFSCC);
@@ -1033,7 +1276,25 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlFSCC_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlFSCC);
+      }
+      if (solarControlScheduleFSCH_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarControlScheduleFSCH);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1072,6 +1333,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1094,14 +1358,47 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlFSCC_ == null) {
+              ControlFSCC = new global::openfmb.commonmodule.ControlFSCC();
+            }
+            input.ReadMessage(ControlFSCC);
+            break;
+          }
+          case 18: {
+            if (solarControlScheduleFSCH_ == null) {
+              SolarControlScheduleFSCH = new global::openfmb.solarmodule.SolarControlScheduleFSCH();
+            }
+            input.ReadMessage(SolarControlScheduleFSCH);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar control
   /// </summary>
-  public sealed partial class SolarControl : pb::IMessage<SolarControl> {
+  public sealed partial class SolarControl : pb::IMessage<SolarControl>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarControl> _parser = new pb::MessageParser<SolarControl>(() => new SolarControl());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1217,6 +1514,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlValue);
@@ -1232,7 +1532,29 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlValue);
+      }
+      if (check_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Check);
+      }
+      if (solarControlFSCC_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SolarControlFSCC);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1280,6 +1602,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1309,14 +1634,54 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlValue_ == null) {
+              ControlValue = new global::openfmb.commonmodule.ControlValue();
+            }
+            input.ReadMessage(ControlValue);
+            break;
+          }
+          case 18: {
+            if (check_ == null) {
+              Check = new global::openfmb.commonmodule.CheckConditions();
+            }
+            input.ReadMessage(Check);
+            break;
+          }
+          case 26: {
+            if (solarControlFSCC_ == null) {
+              SolarControlFSCC = new global::openfmb.solarmodule.SolarControlFSCC();
+            }
+            input.ReadMessage(SolarControlFSCC);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
-  public sealed partial class SolarInverter : pb::IMessage<SolarInverter> {
+  public sealed partial class SolarInverter : pb::IMessage<SolarInverter>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarInverter> _parser = new pb::MessageParser<SolarInverter>(() => new SolarInverter());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1398,6 +1763,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipment_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipment);
@@ -1405,7 +1773,21 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1435,6 +1817,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1450,14 +1835,40 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar control profile
   /// </summary>
-  public sealed partial class SolarControlProfile : pb::IMessage<SolarControlProfile> {
+  public sealed partial class SolarControlProfile : pb::IMessage<SolarControlProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarControlProfile> _parser = new pb::MessageParser<SolarControlProfile>(() => new SolarControlProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1483,7 +1894,6 @@ namespace openfmb.solarmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SolarControlProfile(SolarControlProfile other) : this() {
       controlMessageInfo_ = other.controlMessageInfo_ != null ? other.controlMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       solarControl_ = other.solarControl_ != null ? other.solarControl_.Clone() : null;
       solarInverter_ = other.solarInverter_ != null ? other.solarInverter_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -1508,22 +1918,8 @@ namespace openfmb.solarmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "solarControl" field.</summary>
-    public const int SolarControlFieldNumber = 3;
+    public const int SolarControlFieldNumber = 2;
     private global::openfmb.solarmodule.SolarControl solarControl_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1537,7 +1933,7 @@ namespace openfmb.solarmodule {
     }
 
     /// <summary>Field number for the "solarInverter" field.</summary>
-    public const int SolarInverterFieldNumber = 4;
+    public const int SolarInverterFieldNumber = 3;
     private global::openfmb.solarmodule.SolarInverter solarInverter_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1564,7 +1960,6 @@ namespace openfmb.solarmodule {
         return true;
       }
       if (!object.Equals(ControlMessageInfo, other.ControlMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(SolarControl, other.SolarControl)) return false;
       if (!object.Equals(SolarInverter, other.SolarInverter)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -1574,7 +1969,6 @@ namespace openfmb.solarmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (controlMessageInfo_ != null) hash ^= ControlMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (solarControl_ != null) hash ^= SolarControl.GetHashCode();
       if (solarInverter_ != null) hash ^= SolarInverter.GetHashCode();
       if (_unknownFields != null) {
@@ -1590,35 +1984,53 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (solarControl_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(SolarControl);
       }
       if (solarInverter_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SolarInverter);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlMessageInfo);
+      }
+      if (solarControl_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarControl);
+      }
+      if (solarInverter_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SolarInverter);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (controlMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (solarControl_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(SolarControl);
@@ -1643,12 +2055,6 @@ namespace openfmb.solarmodule {
         }
         ControlMessageInfo.MergeFrom(other.ControlMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.solarControl_ != null) {
         if (solarControl_ == null) {
           SolarControl = new global::openfmb.solarmodule.SolarControl();
@@ -1666,6 +2072,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1680,20 +2089,48 @@ namespace openfmb.solarmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (solarControl_ == null) {
               SolarControl = new global::openfmb.solarmodule.SolarControl();
             }
             input.ReadMessage(SolarControl);
             break;
           }
-          case 34: {
+          case 26: {
+            if (solarInverter_ == null) {
+              SolarInverter = new global::openfmb.solarmodule.SolarInverter();
+            }
+            input.ReadMessage(SolarInverter);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlMessageInfo_ == null) {
+              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
+            }
+            input.ReadMessage(ControlMessageInfo);
+            break;
+          }
+          case 18: {
+            if (solarControl_ == null) {
+              SolarControl = new global::openfmb.solarmodule.SolarControl();
+            }
+            input.ReadMessage(SolarControl);
+            break;
+          }
+          case 26: {
             if (solarInverter_ == null) {
               SolarInverter = new global::openfmb.solarmodule.SolarInverter();
             }
@@ -1703,13 +2140,18 @@ namespace openfmb.solarmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Point definition (Point)
   /// </summary>
-  public sealed partial class SolarPointStatus : pb::IMessage<SolarPointStatus> {
+  public sealed partial class SolarPointStatus : pb::IMessage<SolarPointStatus>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarPointStatus> _parser = new pb::MessageParser<SolarPointStatus>(() => new SolarPointStatus());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1753,12 +2195,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "frequencySetPointEnabled" field.</summary>
     public const int FrequencySetPointEnabledFieldNumber = 1;
-    private global::openfmb.commonmodule.ControlDPC frequencySetPointEnabled_;
+    private global::openfmb.commonmodule.StatusSPS frequencySetPointEnabled_;
     /// <summary>
     /// Enable frequency set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC FrequencySetPointEnabled {
+    public global::openfmb.commonmodule.StatusSPS FrequencySetPointEnabled {
       get { return frequencySetPointEnabled_; }
       set {
         frequencySetPointEnabled_ = value;
@@ -1827,12 +2269,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "reactivePwrSetPointEnabled" field.</summary>
     public const int ReactivePwrSetPointEnabledFieldNumber = 6;
-    private global::openfmb.commonmodule.ControlDPC reactivePwrSetPointEnabled_;
+    private global::openfmb.commonmodule.StatusSPS reactivePwrSetPointEnabled_;
     /// <summary>
     /// Enable reactive power set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC ReactivePwrSetPointEnabled {
+    public global::openfmb.commonmodule.StatusSPS ReactivePwrSetPointEnabled {
       get { return reactivePwrSetPointEnabled_; }
       set {
         reactivePwrSetPointEnabled_ = value;
@@ -1841,12 +2283,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "realPwrSetPointEnabled" field.</summary>
     public const int RealPwrSetPointEnabledFieldNumber = 7;
-    private global::openfmb.commonmodule.ControlDPC realPwrSetPointEnabled_;
+    private global::openfmb.commonmodule.StatusSPS realPwrSetPointEnabled_;
     /// <summary>
     /// Enable real power set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC RealPwrSetPointEnabled {
+    public global::openfmb.commonmodule.StatusSPS RealPwrSetPointEnabled {
       get { return realPwrSetPointEnabled_; }
       set {
         realPwrSetPointEnabled_ = value;
@@ -1869,12 +2311,12 @@ namespace openfmb.solarmodule {
 
     /// <summary>Field number for the "voltageSetPointEnabled" field.</summary>
     public const int VoltageSetPointEnabledFieldNumber = 9;
-    private global::openfmb.commonmodule.ControlDPC voltageSetPointEnabled_;
+    private global::openfmb.commonmodule.StatusSPS voltageSetPointEnabled_;
     /// <summary>
     /// Enable voltage set point
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC VoltageSetPointEnabled {
+    public global::openfmb.commonmodule.StatusSPS VoltageSetPointEnabled {
       get { return voltageSetPointEnabled_; }
       set {
         voltageSetPointEnabled_ = value;
@@ -1931,6 +2373,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (frequencySetPointEnabled_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(FrequencySetPointEnabled);
@@ -1968,7 +2413,51 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (frequencySetPointEnabled_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(FrequencySetPointEnabled);
+      }
+      if (mode_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Mode);
+      }
+      if (pctHzDroop_ != null) {
+        _single_pctHzDroop_codec.WriteTagAndValue(ref output, PctHzDroop);
+      }
+      if (pctVDroop_ != null) {
+        _single_pctVDroop_codec.WriteTagAndValue(ref output, PctVDroop);
+      }
+      if (rampRates_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(RampRates);
+      }
+      if (reactivePwrSetPointEnabled_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ReactivePwrSetPointEnabled);
+      }
+      if (realPwrSetPointEnabled_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(RealPwrSetPointEnabled);
+      }
+      if (state_ != null) {
+        output.WriteRawTag(66);
+        output.WriteMessage(State);
+      }
+      if (voltageSetPointEnabled_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(VoltageSetPointEnabled);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2013,7 +2502,7 @@ namespace openfmb.solarmodule {
       }
       if (other.frequencySetPointEnabled_ != null) {
         if (frequencySetPointEnabled_ == null) {
-          FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          FrequencySetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
         }
         FrequencySetPointEnabled.MergeFrom(other.FrequencySetPointEnabled);
       }
@@ -2041,13 +2530,13 @@ namespace openfmb.solarmodule {
       }
       if (other.reactivePwrSetPointEnabled_ != null) {
         if (reactivePwrSetPointEnabled_ == null) {
-          ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
         }
         ReactivePwrSetPointEnabled.MergeFrom(other.ReactivePwrSetPointEnabled);
       }
       if (other.realPwrSetPointEnabled_ != null) {
         if (realPwrSetPointEnabled_ == null) {
-          RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          RealPwrSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
         }
         RealPwrSetPointEnabled.MergeFrom(other.RealPwrSetPointEnabled);
       }
@@ -2059,7 +2548,7 @@ namespace openfmb.solarmodule {
       }
       if (other.voltageSetPointEnabled_ != null) {
         if (voltageSetPointEnabled_ == null) {
-          VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+          VoltageSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
         }
         VoltageSetPointEnabled.MergeFrom(other.VoltageSetPointEnabled);
       }
@@ -2068,6 +2557,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2076,7 +2568,7 @@ namespace openfmb.solarmodule {
             break;
           case 10: {
             if (frequencySetPointEnabled_ == null) {
-              FrequencySetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              FrequencySetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
             }
             input.ReadMessage(FrequencySetPointEnabled);
             break;
@@ -2111,14 +2603,14 @@ namespace openfmb.solarmodule {
           }
           case 50: {
             if (reactivePwrSetPointEnabled_ == null) {
-              ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
             }
             input.ReadMessage(ReactivePwrSetPointEnabled);
             break;
           }
           case 58: {
             if (realPwrSetPointEnabled_ == null) {
-              RealPwrSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              RealPwrSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
             }
             input.ReadMessage(RealPwrSetPointEnabled);
             break;
@@ -2132,7 +2624,84 @@ namespace openfmb.solarmodule {
           }
           case 74: {
             if (voltageSetPointEnabled_ == null) {
-              VoltageSetPointEnabled = new global::openfmb.commonmodule.ControlDPC();
+              VoltageSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
+            }
+            input.ReadMessage(VoltageSetPointEnabled);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (frequencySetPointEnabled_ == null) {
+              FrequencySetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
+            }
+            input.ReadMessage(FrequencySetPointEnabled);
+            break;
+          }
+          case 18: {
+            if (mode_ == null) {
+              Mode = new global::openfmb.commonmodule.ENG_GridConnectModeKind();
+            }
+            input.ReadMessage(Mode);
+            break;
+          }
+          case 26: {
+            float? value = _single_pctHzDroop_codec.Read(ref input);
+            if (pctHzDroop_ == null || value != 0F) {
+              PctHzDroop = value;
+            }
+            break;
+          }
+          case 34: {
+            float? value = _single_pctVDroop_codec.Read(ref input);
+            if (pctVDroop_ == null || value != 0F) {
+              PctVDroop = value;
+            }
+            break;
+          }
+          case 42: {
+            if (rampRates_ == null) {
+              RampRates = new global::openfmb.commonmodule.RampRate();
+            }
+            input.ReadMessage(RampRates);
+            break;
+          }
+          case 50: {
+            if (reactivePwrSetPointEnabled_ == null) {
+              ReactivePwrSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
+            }
+            input.ReadMessage(ReactivePwrSetPointEnabled);
+            break;
+          }
+          case 58: {
+            if (realPwrSetPointEnabled_ == null) {
+              RealPwrSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
+            }
+            input.ReadMessage(RealPwrSetPointEnabled);
+            break;
+          }
+          case 66: {
+            if (state_ == null) {
+              State = new global::openfmb.commonmodule.Optional_StateKind();
+            }
+            input.ReadMessage(State);
+            break;
+          }
+          case 74: {
+            if (voltageSetPointEnabled_ == null) {
+              VoltageSetPointEnabled = new global::openfmb.commonmodule.StatusSPS();
             }
             input.ReadMessage(VoltageSetPointEnabled);
             break;
@@ -2140,13 +2709,18 @@ namespace openfmb.solarmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
-  public sealed partial class SolarEventAndStatusZGEN : pb::IMessage<SolarEventAndStatusZGEN> {
+  public sealed partial class SolarEventAndStatusZGEN : pb::IMessage<SolarEventAndStatusZGEN>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarEventAndStatusZGEN> _parser = new pb::MessageParser<SolarEventAndStatusZGEN>(() => new SolarEventAndStatusZGEN());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2296,6 +2870,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (logicalNodeForEventAndStatus_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(LogicalNodeForEventAndStatus);
@@ -2319,7 +2896,37 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNodeForEventAndStatus_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNodeForEventAndStatus);
+      }
+      if (auxPwrSt_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(AuxPwrSt);
+      }
+      if (dynamicTest_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(DynamicTest);
+      }
+      if (emgStop_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(EmgStop);
+      }
+      if (pointStatus_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(PointStatus);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2385,6 +2992,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2428,14 +3038,68 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNodeForEventAndStatus_ == null) {
+              LogicalNodeForEventAndStatus = new global::openfmb.commonmodule.LogicalNodeForEventAndStatus();
+            }
+            input.ReadMessage(LogicalNodeForEventAndStatus);
+            break;
+          }
+          case 18: {
+            if (auxPwrSt_ == null) {
+              AuxPwrSt = new global::openfmb.commonmodule.StatusSPS();
+            }
+            input.ReadMessage(AuxPwrSt);
+            break;
+          }
+          case 26: {
+            if (dynamicTest_ == null) {
+              DynamicTest = new global::openfmb.commonmodule.ENS_DynamicTestKind();
+            }
+            input.ReadMessage(DynamicTest);
+            break;
+          }
+          case 34: {
+            if (emgStop_ == null) {
+              EmgStop = new global::openfmb.commonmodule.StatusSPS();
+            }
+            input.ReadMessage(EmgStop);
+            break;
+          }
+          case 42: {
+            if (pointStatus_ == null) {
+              PointStatus = new global::openfmb.solarmodule.SolarPointStatus();
+            }
+            input.ReadMessage(PointStatus);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
-  public sealed partial class SolarEventZGEN : pb::IMessage<SolarEventZGEN> {
+  public sealed partial class SolarEventZGEN : pb::IMessage<SolarEventZGEN>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarEventZGEN> _parser = new pb::MessageParser<SolarEventZGEN>(() => new SolarEventZGEN());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2534,6 +3198,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (solarEventAndStatusZGEN_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(SolarEventAndStatusZGEN);
@@ -2545,7 +3212,25 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (solarEventAndStatusZGEN_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(SolarEventAndStatusZGEN);
+      }
+      if (griMod_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(GriMod);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2584,6 +3269,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2606,14 +3294,47 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (solarEventAndStatusZGEN_ == null) {
+              SolarEventAndStatusZGEN = new global::openfmb.solarmodule.SolarEventAndStatusZGEN();
+            }
+            input.ReadMessage(SolarEventAndStatusZGEN);
+            break;
+          }
+          case 18: {
+            if (griMod_ == null) {
+              GriMod = new global::openfmb.commonmodule.ENG_GridConnectModeKind();
+            }
+            input.ReadMessage(GriMod);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar event
   /// </summary>
-  public sealed partial class SolarEvent : pb::IMessage<SolarEvent> {
+  public sealed partial class SolarEvent : pb::IMessage<SolarEvent>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarEvent> _parser = new pb::MessageParser<SolarEvent>(() => new SolarEvent());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2712,6 +3433,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (eventValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(EventValue);
@@ -2723,7 +3447,25 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventValue);
+      }
+      if (solarEventZGEN_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarEventZGEN);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2762,6 +3504,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2784,14 +3529,47 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventValue_ == null) {
+              EventValue = new global::openfmb.commonmodule.EventValue();
+            }
+            input.ReadMessage(EventValue);
+            break;
+          }
+          case 18: {
+            if (solarEventZGEN_ == null) {
+              SolarEventZGEN = new global::openfmb.solarmodule.SolarEventZGEN();
+            }
+            input.ReadMessage(SolarEventZGEN);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar event profile
   /// </summary>
-  public sealed partial class SolarEventProfile : pb::IMessage<SolarEventProfile> {
+  public sealed partial class SolarEventProfile : pb::IMessage<SolarEventProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarEventProfile> _parser = new pb::MessageParser<SolarEventProfile>(() => new SolarEventProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2817,7 +3595,6 @@ namespace openfmb.solarmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SolarEventProfile(SolarEventProfile other) : this() {
       eventMessageInfo_ = other.eventMessageInfo_ != null ? other.eventMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       solarEvent_ = other.solarEvent_ != null ? other.solarEvent_.Clone() : null;
       solarInverter_ = other.solarInverter_ != null ? other.solarInverter_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -2842,22 +3619,8 @@ namespace openfmb.solarmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "solarEvent" field.</summary>
-    public const int SolarEventFieldNumber = 3;
+    public const int SolarEventFieldNumber = 2;
     private global::openfmb.solarmodule.SolarEvent solarEvent_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2871,7 +3634,7 @@ namespace openfmb.solarmodule {
     }
 
     /// <summary>Field number for the "solarInverter" field.</summary>
-    public const int SolarInverterFieldNumber = 4;
+    public const int SolarInverterFieldNumber = 3;
     private global::openfmb.solarmodule.SolarInverter solarInverter_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2898,7 +3661,6 @@ namespace openfmb.solarmodule {
         return true;
       }
       if (!object.Equals(EventMessageInfo, other.EventMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(SolarEvent, other.SolarEvent)) return false;
       if (!object.Equals(SolarInverter, other.SolarInverter)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -2908,7 +3670,6 @@ namespace openfmb.solarmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (eventMessageInfo_ != null) hash ^= EventMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (solarEvent_ != null) hash ^= SolarEvent.GetHashCode();
       if (solarInverter_ != null) hash ^= SolarInverter.GetHashCode();
       if (_unknownFields != null) {
@@ -2924,35 +3685,53 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (eventMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(EventMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (solarEvent_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(SolarEvent);
       }
       if (solarInverter_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SolarInverter);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventMessageInfo);
+      }
+      if (solarEvent_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarEvent);
+      }
+      if (solarInverter_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SolarInverter);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (eventMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(EventMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (solarEvent_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(SolarEvent);
@@ -2977,12 +3756,6 @@ namespace openfmb.solarmodule {
         }
         EventMessageInfo.MergeFrom(other.EventMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.solarEvent_ != null) {
         if (solarEvent_ == null) {
           SolarEvent = new global::openfmb.solarmodule.SolarEvent();
@@ -3000,6 +3773,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -3014,20 +3790,48 @@ namespace openfmb.solarmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (solarEvent_ == null) {
               SolarEvent = new global::openfmb.solarmodule.SolarEvent();
             }
             input.ReadMessage(SolarEvent);
             break;
           }
-          case 34: {
+          case 26: {
+            if (solarInverter_ == null) {
+              SolarInverter = new global::openfmb.solarmodule.SolarInverter();
+            }
+            input.ReadMessage(SolarInverter);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventMessageInfo_ == null) {
+              EventMessageInfo = new global::openfmb.commonmodule.EventMessageInfo();
+            }
+            input.ReadMessage(EventMessageInfo);
+            break;
+          }
+          case 18: {
+            if (solarEvent_ == null) {
+              SolarEvent = new global::openfmb.solarmodule.SolarEvent();
+            }
+            input.ReadMessage(SolarEvent);
+            break;
+          }
+          case 26: {
             if (solarInverter_ == null) {
               SolarInverter = new global::openfmb.solarmodule.SolarInverter();
             }
@@ -3037,13 +3841,18 @@ namespace openfmb.solarmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Solar reading value
   /// </summary>
-  public sealed partial class SolarReading : pb::IMessage<SolarReading> {
+  public sealed partial class SolarReading : pb::IMessage<SolarReading>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarReading> _parser = new pb::MessageParser<SolarReading>(() => new SolarReading());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3176,6 +3985,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipmentTerminalReading_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipmentTerminalReading);
@@ -3195,7 +4007,33 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipmentTerminalReading_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipmentTerminalReading);
+      }
+      if (phaseMMTN_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PhaseMMTN);
+      }
+      if (readingMMTR_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ReadingMMTR);
+      }
+      if (readingMMXU_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ReadingMMXU);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -3252,6 +4090,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -3288,14 +4129,61 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipmentTerminalReading_ == null) {
+              ConductingEquipmentTerminalReading = new global::openfmb.commonmodule.ConductingEquipmentTerminalReading();
+            }
+            input.ReadMessage(ConductingEquipmentTerminalReading);
+            break;
+          }
+          case 18: {
+            if (phaseMMTN_ == null) {
+              PhaseMMTN = new global::openfmb.commonmodule.PhaseMMTN();
+            }
+            input.ReadMessage(PhaseMMTN);
+            break;
+          }
+          case 26: {
+            if (readingMMTR_ == null) {
+              ReadingMMTR = new global::openfmb.commonmodule.ReadingMMTR();
+            }
+            input.ReadMessage(ReadingMMTR);
+            break;
+          }
+          case 34: {
+            if (readingMMXU_ == null) {
+              ReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(ReadingMMXU);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar reading profile
   /// </summary>
-  public sealed partial class SolarReadingProfile : pb::IMessage<SolarReadingProfile> {
+  public sealed partial class SolarReadingProfile : pb::IMessage<SolarReadingProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarReadingProfile> _parser = new pb::MessageParser<SolarReadingProfile>(() => new SolarReadingProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3321,7 +4209,6 @@ namespace openfmb.solarmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SolarReadingProfile(SolarReadingProfile other) : this() {
       readingMessageInfo_ = other.readingMessageInfo_ != null ? other.readingMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       solarInverter_ = other.solarInverter_ != null ? other.solarInverter_.Clone() : null;
       solarReading_ = other.solarReading_ != null ? other.solarReading_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -3346,22 +4233,8 @@ namespace openfmb.solarmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "solarInverter" field.</summary>
-    public const int SolarInverterFieldNumber = 3;
+    public const int SolarInverterFieldNumber = 2;
     private global::openfmb.solarmodule.SolarInverter solarInverter_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -3375,7 +4248,7 @@ namespace openfmb.solarmodule {
     }
 
     /// <summary>Field number for the "solarReading" field.</summary>
-    public const int SolarReadingFieldNumber = 4;
+    public const int SolarReadingFieldNumber = 3;
     private global::openfmb.solarmodule.SolarReading solarReading_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -3402,7 +4275,6 @@ namespace openfmb.solarmodule {
         return true;
       }
       if (!object.Equals(ReadingMessageInfo, other.ReadingMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(SolarInverter, other.SolarInverter)) return false;
       if (!object.Equals(SolarReading, other.SolarReading)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -3412,7 +4284,6 @@ namespace openfmb.solarmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (readingMessageInfo_ != null) hash ^= ReadingMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (solarInverter_ != null) hash ^= SolarInverter.GetHashCode();
       if (solarReading_ != null) hash ^= SolarReading.GetHashCode();
       if (_unknownFields != null) {
@@ -3428,35 +4299,53 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (readingMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ReadingMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (solarInverter_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(SolarInverter);
       }
       if (solarReading_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SolarReading);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (readingMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ReadingMessageInfo);
+      }
+      if (solarInverter_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarInverter);
+      }
+      if (solarReading_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SolarReading);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (readingMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (solarInverter_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(SolarInverter);
@@ -3481,12 +4370,6 @@ namespace openfmb.solarmodule {
         }
         ReadingMessageInfo.MergeFrom(other.ReadingMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.solarInverter_ != null) {
         if (solarInverter_ == null) {
           SolarInverter = new global::openfmb.solarmodule.SolarInverter();
@@ -3504,6 +4387,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -3518,20 +4404,48 @@ namespace openfmb.solarmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (solarInverter_ == null) {
               SolarInverter = new global::openfmb.solarmodule.SolarInverter();
             }
             input.ReadMessage(SolarInverter);
             break;
           }
-          case 34: {
+          case 26: {
+            if (solarReading_ == null) {
+              SolarReading = new global::openfmb.solarmodule.SolarReading();
+            }
+            input.ReadMessage(SolarReading);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (readingMessageInfo_ == null) {
+              ReadingMessageInfo = new global::openfmb.commonmodule.ReadingMessageInfo();
+            }
+            input.ReadMessage(ReadingMessageInfo);
+            break;
+          }
+          case 18: {
+            if (solarInverter_ == null) {
+              SolarInverter = new global::openfmb.solarmodule.SolarInverter();
+            }
+            input.ReadMessage(SolarInverter);
+            break;
+          }
+          case 26: {
             if (solarReading_ == null) {
               SolarReading = new global::openfmb.solarmodule.SolarReading();
             }
@@ -3541,13 +4455,18 @@ namespace openfmb.solarmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Specialized 61850 ZGEN LN class
   /// </summary>
-  public sealed partial class SolarStatusZGEN : pb::IMessage<SolarStatusZGEN> {
+  public sealed partial class SolarStatusZGEN : pb::IMessage<SolarStatusZGEN>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarStatusZGEN> _parser = new pb::MessageParser<SolarStatusZGEN>(() => new SolarStatusZGEN());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3646,6 +4565,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (solarEventAndStatusZGEN_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(SolarEventAndStatusZGEN);
@@ -3657,7 +4579,25 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (solarEventAndStatusZGEN_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(SolarEventAndStatusZGEN);
+      }
+      if (griMod_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(GriMod);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -3696,6 +4636,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -3718,14 +4661,47 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (solarEventAndStatusZGEN_ == null) {
+              SolarEventAndStatusZGEN = new global::openfmb.solarmodule.SolarEventAndStatusZGEN();
+            }
+            input.ReadMessage(SolarEventAndStatusZGEN);
+            break;
+          }
+          case 18: {
+            if (griMod_ == null) {
+              GriMod = new global::openfmb.commonmodule.ENG_GridConnectModeKind();
+            }
+            input.ReadMessage(GriMod);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar status
   /// </summary>
-  public sealed partial class SolarStatus : pb::IMessage<SolarStatus> {
+  public sealed partial class SolarStatus : pb::IMessage<SolarStatus>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarStatus> _parser = new pb::MessageParser<SolarStatus>(() => new SolarStatus());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3824,6 +4800,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusValue);
@@ -3835,7 +4814,25 @@ namespace openfmb.solarmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusValue);
+      }
+      if (solarStatusZGEN_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarStatusZGEN);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -3874,6 +4871,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -3896,14 +4896,47 @@ namespace openfmb.solarmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusValue_ == null) {
+              StatusValue = new global::openfmb.commonmodule.StatusValue();
+            }
+            input.ReadMessage(StatusValue);
+            break;
+          }
+          case 18: {
+            if (solarStatusZGEN_ == null) {
+              SolarStatusZGEN = new global::openfmb.solarmodule.SolarStatusZGEN();
+            }
+            input.ReadMessage(SolarStatusZGEN);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Solar status profile
   /// </summary>
-  public sealed partial class SolarStatusProfile : pb::IMessage<SolarStatusProfile> {
+  public sealed partial class SolarStatusProfile : pb::IMessage<SolarStatusProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SolarStatusProfile> _parser = new pb::MessageParser<SolarStatusProfile>(() => new SolarStatusProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3929,7 +4962,6 @@ namespace openfmb.solarmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SolarStatusProfile(SolarStatusProfile other) : this() {
       statusMessageInfo_ = other.statusMessageInfo_ != null ? other.statusMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       solarInverter_ = other.solarInverter_ != null ? other.solarInverter_.Clone() : null;
       solarStatus_ = other.solarStatus_ != null ? other.solarStatus_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -3954,22 +4986,8 @@ namespace openfmb.solarmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "solarInverter" field.</summary>
-    public const int SolarInverterFieldNumber = 3;
+    public const int SolarInverterFieldNumber = 2;
     private global::openfmb.solarmodule.SolarInverter solarInverter_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -3983,7 +5001,7 @@ namespace openfmb.solarmodule {
     }
 
     /// <summary>Field number for the "solarStatus" field.</summary>
-    public const int SolarStatusFieldNumber = 4;
+    public const int SolarStatusFieldNumber = 3;
     private global::openfmb.solarmodule.SolarStatus solarStatus_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -4010,7 +5028,6 @@ namespace openfmb.solarmodule {
         return true;
       }
       if (!object.Equals(StatusMessageInfo, other.StatusMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(SolarInverter, other.SolarInverter)) return false;
       if (!object.Equals(SolarStatus, other.SolarStatus)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -4020,7 +5037,6 @@ namespace openfmb.solarmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (statusMessageInfo_ != null) hash ^= StatusMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (solarInverter_ != null) hash ^= SolarInverter.GetHashCode();
       if (solarStatus_ != null) hash ^= SolarStatus.GetHashCode();
       if (_unknownFields != null) {
@@ -4036,35 +5052,53 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (solarInverter_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(SolarInverter);
       }
       if (solarStatus_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SolarStatus);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusMessageInfo);
+      }
+      if (solarInverter_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SolarInverter);
+      }
+      if (solarStatus_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SolarStatus);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (statusMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(StatusMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (solarInverter_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(SolarInverter);
@@ -4089,12 +5123,6 @@ namespace openfmb.solarmodule {
         }
         StatusMessageInfo.MergeFrom(other.StatusMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.solarInverter_ != null) {
         if (solarInverter_ == null) {
           SolarInverter = new global::openfmb.solarmodule.SolarInverter();
@@ -4112,6 +5140,9 @@ namespace openfmb.solarmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -4126,20 +5157,48 @@ namespace openfmb.solarmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (solarInverter_ == null) {
               SolarInverter = new global::openfmb.solarmodule.SolarInverter();
             }
             input.ReadMessage(SolarInverter);
             break;
           }
-          case 34: {
+          case 26: {
+            if (solarStatus_ == null) {
+              SolarStatus = new global::openfmb.solarmodule.SolarStatus();
+            }
+            input.ReadMessage(SolarStatus);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusMessageInfo_ == null) {
+              StatusMessageInfo = new global::openfmb.commonmodule.StatusMessageInfo();
+            }
+            input.ReadMessage(StatusMessageInfo);
+            break;
+          }
+          case 18: {
+            if (solarInverter_ == null) {
+              SolarInverter = new global::openfmb.solarmodule.SolarInverter();
+            }
+            input.ReadMessage(SolarInverter);
+            break;
+          }
+          case 26: {
             if (solarStatus_ == null) {
               SolarStatus = new global::openfmb.solarmodule.SolarStatus();
             }
@@ -4149,6 +5208,7 @@ namespace openfmb.solarmodule {
         }
       }
     }
+    #endif
 
   }
 

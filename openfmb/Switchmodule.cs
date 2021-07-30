@@ -26,98 +26,79 @@ namespace openfmb.switchmodule {
           string.Concat(
             "Ch9zd2l0Y2htb2R1bGUvc3dpdGNobW9kdWxlLnByb3RvEgxzd2l0Y2htb2R1",
             "bGUaCXVtbC5wcm90bxofY29tbW9ubW9kdWxlL2NvbW1vbm1vZHVsZS5wcm90",
-            "byKMAQoZU3dpdGNoRGlzY3JldGVDb250cm9sWFNXSRJIChVsb2dpY2FsTm9k",
+            "byLDAQoZU3dpdGNoRGlzY3JldGVDb250cm9sWFNXSRJIChVsb2dpY2FsTm9k",
             "ZUZvckNvbnRyb2wYASABKAsyIy5jb21tb25tb2R1bGUuTG9naWNhbE5vZGVG",
-            "b3JDb250cm9sQgSAtRgBEiUKA1BvcxgCIAEoCzIYLmNvbW1vbm1vZHVsZS5D",
-            "b250cm9sRFBDItMBChVTd2l0Y2hEaXNjcmV0ZUNvbnRyb2wSNgoMY29udHJv",
-            "bFZhbHVlGAEgASgLMhouY29tbW9ubW9kdWxlLkNvbnRyb2xWYWx1ZUIEgLUY",
-            "ARIsCgVjaGVjaxgCIAEoCzIdLmNvbW1vbm1vZHVsZS5DaGVja0NvbmRpdGlv",
-            "bnMSVAoZc3dpdGNoRGlzY3JldGVDb250cm9sWFNXSRgDIAEoCzInLnN3aXRj",
-            "aG1vZHVsZS5Td2l0Y2hEaXNjcmV0ZUNvbnRyb2xYU1dJQgiItRgBkLUYASJX",
+            "b3JDb250cm9sQgSAtRgBEiMKA1BvcxgCIAEoCzIWLmNvbW1vbm1vZHVsZS5Q",
+            "aGFzZURQQxI3ChVSZXNldFByb3RlY3Rpb25QaWNrdXAYAyABKAsyGC5jb21t",
+            "b25tb2R1bGUuQ29udHJvbFNQQyLJAQoVU3dpdGNoRGlzY3JldGVDb250cm9s",
+            "EjYKDGNvbnRyb2xWYWx1ZRgBIAEoCzIaLmNvbW1vbm1vZHVsZS5Db250cm9s",
+            "VmFsdWVCBIC1GAESLAoFY2hlY2sYAiABKAsyHS5jb21tb25tb2R1bGUuQ2hl",
+            "Y2tDb25kaXRpb25zEkoKGXN3aXRjaERpc2NyZXRlQ29udHJvbFhTV0kYAyAB",
+            "KAsyJy5zd2l0Y2htb2R1bGUuU3dpdGNoRGlzY3JldGVDb250cm9sWFNXSSJX",
             "Cg9Qcm90ZWN0ZWRTd2l0Y2gSRAoTY29uZHVjdGluZ0VxdWlwbWVudBgBIAEo",
-            "CzIhLmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1aXBtZW50QgSAtRgBIqIC",
+            "CzIhLmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1aXBtZW50QgSAtRgBIvgB",
             "ChxTd2l0Y2hEaXNjcmV0ZUNvbnRyb2xQcm9maWxlEkIKEmNvbnRyb2xNZXNz",
             "YWdlSW5mbxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5Db250cm9sTWVzc2FnZUlu",
-            "Zm9CBIC1GAESKAoDaWVkGAIgASgLMhEuY29tbW9ubW9kdWxlLklFREIIiLUY",
-            "AZC1GAESQAoPcHJvdGVjdGVkU3dpdGNoGAMgASgLMh0uc3dpdGNobW9kdWxl",
-            "LlByb3RlY3RlZFN3aXRjaEIIiLUYAZC1GAESTAoVc3dpdGNoRGlzY3JldGVD",
-            "b250cm9sGAQgASgLMiMuc3dpdGNobW9kdWxlLlN3aXRjaERpc2NyZXRlQ29u",
-            "dHJvbEIIiLUYAZC1GAE6BMDzGAEi0QEKD1N3aXRjaEV2ZW50WFNXSRJWChxs",
-            "b2dpY2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzGAEgASgLMiouY29tbW9ubW9k",
-            "dWxlLkxvZ2ljYWxOb2RlRm9yRXZlbnRBbmRTdGF0dXNCBIC1GAESNgoLRHlu",
-            "YW1pY1Rlc3QYAiABKAsyIS5jb21tb25tb2R1bGUuRU5TX0R5bmFtaWNUZXN0",
-            "S2luZBIuCgNQb3MYAyABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzRFBTQgiI",
-            "tRgBkLUYASKDAQoLU3dpdGNoRXZlbnQSMgoKZXZlbnRWYWx1ZRgBIAEoCzIY",
-            "LmNvbW1vbm1vZHVsZS5FdmVudFZhbHVlQgSAtRgBEkAKD3N3aXRjaEV2ZW50",
-            "WFNXSRgCIAEoCzIdLnN3aXRjaG1vZHVsZS5Td2l0Y2hFdmVudFhTV0lCCIi1",
-            "GAGQtRgBIoACChJTd2l0Y2hFdmVudFByb2ZpbGUSPgoQZXZlbnRNZXNzYWdl",
-            "SW5mbxgBIAEoCzIeLmNvbW1vbm1vZHVsZS5FdmVudE1lc3NhZ2VJbmZvQgSA",
-            "tRgBEigKA2llZBgCIAEoCzIRLmNvbW1vbm1vZHVsZS5JRURCCIi1GAGQtRgB",
-            "EkAKD3Byb3RlY3RlZFN3aXRjaBgDIAEoCzIdLnN3aXRjaG1vZHVsZS5Qcm90",
-            "ZWN0ZWRTd2l0Y2hCCIi1GAGQtRgBEjgKC3N3aXRjaEV2ZW50GAQgASgLMhku",
-            "c3dpdGNobW9kdWxlLlN3aXRjaEV2ZW50QgiItRgBkLUYAToEwPMYASKzAgoN",
-            "U3dpdGNoUmVhZGluZxJiCiJjb25kdWN0aW5nRXF1aXBtZW50VGVybWluYWxS",
-            "ZWFkaW5nGAEgASgLMjAuY29tbW9ubW9kdWxlLkNvbmR1Y3RpbmdFcXVpcG1l",
-            "bnRUZXJtaW5hbFJlYWRpbmdCBIC1GAESMgoPZGlmZlJlYWRpbmdNTVhVGAIg",
-            "ASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVEioKCXBoYXNlTU1UThgD",
-            "IAEoCzIXLmNvbW1vbm1vZHVsZS5QaGFzZU1NVE4SLgoLcmVhZGluZ01NVFIY",
-            "BCABKAsyGS5jb21tb25tb2R1bGUuUmVhZGluZ01NVFISLgoLcmVhZGluZ01N",
-            "WFUYBSABKAsyGS5jb21tb25tb2R1bGUuUmVhZGluZ01NWFUijgIKFFN3aXRj",
-            "aFJlYWRpbmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdlSW5mbxgBIAEoCzIg",
-            "LmNvbW1vbm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1GAESKAoDaWVk",
-            "GAIgASgLMhEuY29tbW9ubW9kdWxlLklFREIIiLUYAZC1GAESQAoPcHJvdGVj",
-            "dGVkU3dpdGNoGAMgASgLMh0uc3dpdGNobW9kdWxlLlByb3RlY3RlZFN3aXRj",
-            "aEIIiLUYAZC1GAESQAoNc3dpdGNoUmVhZGluZxgEIAMoCzIbLnN3aXRjaG1v",
-            "ZHVsZS5Td2l0Y2hSZWFkaW5nQgyItRgBkLUYAZi1GAI6BMDzGAEi0gEKEFN3",
-            "aXRjaFN0YXR1c1hTV0kSVgocbG9naWNhbE5vZGVGb3JFdmVudEFuZFN0YXR1",
-            "cxgBIAEoCzIqLmNvbW1vbm1vZHVsZS5Mb2dpY2FsTm9kZUZvckV2ZW50QW5k",
-            "U3RhdHVzQgSAtRgBEjYKC0R5bmFtaWNUZXN0GAIgASgLMiEuY29tbW9ubW9k",
-            "dWxlLkVOU19EeW5hbWljVGVzdEtpbmQSLgoDUG9zGAMgASgLMhcuY29tbW9u",
-            "bW9kdWxlLlN0YXR1c0RQU0IIiLUYAZC1GAEiiAEKDFN3aXRjaFN0YXR1cxI0",
-            "CgtzdGF0dXNWYWx1ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5TdGF0dXNWYWx1",
-            "ZUIEgLUYARJCChBzd2l0Y2hTdGF0dXNYU1dJGAIgASgLMh4uc3dpdGNobW9k",
-            "dWxlLlN3aXRjaFN0YXR1c1hTV0lCCIi1GAGQtRgBIoUCChNTd2l0Y2hTdGF0",
-            "dXNQcm9maWxlEkAKEXN0YXR1c01lc3NhZ2VJbmZvGAEgASgLMh8uY29tbW9u",
-            "bW9kdWxlLlN0YXR1c01lc3NhZ2VJbmZvQgSAtRgBEigKA2llZBgCIAEoCzIR",
-            "LmNvbW1vbm1vZHVsZS5JRURCCIi1GAGQtRgBEkAKD3Byb3RlY3RlZFN3aXRj",
-            "aBgDIAEoCzIdLnN3aXRjaG1vZHVsZS5Qcm90ZWN0ZWRTd2l0Y2hCCIi1GAGQ",
-            "tRgBEjoKDHN3aXRjaFN0YXR1cxgEIAEoCzIaLnN3aXRjaG1vZHVsZS5Td2l0",
-            "Y2hTdGF0dXNCCIi1GAGQtRgBOgTA8xgBIqkBChFTd2l0Y2hDb250cm9sRlND",
-            "QxJIChVsb2dpY2FsTm9kZUZvckNvbnRyb2wYASABKAsyIy5jb21tb25tb2R1",
-            "bGUuTG9naWNhbE5vZGVGb3JDb250cm9sQgSAtRgBEkoKGXN3aXRjaENvbnRy",
-            "b2xTY2hlZHVsZUZTQ0gYAiABKAsyJy5jb21tb25tb2R1bGUuU3dpdGNoQ29u",
-            "dHJvbFNjaGVkdWxlRlNDSCK7AQoNU3dpdGNoQ29udHJvbBI2Cgxjb250cm9s",
-            "VmFsdWUYASABKAsyGi5jb21tb25tb2R1bGUuQ29udHJvbFZhbHVlQgSAtRgB",
-            "EiwKBWNoZWNrGAIgASgLMh0uY29tbW9ubW9kdWxlLkNoZWNrQ29uZGl0aW9u",
-            "cxJEChFTd2l0Y2hDb250cm9sRlNDQxgDIAEoCzIfLnN3aXRjaG1vZHVsZS5T",
-            "d2l0Y2hDb250cm9sRlNDQ0IIiLUYAZC1GAEiigIKFFN3aXRjaENvbnRyb2xQ",
-            "cm9maWxlEkIKEmNvbnRyb2xNZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1vbm1v",
-            "ZHVsZS5Db250cm9sTWVzc2FnZUluZm9CBIC1GAESKAoDaWVkGAIgASgLMhEu",
-            "Y29tbW9ubW9kdWxlLklFREIIiLUYAZC1GAESQAoPcHJvdGVjdGVkU3dpdGNo",
-            "GAMgASgLMh0uc3dpdGNobW9kdWxlLlByb3RlY3RlZFN3aXRjaEIIiLUYAZC1",
-            "GAESPAoNc3dpdGNoQ29udHJvbBgEIAEoCzIbLnN3aXRjaG1vZHVsZS5Td2l0",
-            "Y2hDb250cm9sQgiItRgBkLUYAToEwPMYAUKBAQoUb3BlbmZtYi5zd2l0Y2ht",
-            "b2R1bGVQAVpQZ2l0bGFiLmNvbS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYv",
-            "Z28tb3BlbmZtYi1vcHMtcHJvdG9idWYvb3BlbmZtYi9zd2l0Y2htb2R1bGWq",
-            "AhRvcGVuZm1iLnN3aXRjaG1vZHVsZWIGcHJvdG8z"));
+            "Zm9CBIC1GAESQAoPcHJvdGVjdGVkU3dpdGNoGAIgASgLMh0uc3dpdGNobW9k",
+            "dWxlLlByb3RlY3RlZFN3aXRjaEIIiLUYAZC1GAESTAoVc3dpdGNoRGlzY3Jl",
+            "dGVDb250cm9sGAMgASgLMiMuc3dpdGNobW9kdWxlLlN3aXRjaERpc2NyZXRl",
+            "Q29udHJvbEIIiLUYAZC1GAE6BMDzGAEixgEKD1N3aXRjaEV2ZW50WFNXSRJW",
+            "Chxsb2dpY2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzGAEgASgLMiouY29tbW9u",
+            "bW9kdWxlLkxvZ2ljYWxOb2RlRm9yRXZlbnRBbmRTdGF0dXNCBIC1GAESNgoL",
+            "RHluYW1pY1Rlc3QYAiABKAsyIS5jb21tb25tb2R1bGUuRU5TX0R5bmFtaWNU",
+            "ZXN0S2luZBIjCgNQb3MYAyABKAsyFi5jb21tb25tb2R1bGUuUGhhc2VEUFMi",
+            "eQoLU3dpdGNoRXZlbnQSMgoKZXZlbnRWYWx1ZRgBIAEoCzIYLmNvbW1vbm1v",
+            "ZHVsZS5FdmVudFZhbHVlQgSAtRgBEjYKD3N3aXRjaEV2ZW50WFNXSRgCIAEo",
+            "CzIdLnN3aXRjaG1vZHVsZS5Td2l0Y2hFdmVudFhTV0ki1gEKElN3aXRjaEV2",
+            "ZW50UHJvZmlsZRI+ChBldmVudE1lc3NhZ2VJbmZvGAEgASgLMh4uY29tbW9u",
+            "bW9kdWxlLkV2ZW50TWVzc2FnZUluZm9CBIC1GAESQAoPcHJvdGVjdGVkU3dp",
+            "dGNoGAIgASgLMh0uc3dpdGNobW9kdWxlLlByb3RlY3RlZFN3aXRjaEIIiLUY",
+            "AZC1GAESOAoLc3dpdGNoRXZlbnQYAyABKAsyGS5zd2l0Y2htb2R1bGUuU3dp",
+            "dGNoRXZlbnRCCIi1GAGQtRgBOgTA8xgBIrMCCg1Td2l0Y2hSZWFkaW5nEmIK",
+            "ImNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRpbmcYASABKAsyMC5j",
+            "b21tb25tb2R1bGUuQ29uZHVjdGluZ0VxdWlwbWVudFRlcm1pbmFsUmVhZGlu",
+            "Z0IEgLUYARIyCg9kaWZmUmVhZGluZ01NWFUYAiABKAsyGS5jb21tb25tb2R1",
+            "bGUuUmVhZGluZ01NWFUSKgoJcGhhc2VNTVROGAMgASgLMhcuY29tbW9ubW9k",
+            "dWxlLlBoYXNlTU1UThIuCgtyZWFkaW5nTU1UUhgEIAEoCzIZLmNvbW1vbm1v",
+            "ZHVsZS5SZWFkaW5nTU1UUhIuCgtyZWFkaW5nTU1YVRgFIAEoCzIZLmNvbW1v",
+            "bm1vZHVsZS5SZWFkaW5nTU1YVSLkAQoUU3dpdGNoUmVhZGluZ1Byb2ZpbGUS",
+            "QgoScmVhZGluZ01lc3NhZ2VJbmZvGAEgASgLMiAuY29tbW9ubW9kdWxlLlJl",
+            "YWRpbmdNZXNzYWdlSW5mb0IEgLUYARJACg9wcm90ZWN0ZWRTd2l0Y2gYAiAB",
+            "KAsyHS5zd2l0Y2htb2R1bGUuUHJvdGVjdGVkU3dpdGNoQgiItRgBkLUYARJA",
+            "Cg1zd2l0Y2hSZWFkaW5nGAMgAygLMhsuc3dpdGNobW9kdWxlLlN3aXRjaFJl",
+            "YWRpbmdCDIi1GAGQtRgBmLUYAjoEwPMYASKDAgoQU3dpdGNoU3RhdHVzWFNX",
+            "SRJWChxsb2dpY2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzGAEgASgLMiouY29t",
+            "bW9ubW9kdWxlLkxvZ2ljYWxOb2RlRm9yRXZlbnRBbmRTdGF0dXNCBIC1GAES",
+            "NgoLRHluYW1pY1Rlc3QYAiABKAsyIS5jb21tb25tb2R1bGUuRU5TX0R5bmFt",
+            "aWNUZXN0S2luZBIjCgNQb3MYBCABKAsyFi5jb21tb25tb2R1bGUuUGhhc2VE",
+            "UFMSOgoQUHJvdGVjdGlvblBpY2t1cBgFIAEoCzIWLmNvbW1vbm1vZHVsZS5Q",
+            "aGFzZVNQU0IIiLUYAZC1GAEifgoMU3dpdGNoU3RhdHVzEjQKC3N0YXR1c1Zh",
+            "bHVlGAEgASgLMhkuY29tbW9ubW9kdWxlLlN0YXR1c1ZhbHVlQgSAtRgBEjgK",
+            "EHN3aXRjaFN0YXR1c1hTV0kYAiABKAsyHi5zd2l0Y2htb2R1bGUuU3dpdGNo",
+            "U3RhdHVzWFNXSSLbAQoTU3dpdGNoU3RhdHVzUHJvZmlsZRJAChFzdGF0dXNN",
+            "ZXNzYWdlSW5mbxgBIAEoCzIfLmNvbW1vbm1vZHVsZS5TdGF0dXNNZXNzYWdl",
+            "SW5mb0IEgLUYARJACg9wcm90ZWN0ZWRTd2l0Y2gYAiABKAsyHS5zd2l0Y2ht",
+            "b2R1bGUuUHJvdGVjdGVkU3dpdGNoQgiItRgBkLUYARI6Cgxzd2l0Y2hTdGF0",
+            "dXMYAyABKAsyGi5zd2l0Y2htb2R1bGUuU3dpdGNoU3RhdHVzQgiItRgBkLUY",
+            "AToEwPMYAUKEAQoUb3BlbmZtYi5zd2l0Y2htb2R1bGVQAVpTZ2l0bGFiLmNv",
+            "bS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMtcHJv",
+            "dG9idWYvdjIvb3BlbmZtYi9zd2l0Y2htb2R1bGWqAhRvcGVuZm1iLnN3aXRj",
+            "aG1vZHVsZWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchDiscreteControlXSWI), global::openfmb.switchmodule.SwitchDiscreteControlXSWI.Parser, new[]{ "LogicalNodeForControl", "Pos" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchDiscreteControl), global::openfmb.switchmodule.SwitchDiscreteControl.Parser, new[]{ "ControlValue", "Check", "SwitchDiscreteControlXSWI" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.ProtectedSwitch), global::openfmb.switchmodule.ProtectedSwitch.Parser, new[]{ "ConductingEquipment" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchDiscreteControlProfile), global::openfmb.switchmodule.SwitchDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "Ied", "ProtectedSwitch", "SwitchDiscreteControl" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchEventXSWI), global::openfmb.switchmodule.SwitchEventXSWI.Parser, new[]{ "LogicalNodeForEventAndStatus", "DynamicTest", "Pos" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchEvent), global::openfmb.switchmodule.SwitchEvent.Parser, new[]{ "EventValue", "SwitchEventXSWI" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchEventProfile), global::openfmb.switchmodule.SwitchEventProfile.Parser, new[]{ "EventMessageInfo", "Ied", "ProtectedSwitch", "SwitchEvent" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchReading), global::openfmb.switchmodule.SwitchReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchReadingProfile), global::openfmb.switchmodule.SwitchReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Ied", "ProtectedSwitch", "SwitchReading" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchStatusXSWI), global::openfmb.switchmodule.SwitchStatusXSWI.Parser, new[]{ "LogicalNodeForEventAndStatus", "DynamicTest", "Pos" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchStatus), global::openfmb.switchmodule.SwitchStatus.Parser, new[]{ "StatusValue", "SwitchStatusXSWI" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchStatusProfile), global::openfmb.switchmodule.SwitchStatusProfile.Parser, new[]{ "StatusMessageInfo", "Ied", "ProtectedSwitch", "SwitchStatus" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchControlFSCC), global::openfmb.switchmodule.SwitchControlFSCC.Parser, new[]{ "LogicalNodeForControl", "SwitchControlScheduleFSCH" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchControl), global::openfmb.switchmodule.SwitchControl.Parser, new[]{ "ControlValue", "Check", "SwitchControlFSCC" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchControlProfile), global::openfmb.switchmodule.SwitchControlProfile.Parser, new[]{ "ControlMessageInfo", "Ied", "ProtectedSwitch", "SwitchControl" }, null, null, null)
+          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchDiscreteControlXSWI), global::openfmb.switchmodule.SwitchDiscreteControlXSWI.Parser, new[]{ "LogicalNodeForControl", "Pos", "ResetProtectionPickup" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchDiscreteControl), global::openfmb.switchmodule.SwitchDiscreteControl.Parser, new[]{ "ControlValue", "Check", "SwitchDiscreteControlXSWI" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.ProtectedSwitch), global::openfmb.switchmodule.ProtectedSwitch.Parser, new[]{ "ConductingEquipment" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchDiscreteControlProfile), global::openfmb.switchmodule.SwitchDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "ProtectedSwitch", "SwitchDiscreteControl" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchEventXSWI), global::openfmb.switchmodule.SwitchEventXSWI.Parser, new[]{ "LogicalNodeForEventAndStatus", "DynamicTest", "Pos" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchEvent), global::openfmb.switchmodule.SwitchEvent.Parser, new[]{ "EventValue", "SwitchEventXSWI" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchEventProfile), global::openfmb.switchmodule.SwitchEventProfile.Parser, new[]{ "EventMessageInfo", "ProtectedSwitch", "SwitchEvent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchReading), global::openfmb.switchmodule.SwitchReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchReadingProfile), global::openfmb.switchmodule.SwitchReadingProfile.Parser, new[]{ "ReadingMessageInfo", "ProtectedSwitch", "SwitchReading" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchStatusXSWI), global::openfmb.switchmodule.SwitchStatusXSWI.Parser, new[]{ "LogicalNodeForEventAndStatus", "DynamicTest", "Pos", "ProtectionPickup" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchStatus), global::openfmb.switchmodule.SwitchStatus.Parser, new[]{ "StatusValue", "SwitchStatusXSWI" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.switchmodule.SwitchStatusProfile), global::openfmb.switchmodule.SwitchStatusProfile.Parser, new[]{ "StatusMessageInfo", "ProtectedSwitch", "SwitchStatus" }, null, null, null, null)
           }));
     }
     #endregion
@@ -127,7 +108,11 @@ namespace openfmb.switchmodule {
   /// <summary>
   /// OpenFMB specialization for switch control:  LN: Circuit switch   Name: XSWI
   /// </summary>
-  public sealed partial class SwitchDiscreteControlXSWI : pb::IMessage<SwitchDiscreteControlXSWI> {
+  public sealed partial class SwitchDiscreteControlXSWI : pb::IMessage<SwitchDiscreteControlXSWI>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchDiscreteControlXSWI> _parser = new pb::MessageParser<SwitchDiscreteControlXSWI>(() => new SwitchDiscreteControlXSWI());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -154,6 +139,7 @@ namespace openfmb.switchmodule {
     public SwitchDiscreteControlXSWI(SwitchDiscreteControlXSWI other) : this() {
       logicalNodeForControl_ = other.logicalNodeForControl_ != null ? other.logicalNodeForControl_.Clone() : null;
       pos_ = other.pos_ != null ? other.pos_.Clone() : null;
+      resetProtectionPickup_ = other.resetProtectionPickup_ != null ? other.resetProtectionPickup_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -178,15 +164,29 @@ namespace openfmb.switchmodule {
 
     /// <summary>Field number for the "Pos" field.</summary>
     public const int PosFieldNumber = 2;
-    private global::openfmb.commonmodule.ControlDPC pos_;
+    private global::openfmb.commonmodule.PhaseDPC pos_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlDPC Pos {
+    public global::openfmb.commonmodule.PhaseDPC Pos {
       get { return pos_; }
       set {
         pos_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "ResetProtectionPickup" field.</summary>
+    public const int ResetProtectionPickupFieldNumber = 3;
+    private global::openfmb.commonmodule.ControlSPC resetProtectionPickup_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ControlSPC ResetProtectionPickup {
+      get { return resetProtectionPickup_; }
+      set {
+        resetProtectionPickup_ = value;
       }
     }
 
@@ -205,6 +205,7 @@ namespace openfmb.switchmodule {
       }
       if (!object.Equals(LogicalNodeForControl, other.LogicalNodeForControl)) return false;
       if (!object.Equals(Pos, other.Pos)) return false;
+      if (!object.Equals(ResetProtectionPickup, other.ResetProtectionPickup)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -213,6 +214,7 @@ namespace openfmb.switchmodule {
       int hash = 1;
       if (logicalNodeForControl_ != null) hash ^= LogicalNodeForControl.GetHashCode();
       if (pos_ != null) hash ^= Pos.GetHashCode();
+      if (resetProtectionPickup_ != null) hash ^= ResetProtectionPickup.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -226,6 +228,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (logicalNodeForControl_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(LogicalNodeForControl);
@@ -234,10 +239,36 @@ namespace openfmb.switchmodule {
         output.WriteRawTag(18);
         output.WriteMessage(Pos);
       }
+      if (resetProtectionPickup_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResetProtectionPickup);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNodeForControl_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNodeForControl);
+      }
+      if (pos_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Pos);
+      }
+      if (resetProtectionPickup_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResetProtectionPickup);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -247,6 +278,9 @@ namespace openfmb.switchmodule {
       }
       if (pos_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Pos);
+      }
+      if (resetProtectionPickup_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ResetProtectionPickup);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -267,15 +301,24 @@ namespace openfmb.switchmodule {
       }
       if (other.pos_ != null) {
         if (pos_ == null) {
-          Pos = new global::openfmb.commonmodule.ControlDPC();
+          Pos = new global::openfmb.commonmodule.PhaseDPC();
         }
         Pos.MergeFrom(other.Pos);
+      }
+      if (other.resetProtectionPickup_ != null) {
+        if (resetProtectionPickup_ == null) {
+          ResetProtectionPickup = new global::openfmb.commonmodule.ControlSPC();
+        }
+        ResetProtectionPickup.MergeFrom(other.ResetProtectionPickup);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -291,21 +334,68 @@ namespace openfmb.switchmodule {
           }
           case 18: {
             if (pos_ == null) {
-              Pos = new global::openfmb.commonmodule.ControlDPC();
+              Pos = new global::openfmb.commonmodule.PhaseDPC();
             }
             input.ReadMessage(Pos);
+            break;
+          }
+          case 26: {
+            if (resetProtectionPickup_ == null) {
+              ResetProtectionPickup = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(ResetProtectionPickup);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNodeForControl_ == null) {
+              LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
+            }
+            input.ReadMessage(LogicalNodeForControl);
+            break;
+          }
+          case 18: {
+            if (pos_ == null) {
+              Pos = new global::openfmb.commonmodule.PhaseDPC();
+            }
+            input.ReadMessage(Pos);
+            break;
+          }
+          case 26: {
+            if (resetProtectionPickup_ == null) {
+              ResetProtectionPickup = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(ResetProtectionPickup);
             break;
           }
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Switch discrete control
   /// </summary>
-  public sealed partial class SwitchDiscreteControl : pb::IMessage<SwitchDiscreteControl> {
+  public sealed partial class SwitchDiscreteControl : pb::IMessage<SwitchDiscreteControl>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchDiscreteControl> _parser = new pb::MessageParser<SwitchDiscreteControl>(() => new SwitchDiscreteControl());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -421,6 +511,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlValue);
@@ -436,7 +529,29 @@ namespace openfmb.switchmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlValue);
+      }
+      if (check_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Check);
+      }
+      if (switchDiscreteControlXSWI_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SwitchDiscreteControlXSWI);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -484,6 +599,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -513,14 +631,54 @@ namespace openfmb.switchmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlValue_ == null) {
+              ControlValue = new global::openfmb.commonmodule.ControlValue();
+            }
+            input.ReadMessage(ControlValue);
+            break;
+          }
+          case 18: {
+            if (check_ == null) {
+              Check = new global::openfmb.commonmodule.CheckConditions();
+            }
+            input.ReadMessage(Check);
+            break;
+          }
+          case 26: {
+            if (switchDiscreteControlXSWI_ == null) {
+              SwitchDiscreteControlXSWI = new global::openfmb.switchmodule.SwitchDiscreteControlXSWI();
+            }
+            input.ReadMessage(SwitchDiscreteControlXSWI);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// A ProtectedSwitch is a switching device that can be operated by ProtectionEquipment.
   /// </summary>
-  public sealed partial class ProtectedSwitch : pb::IMessage<ProtectedSwitch> {
+  public sealed partial class ProtectedSwitch : pb::IMessage<ProtectedSwitch>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<ProtectedSwitch> _parser = new pb::MessageParser<ProtectedSwitch>(() => new ProtectedSwitch());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -602,6 +760,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipment_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipment);
@@ -609,7 +770,21 @@ namespace openfmb.switchmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -639,6 +814,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -654,14 +832,40 @@ namespace openfmb.switchmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Switch control profile
   /// </summary>
-  public sealed partial class SwitchDiscreteControlProfile : pb::IMessage<SwitchDiscreteControlProfile> {
+  public sealed partial class SwitchDiscreteControlProfile : pb::IMessage<SwitchDiscreteControlProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchDiscreteControlProfile> _parser = new pb::MessageParser<SwitchDiscreteControlProfile>(() => new SwitchDiscreteControlProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -687,7 +891,6 @@ namespace openfmb.switchmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SwitchDiscreteControlProfile(SwitchDiscreteControlProfile other) : this() {
       controlMessageInfo_ = other.controlMessageInfo_ != null ? other.controlMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       protectedSwitch_ = other.protectedSwitch_ != null ? other.protectedSwitch_.Clone() : null;
       switchDiscreteControl_ = other.switchDiscreteControl_ != null ? other.switchDiscreteControl_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -712,22 +915,8 @@ namespace openfmb.switchmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "protectedSwitch" field.</summary>
-    public const int ProtectedSwitchFieldNumber = 3;
+    public const int ProtectedSwitchFieldNumber = 2;
     private global::openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -741,7 +930,7 @@ namespace openfmb.switchmodule {
     }
 
     /// <summary>Field number for the "switchDiscreteControl" field.</summary>
-    public const int SwitchDiscreteControlFieldNumber = 4;
+    public const int SwitchDiscreteControlFieldNumber = 3;
     private global::openfmb.switchmodule.SwitchDiscreteControl switchDiscreteControl_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -768,7 +957,6 @@ namespace openfmb.switchmodule {
         return true;
       }
       if (!object.Equals(ControlMessageInfo, other.ControlMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(ProtectedSwitch, other.ProtectedSwitch)) return false;
       if (!object.Equals(SwitchDiscreteControl, other.SwitchDiscreteControl)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -778,7 +966,6 @@ namespace openfmb.switchmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (controlMessageInfo_ != null) hash ^= ControlMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (protectedSwitch_ != null) hash ^= ProtectedSwitch.GetHashCode();
       if (switchDiscreteControl_ != null) hash ^= SwitchDiscreteControl.GetHashCode();
       if (_unknownFields != null) {
@@ -794,35 +981,53 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (controlMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ControlMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (protectedSwitch_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(ProtectedSwitch);
       }
       if (switchDiscreteControl_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SwitchDiscreteControl);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlMessageInfo);
+      }
+      if (protectedSwitch_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ProtectedSwitch);
+      }
+      if (switchDiscreteControl_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SwitchDiscreteControl);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (controlMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (protectedSwitch_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProtectedSwitch);
@@ -847,12 +1052,6 @@ namespace openfmb.switchmodule {
         }
         ControlMessageInfo.MergeFrom(other.ControlMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.protectedSwitch_ != null) {
         if (protectedSwitch_ == null) {
           ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
@@ -870,6 +1069,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -884,20 +1086,48 @@ namespace openfmb.switchmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (protectedSwitch_ == null) {
               ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
             }
             input.ReadMessage(ProtectedSwitch);
             break;
           }
-          case 34: {
+          case 26: {
+            if (switchDiscreteControl_ == null) {
+              SwitchDiscreteControl = new global::openfmb.switchmodule.SwitchDiscreteControl();
+            }
+            input.ReadMessage(SwitchDiscreteControl);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlMessageInfo_ == null) {
+              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
+            }
+            input.ReadMessage(ControlMessageInfo);
+            break;
+          }
+          case 18: {
+            if (protectedSwitch_ == null) {
+              ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
+            }
+            input.ReadMessage(ProtectedSwitch);
+            break;
+          }
+          case 26: {
             if (switchDiscreteControl_ == null) {
               SwitchDiscreteControl = new global::openfmb.switchmodule.SwitchDiscreteControl();
             }
@@ -907,13 +1137,18 @@ namespace openfmb.switchmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// OpenFMB specialization for SwitchEventProfile
   /// </summary>
-  public sealed partial class SwitchEventXSWI : pb::IMessage<SwitchEventXSWI> {
+  public sealed partial class SwitchEventXSWI : pb::IMessage<SwitchEventXSWI>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchEventXSWI> _parser = new pb::MessageParser<SwitchEventXSWI>(() => new SwitchEventXSWI());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -979,12 +1214,12 @@ namespace openfmb.switchmodule {
 
     /// <summary>Field number for the "Pos" field.</summary>
     public const int PosFieldNumber = 3;
-    private global::openfmb.commonmodule.StatusDPS pos_;
+    private global::openfmb.commonmodule.PhaseDPS pos_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.StatusDPS Pos {
+    public global::openfmb.commonmodule.PhaseDPS Pos {
       get { return pos_; }
       set {
         pos_ = value;
@@ -1029,6 +1264,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (logicalNodeForEventAndStatus_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(LogicalNodeForEventAndStatus);
@@ -1044,7 +1282,29 @@ namespace openfmb.switchmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNodeForEventAndStatus_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNodeForEventAndStatus);
+      }
+      if (dynamicTest_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(DynamicTest);
+      }
+      if (pos_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Pos);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1083,7 +1343,7 @@ namespace openfmb.switchmodule {
       }
       if (other.pos_ != null) {
         if (pos_ == null) {
-          Pos = new global::openfmb.commonmodule.StatusDPS();
+          Pos = new global::openfmb.commonmodule.PhaseDPS();
         }
         Pos.MergeFrom(other.Pos);
       }
@@ -1092,6 +1352,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1114,7 +1377,42 @@ namespace openfmb.switchmodule {
           }
           case 26: {
             if (pos_ == null) {
-              Pos = new global::openfmb.commonmodule.StatusDPS();
+              Pos = new global::openfmb.commonmodule.PhaseDPS();
+            }
+            input.ReadMessage(Pos);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNodeForEventAndStatus_ == null) {
+              LogicalNodeForEventAndStatus = new global::openfmb.commonmodule.LogicalNodeForEventAndStatus();
+            }
+            input.ReadMessage(LogicalNodeForEventAndStatus);
+            break;
+          }
+          case 18: {
+            if (dynamicTest_ == null) {
+              DynamicTest = new global::openfmb.commonmodule.ENS_DynamicTestKind();
+            }
+            input.ReadMessage(DynamicTest);
+            break;
+          }
+          case 26: {
+            if (pos_ == null) {
+              Pos = new global::openfmb.commonmodule.PhaseDPS();
             }
             input.ReadMessage(Pos);
             break;
@@ -1122,13 +1420,18 @@ namespace openfmb.switchmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Switch event
   /// </summary>
-  public sealed partial class SwitchEvent : pb::IMessage<SwitchEvent> {
+  public sealed partial class SwitchEvent : pb::IMessage<SwitchEvent>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchEvent> _parser = new pb::MessageParser<SwitchEvent>(() => new SwitchEvent());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1227,6 +1530,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (eventValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(EventValue);
@@ -1238,7 +1544,25 @@ namespace openfmb.switchmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventValue);
+      }
+      if (switchEventXSWI_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SwitchEventXSWI);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1277,6 +1601,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1299,14 +1626,47 @@ namespace openfmb.switchmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventValue_ == null) {
+              EventValue = new global::openfmb.commonmodule.EventValue();
+            }
+            input.ReadMessage(EventValue);
+            break;
+          }
+          case 18: {
+            if (switchEventXSWI_ == null) {
+              SwitchEventXSWI = new global::openfmb.switchmodule.SwitchEventXSWI();
+            }
+            input.ReadMessage(SwitchEventXSWI);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Switch event profile
   /// </summary>
-  public sealed partial class SwitchEventProfile : pb::IMessage<SwitchEventProfile> {
+  public sealed partial class SwitchEventProfile : pb::IMessage<SwitchEventProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchEventProfile> _parser = new pb::MessageParser<SwitchEventProfile>(() => new SwitchEventProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1332,7 +1692,6 @@ namespace openfmb.switchmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SwitchEventProfile(SwitchEventProfile other) : this() {
       eventMessageInfo_ = other.eventMessageInfo_ != null ? other.eventMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       protectedSwitch_ = other.protectedSwitch_ != null ? other.protectedSwitch_.Clone() : null;
       switchEvent_ = other.switchEvent_ != null ? other.switchEvent_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -1357,22 +1716,8 @@ namespace openfmb.switchmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "protectedSwitch" field.</summary>
-    public const int ProtectedSwitchFieldNumber = 3;
+    public const int ProtectedSwitchFieldNumber = 2;
     private global::openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1386,7 +1731,7 @@ namespace openfmb.switchmodule {
     }
 
     /// <summary>Field number for the "switchEvent" field.</summary>
-    public const int SwitchEventFieldNumber = 4;
+    public const int SwitchEventFieldNumber = 3;
     private global::openfmb.switchmodule.SwitchEvent switchEvent_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1413,7 +1758,6 @@ namespace openfmb.switchmodule {
         return true;
       }
       if (!object.Equals(EventMessageInfo, other.EventMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(ProtectedSwitch, other.ProtectedSwitch)) return false;
       if (!object.Equals(SwitchEvent, other.SwitchEvent)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -1423,7 +1767,6 @@ namespace openfmb.switchmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (eventMessageInfo_ != null) hash ^= EventMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (protectedSwitch_ != null) hash ^= ProtectedSwitch.GetHashCode();
       if (switchEvent_ != null) hash ^= SwitchEvent.GetHashCode();
       if (_unknownFields != null) {
@@ -1439,35 +1782,53 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (eventMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(EventMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (protectedSwitch_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(ProtectedSwitch);
       }
       if (switchEvent_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SwitchEvent);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventMessageInfo);
+      }
+      if (protectedSwitch_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ProtectedSwitch);
+      }
+      if (switchEvent_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SwitchEvent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (eventMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(EventMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (protectedSwitch_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProtectedSwitch);
@@ -1492,12 +1853,6 @@ namespace openfmb.switchmodule {
         }
         EventMessageInfo.MergeFrom(other.EventMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.protectedSwitch_ != null) {
         if (protectedSwitch_ == null) {
           ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
@@ -1515,6 +1870,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1529,20 +1887,48 @@ namespace openfmb.switchmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (protectedSwitch_ == null) {
               ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
             }
             input.ReadMessage(ProtectedSwitch);
             break;
           }
-          case 34: {
+          case 26: {
+            if (switchEvent_ == null) {
+              SwitchEvent = new global::openfmb.switchmodule.SwitchEvent();
+            }
+            input.ReadMessage(SwitchEvent);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventMessageInfo_ == null) {
+              EventMessageInfo = new global::openfmb.commonmodule.EventMessageInfo();
+            }
+            input.ReadMessage(EventMessageInfo);
+            break;
+          }
+          case 18: {
+            if (protectedSwitch_ == null) {
+              ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
+            }
+            input.ReadMessage(ProtectedSwitch);
+            break;
+          }
+          case 26: {
             if (switchEvent_ == null) {
               SwitchEvent = new global::openfmb.switchmodule.SwitchEvent();
             }
@@ -1552,13 +1938,18 @@ namespace openfmb.switchmodule {
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Switch reading value
   /// </summary>
-  public sealed partial class SwitchReading : pb::IMessage<SwitchReading> {
+  public sealed partial class SwitchReading : pb::IMessage<SwitchReading>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchReading> _parser = new pb::MessageParser<SwitchReading>(() => new SwitchReading());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1708,6 +2099,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipmentTerminalReading_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipmentTerminalReading);
@@ -1731,7 +2125,37 @@ namespace openfmb.switchmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipmentTerminalReading_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipmentTerminalReading);
+      }
+      if (diffReadingMMXU_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(DiffReadingMMXU);
+      }
+      if (phaseMMTN_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PhaseMMTN);
+      }
+      if (readingMMTR_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ReadingMMTR);
+      }
+      if (readingMMXU_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMXU);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -1797,6 +2221,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1840,14 +2267,68 @@ namespace openfmb.switchmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipmentTerminalReading_ == null) {
+              ConductingEquipmentTerminalReading = new global::openfmb.commonmodule.ConductingEquipmentTerminalReading();
+            }
+            input.ReadMessage(ConductingEquipmentTerminalReading);
+            break;
+          }
+          case 18: {
+            if (diffReadingMMXU_ == null) {
+              DiffReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(DiffReadingMMXU);
+            break;
+          }
+          case 26: {
+            if (phaseMMTN_ == null) {
+              PhaseMMTN = new global::openfmb.commonmodule.PhaseMMTN();
+            }
+            input.ReadMessage(PhaseMMTN);
+            break;
+          }
+          case 34: {
+            if (readingMMTR_ == null) {
+              ReadingMMTR = new global::openfmb.commonmodule.ReadingMMTR();
+            }
+            input.ReadMessage(ReadingMMTR);
+            break;
+          }
+          case 42: {
+            if (readingMMXU_ == null) {
+              ReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(ReadingMMXU);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Switch reading profile
   /// </summary>
-  public sealed partial class SwitchReadingProfile : pb::IMessage<SwitchReadingProfile> {
+  public sealed partial class SwitchReadingProfile : pb::IMessage<SwitchReadingProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchReadingProfile> _parser = new pb::MessageParser<SwitchReadingProfile>(() => new SwitchReadingProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1873,7 +2354,6 @@ namespace openfmb.switchmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SwitchReadingProfile(SwitchReadingProfile other) : this() {
       readingMessageInfo_ = other.readingMessageInfo_ != null ? other.readingMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       protectedSwitch_ = other.protectedSwitch_ != null ? other.protectedSwitch_.Clone() : null;
       switchReading_ = other.switchReading_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -1898,22 +2378,8 @@ namespace openfmb.switchmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "protectedSwitch" field.</summary>
-    public const int ProtectedSwitchFieldNumber = 3;
+    public const int ProtectedSwitchFieldNumber = 2;
     private global::openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1927,9 +2393,9 @@ namespace openfmb.switchmodule {
     }
 
     /// <summary>Field number for the "switchReading" field.</summary>
-    public const int SwitchReadingFieldNumber = 4;
+    public const int SwitchReadingFieldNumber = 3;
     private static readonly pb::FieldCodec<global::openfmb.switchmodule.SwitchReading> _repeated_switchReading_codec
-        = pb::FieldCodec.ForMessage(34, global::openfmb.switchmodule.SwitchReading.Parser);
+        = pb::FieldCodec.ForMessage(26, global::openfmb.switchmodule.SwitchReading.Parser);
     private readonly pbc::RepeatedField<global::openfmb.switchmodule.SwitchReading> switchReading_ = new pbc::RepeatedField<global::openfmb.switchmodule.SwitchReading>();
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -1953,7 +2419,6 @@ namespace openfmb.switchmodule {
         return true;
       }
       if (!object.Equals(ReadingMessageInfo, other.ReadingMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(ProtectedSwitch, other.ProtectedSwitch)) return false;
       if(!switchReading_.Equals(other.switchReading_)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -1963,7 +2428,6 @@ namespace openfmb.switchmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (readingMessageInfo_ != null) hash ^= ReadingMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (protectedSwitch_ != null) hash ^= ProtectedSwitch.GetHashCode();
       hash ^= switchReading_.GetHashCode();
       if (_unknownFields != null) {
@@ -1979,32 +2443,47 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (readingMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ReadingMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (protectedSwitch_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(ProtectedSwitch);
       }
       switchReading_.WriteTo(output, _repeated_switchReading_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (readingMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ReadingMessageInfo);
+      }
+      if (protectedSwitch_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ProtectedSwitch);
+      }
+      switchReading_.WriteTo(ref output, _repeated_switchReading_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (readingMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (protectedSwitch_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProtectedSwitch);
@@ -2027,12 +2506,6 @@ namespace openfmb.switchmodule {
         }
         ReadingMessageInfo.MergeFrom(other.ReadingMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.protectedSwitch_ != null) {
         if (protectedSwitch_ == null) {
           ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
@@ -2045,6 +2518,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2059,33 +2535,63 @@ namespace openfmb.switchmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (protectedSwitch_ == null) {
               ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
             }
             input.ReadMessage(ProtectedSwitch);
             break;
           }
-          case 34: {
+          case 26: {
             switchReading_.AddEntriesFrom(input, _repeated_switchReading_codec);
             break;
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (readingMessageInfo_ == null) {
+              ReadingMessageInfo = new global::openfmb.commonmodule.ReadingMessageInfo();
+            }
+            input.ReadMessage(ReadingMessageInfo);
+            break;
+          }
+          case 18: {
+            if (protectedSwitch_ == null) {
+              ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
+            }
+            input.ReadMessage(ProtectedSwitch);
+            break;
+          }
+          case 26: {
+            switchReading_.AddEntriesFrom(ref input, _repeated_switchReading_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// OpenFMB specialization for SwitchStatusProfile
   /// </summary>
-  public sealed partial class SwitchStatusXSWI : pb::IMessage<SwitchStatusXSWI> {
+  public sealed partial class SwitchStatusXSWI : pb::IMessage<SwitchStatusXSWI>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchStatusXSWI> _parser = new pb::MessageParser<SwitchStatusXSWI>(() => new SwitchStatusXSWI());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2113,6 +2619,7 @@ namespace openfmb.switchmodule {
       logicalNodeForEventAndStatus_ = other.logicalNodeForEventAndStatus_ != null ? other.logicalNodeForEventAndStatus_.Clone() : null;
       dynamicTest_ = other.dynamicTest_ != null ? other.dynamicTest_.Clone() : null;
       pos_ = other.pos_ != null ? other.pos_.Clone() : null;
+      protectionPickup_ = other.protectionPickup_ != null ? other.protectionPickup_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2150,16 +2657,30 @@ namespace openfmb.switchmodule {
     }
 
     /// <summary>Field number for the "Pos" field.</summary>
-    public const int PosFieldNumber = 3;
-    private global::openfmb.commonmodule.StatusDPS pos_;
+    public const int PosFieldNumber = 4;
+    private global::openfmb.commonmodule.PhaseDPS pos_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.StatusDPS Pos {
+    public global::openfmb.commonmodule.PhaseDPS Pos {
       get { return pos_; }
       set {
         pos_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "ProtectionPickup" field.</summary>
+    public const int ProtectionPickupFieldNumber = 5;
+    private global::openfmb.commonmodule.PhaseSPS protectionPickup_;
+    /// <summary>
+    /// Fault latch: LT01=51A OR 51B OR 51C
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.PhaseSPS ProtectionPickup {
+      get { return protectionPickup_; }
+      set {
+        protectionPickup_ = value;
       }
     }
 
@@ -2179,6 +2700,7 @@ namespace openfmb.switchmodule {
       if (!object.Equals(LogicalNodeForEventAndStatus, other.LogicalNodeForEventAndStatus)) return false;
       if (!object.Equals(DynamicTest, other.DynamicTest)) return false;
       if (!object.Equals(Pos, other.Pos)) return false;
+      if (!object.Equals(ProtectionPickup, other.ProtectionPickup)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2188,6 +2710,7 @@ namespace openfmb.switchmodule {
       if (logicalNodeForEventAndStatus_ != null) hash ^= LogicalNodeForEventAndStatus.GetHashCode();
       if (dynamicTest_ != null) hash ^= DynamicTest.GetHashCode();
       if (pos_ != null) hash ^= Pos.GetHashCode();
+      if (protectionPickup_ != null) hash ^= ProtectionPickup.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2201,6 +2724,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (logicalNodeForEventAndStatus_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(LogicalNodeForEventAndStatus);
@@ -2210,13 +2736,43 @@ namespace openfmb.switchmodule {
         output.WriteMessage(DynamicTest);
       }
       if (pos_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteMessage(Pos);
+      }
+      if (protectionPickup_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ProtectionPickup);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNodeForEventAndStatus_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNodeForEventAndStatus);
+      }
+      if (dynamicTest_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(DynamicTest);
+      }
+      if (pos_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Pos);
+      }
+      if (protectionPickup_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ProtectionPickup);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2229,6 +2785,9 @@ namespace openfmb.switchmodule {
       }
       if (pos_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Pos);
+      }
+      if (protectionPickup_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProtectionPickup);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2255,15 +2814,24 @@ namespace openfmb.switchmodule {
       }
       if (other.pos_ != null) {
         if (pos_ == null) {
-          Pos = new global::openfmb.commonmodule.StatusDPS();
+          Pos = new global::openfmb.commonmodule.PhaseDPS();
         }
         Pos.MergeFrom(other.Pos);
+      }
+      if (other.protectionPickup_ != null) {
+        if (protectionPickup_ == null) {
+          ProtectionPickup = new global::openfmb.commonmodule.PhaseSPS();
+        }
+        ProtectionPickup.MergeFrom(other.ProtectionPickup);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2284,23 +2852,77 @@ namespace openfmb.switchmodule {
             input.ReadMessage(DynamicTest);
             break;
           }
-          case 26: {
+          case 34: {
             if (pos_ == null) {
-              Pos = new global::openfmb.commonmodule.StatusDPS();
+              Pos = new global::openfmb.commonmodule.PhaseDPS();
             }
             input.ReadMessage(Pos);
+            break;
+          }
+          case 42: {
+            if (protectionPickup_ == null) {
+              ProtectionPickup = new global::openfmb.commonmodule.PhaseSPS();
+            }
+            input.ReadMessage(ProtectionPickup);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNodeForEventAndStatus_ == null) {
+              LogicalNodeForEventAndStatus = new global::openfmb.commonmodule.LogicalNodeForEventAndStatus();
+            }
+            input.ReadMessage(LogicalNodeForEventAndStatus);
+            break;
+          }
+          case 18: {
+            if (dynamicTest_ == null) {
+              DynamicTest = new global::openfmb.commonmodule.ENS_DynamicTestKind();
+            }
+            input.ReadMessage(DynamicTest);
+            break;
+          }
+          case 34: {
+            if (pos_ == null) {
+              Pos = new global::openfmb.commonmodule.PhaseDPS();
+            }
+            input.ReadMessage(Pos);
+            break;
+          }
+          case 42: {
+            if (protectionPickup_ == null) {
+              ProtectionPickup = new global::openfmb.commonmodule.PhaseSPS();
+            }
+            input.ReadMessage(ProtectionPickup);
             break;
           }
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Switch status
   /// </summary>
-  public sealed partial class SwitchStatus : pb::IMessage<SwitchStatus> {
+  public sealed partial class SwitchStatus : pb::IMessage<SwitchStatus>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchStatus> _parser = new pb::MessageParser<SwitchStatus>(() => new SwitchStatus());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2399,6 +3021,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusValue_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusValue);
@@ -2410,7 +3035,25 @@ namespace openfmb.switchmodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusValue_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusValue);
+      }
+      if (switchStatusXSWI_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(SwitchStatusXSWI);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -2449,6 +3092,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2471,14 +3117,47 @@ namespace openfmb.switchmodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusValue_ == null) {
+              StatusValue = new global::openfmb.commonmodule.StatusValue();
+            }
+            input.ReadMessage(StatusValue);
+            break;
+          }
+          case 18: {
+            if (switchStatusXSWI_ == null) {
+              SwitchStatusXSWI = new global::openfmb.switchmodule.SwitchStatusXSWI();
+            }
+            input.ReadMessage(SwitchStatusXSWI);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Switch status profile
   /// </summary>
-  public sealed partial class SwitchStatusProfile : pb::IMessage<SwitchStatusProfile> {
+  public sealed partial class SwitchStatusProfile : pb::IMessage<SwitchStatusProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<SwitchStatusProfile> _parser = new pb::MessageParser<SwitchStatusProfile>(() => new SwitchStatusProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2504,7 +3183,6 @@ namespace openfmb.switchmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public SwitchStatusProfile(SwitchStatusProfile other) : this() {
       statusMessageInfo_ = other.statusMessageInfo_ != null ? other.statusMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       protectedSwitch_ = other.protectedSwitch_ != null ? other.protectedSwitch_.Clone() : null;
       switchStatus_ = other.switchStatus_ != null ? other.switchStatus_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -2529,22 +3207,8 @@ namespace openfmb.switchmodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "protectedSwitch" field.</summary>
-    public const int ProtectedSwitchFieldNumber = 3;
+    public const int ProtectedSwitchFieldNumber = 2;
     private global::openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2558,7 +3222,7 @@ namespace openfmb.switchmodule {
     }
 
     /// <summary>Field number for the "switchStatus" field.</summary>
-    public const int SwitchStatusFieldNumber = 4;
+    public const int SwitchStatusFieldNumber = 3;
     private global::openfmb.switchmodule.SwitchStatus switchStatus_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -2585,7 +3249,6 @@ namespace openfmb.switchmodule {
         return true;
       }
       if (!object.Equals(StatusMessageInfo, other.StatusMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(ProtectedSwitch, other.ProtectedSwitch)) return false;
       if (!object.Equals(SwitchStatus, other.SwitchStatus)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -2595,7 +3258,6 @@ namespace openfmb.switchmodule {
     public override int GetHashCode() {
       int hash = 1;
       if (statusMessageInfo_ != null) hash ^= StatusMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (protectedSwitch_ != null) hash ^= ProtectedSwitch.GetHashCode();
       if (switchStatus_ != null) hash ^= SwitchStatus.GetHashCode();
       if (_unknownFields != null) {
@@ -2611,35 +3273,53 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusMessageInfo);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
       if (protectedSwitch_ != null) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(18);
         output.WriteMessage(ProtectedSwitch);
       }
       if (switchStatus_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(SwitchStatus);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusMessageInfo);
+      }
+      if (protectedSwitch_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ProtectedSwitch);
+      }
+      if (switchStatus_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SwitchStatus);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
       if (statusMessageInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(StatusMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (protectedSwitch_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProtectedSwitch);
@@ -2664,12 +3344,6 @@ namespace openfmb.switchmodule {
         }
         StatusMessageInfo.MergeFrom(other.StatusMessageInfo);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.protectedSwitch_ != null) {
         if (protectedSwitch_ == null) {
           ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
@@ -2687,6 +3361,9 @@ namespace openfmb.switchmodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -2701,20 +3378,48 @@ namespace openfmb.switchmodule {
             break;
           }
           case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
             if (protectedSwitch_ == null) {
               ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
             }
             input.ReadMessage(ProtectedSwitch);
             break;
           }
-          case 34: {
+          case 26: {
+            if (switchStatus_ == null) {
+              SwitchStatus = new global::openfmb.switchmodule.SwitchStatus();
+            }
+            input.ReadMessage(SwitchStatus);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusMessageInfo_ == null) {
+              StatusMessageInfo = new global::openfmb.commonmodule.StatusMessageInfo();
+            }
+            input.ReadMessage(StatusMessageInfo);
+            break;
+          }
+          case 18: {
+            if (protectedSwitch_ == null) {
+              ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
+            }
+            input.ReadMessage(ProtectedSwitch);
+            break;
+          }
+          case 26: {
             if (switchStatus_ == null) {
               SwitchStatus = new global::openfmb.switchmodule.SwitchStatus();
             }
@@ -2724,651 +3429,7 @@ namespace openfmb.switchmodule {
         }
       }
     }
-
-  }
-
-  /// <summary>
-  /// Specialized 61850 FSCC class.  LN: Schedule controller   Name: FSCC
-  /// </summary>
-  public sealed partial class SwitchControlFSCC : pb::IMessage<SwitchControlFSCC> {
-    private static readonly pb::MessageParser<SwitchControlFSCC> _parser = new pb::MessageParser<SwitchControlFSCC>(() => new SwitchControlFSCC());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<SwitchControlFSCC> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.switchmodule.SwitchmoduleReflection.Descriptor.MessageTypes[12]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControlFSCC() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControlFSCC(SwitchControlFSCC other) : this() {
-      logicalNodeForControl_ = other.logicalNodeForControl_ != null ? other.logicalNodeForControl_.Clone() : null;
-      switchControlScheduleFSCH_ = other.switchControlScheduleFSCH_ != null ? other.switchControlScheduleFSCH_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControlFSCC Clone() {
-      return new SwitchControlFSCC(this);
-    }
-
-    /// <summary>Field number for the "logicalNodeForControl" field.</summary>
-    public const int LogicalNodeForControlFieldNumber = 1;
-    private global::openfmb.commonmodule.LogicalNodeForControl logicalNodeForControl_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.LogicalNodeForControl LogicalNodeForControl {
-      get { return logicalNodeForControl_; }
-      set {
-        logicalNodeForControl_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "switchControlScheduleFSCH" field.</summary>
-    public const int SwitchControlScheduleFSCHFieldNumber = 2;
-    private global::openfmb.commonmodule.SwitchControlScheduleFSCH switchControlScheduleFSCH_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.SwitchControlScheduleFSCH SwitchControlScheduleFSCH {
-      get { return switchControlScheduleFSCH_; }
-      set {
-        switchControlScheduleFSCH_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as SwitchControlFSCC);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(SwitchControlFSCC other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(LogicalNodeForControl, other.LogicalNodeForControl)) return false;
-      if (!object.Equals(SwitchControlScheduleFSCH, other.SwitchControlScheduleFSCH)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (logicalNodeForControl_ != null) hash ^= LogicalNodeForControl.GetHashCode();
-      if (switchControlScheduleFSCH_ != null) hash ^= SwitchControlScheduleFSCH.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (logicalNodeForControl_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(LogicalNodeForControl);
-      }
-      if (switchControlScheduleFSCH_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(SwitchControlScheduleFSCH);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (logicalNodeForControl_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNodeForControl);
-      }
-      if (switchControlScheduleFSCH_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SwitchControlScheduleFSCH);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(SwitchControlFSCC other) {
-      if (other == null) {
-        return;
-      }
-      if (other.logicalNodeForControl_ != null) {
-        if (logicalNodeForControl_ == null) {
-          LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
-        }
-        LogicalNodeForControl.MergeFrom(other.LogicalNodeForControl);
-      }
-      if (other.switchControlScheduleFSCH_ != null) {
-        if (switchControlScheduleFSCH_ == null) {
-          SwitchControlScheduleFSCH = new global::openfmb.commonmodule.SwitchControlScheduleFSCH();
-        }
-        SwitchControlScheduleFSCH.MergeFrom(other.SwitchControlScheduleFSCH);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (logicalNodeForControl_ == null) {
-              LogicalNodeForControl = new global::openfmb.commonmodule.LogicalNodeForControl();
-            }
-            input.ReadMessage(LogicalNodeForControl);
-            break;
-          }
-          case 18: {
-            if (switchControlScheduleFSCH_ == null) {
-              SwitchControlScheduleFSCH = new global::openfmb.commonmodule.SwitchControlScheduleFSCH();
-            }
-            input.ReadMessage(SwitchControlScheduleFSCH);
-            break;
-          }
-        }
-      }
-    }
-
-  }
-
-  /// <summary>
-  /// Switch discrete control
-  /// </summary>
-  public sealed partial class SwitchControl : pb::IMessage<SwitchControl> {
-    private static readonly pb::MessageParser<SwitchControl> _parser = new pb::MessageParser<SwitchControl>(() => new SwitchControl());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<SwitchControl> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.switchmodule.SwitchmoduleReflection.Descriptor.MessageTypes[13]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControl() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControl(SwitchControl other) : this() {
-      controlValue_ = other.controlValue_ != null ? other.controlValue_.Clone() : null;
-      check_ = other.check_ != null ? other.check_.Clone() : null;
-      switchControlFSCC_ = other.switchControlFSCC_ != null ? other.switchControlFSCC_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControl Clone() {
-      return new SwitchControl(this);
-    }
-
-    /// <summary>Field number for the "controlValue" field.</summary>
-    public const int ControlValueFieldNumber = 1;
-    private global::openfmb.commonmodule.ControlValue controlValue_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlValue ControlValue {
-      get { return controlValue_; }
-      set {
-        controlValue_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "check" field.</summary>
-    public const int CheckFieldNumber = 2;
-    private global::openfmb.commonmodule.CheckConditions check_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.CheckConditions Check {
-      get { return check_; }
-      set {
-        check_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "SwitchControlFSCC" field.</summary>
-    public const int SwitchControlFSCCFieldNumber = 3;
-    private global::openfmb.switchmodule.SwitchControlFSCC switchControlFSCC_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.switchmodule.SwitchControlFSCC SwitchControlFSCC {
-      get { return switchControlFSCC_; }
-      set {
-        switchControlFSCC_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as SwitchControl);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(SwitchControl other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(ControlValue, other.ControlValue)) return false;
-      if (!object.Equals(Check, other.Check)) return false;
-      if (!object.Equals(SwitchControlFSCC, other.SwitchControlFSCC)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (controlValue_ != null) hash ^= ControlValue.GetHashCode();
-      if (check_ != null) hash ^= Check.GetHashCode();
-      if (switchControlFSCC_ != null) hash ^= SwitchControlFSCC.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (controlValue_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(ControlValue);
-      }
-      if (check_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Check);
-      }
-      if (switchControlFSCC_ != null) {
-        output.WriteRawTag(26);
-        output.WriteMessage(SwitchControlFSCC);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (controlValue_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlValue);
-      }
-      if (check_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Check);
-      }
-      if (switchControlFSCC_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SwitchControlFSCC);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(SwitchControl other) {
-      if (other == null) {
-        return;
-      }
-      if (other.controlValue_ != null) {
-        if (controlValue_ == null) {
-          ControlValue = new global::openfmb.commonmodule.ControlValue();
-        }
-        ControlValue.MergeFrom(other.ControlValue);
-      }
-      if (other.check_ != null) {
-        if (check_ == null) {
-          Check = new global::openfmb.commonmodule.CheckConditions();
-        }
-        Check.MergeFrom(other.Check);
-      }
-      if (other.switchControlFSCC_ != null) {
-        if (switchControlFSCC_ == null) {
-          SwitchControlFSCC = new global::openfmb.switchmodule.SwitchControlFSCC();
-        }
-        SwitchControlFSCC.MergeFrom(other.SwitchControlFSCC);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (controlValue_ == null) {
-              ControlValue = new global::openfmb.commonmodule.ControlValue();
-            }
-            input.ReadMessage(ControlValue);
-            break;
-          }
-          case 18: {
-            if (check_ == null) {
-              Check = new global::openfmb.commonmodule.CheckConditions();
-            }
-            input.ReadMessage(Check);
-            break;
-          }
-          case 26: {
-            if (switchControlFSCC_ == null) {
-              SwitchControlFSCC = new global::openfmb.switchmodule.SwitchControlFSCC();
-            }
-            input.ReadMessage(SwitchControlFSCC);
-            break;
-          }
-        }
-      }
-    }
-
-  }
-
-  /// <summary>
-  /// Switch control profile
-  /// </summary>
-  public sealed partial class SwitchControlProfile : pb::IMessage<SwitchControlProfile> {
-    private static readonly pb::MessageParser<SwitchControlProfile> _parser = new pb::MessageParser<SwitchControlProfile>(() => new SwitchControlProfile());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pb::MessageParser<SwitchControlProfile> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.switchmodule.SwitchmoduleReflection.Descriptor.MessageTypes[14]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControlProfile() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControlProfile(SwitchControlProfile other) : this() {
-      controlMessageInfo_ = other.controlMessageInfo_ != null ? other.controlMessageInfo_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
-      protectedSwitch_ = other.protectedSwitch_ != null ? other.protectedSwitch_.Clone() : null;
-      switchControl_ = other.switchControl_ != null ? other.switchControl_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public SwitchControlProfile Clone() {
-      return new SwitchControlProfile(this);
-    }
-
-    /// <summary>Field number for the "controlMessageInfo" field.</summary>
-    public const int ControlMessageInfoFieldNumber = 1;
-    private global::openfmb.commonmodule.ControlMessageInfo controlMessageInfo_;
-    /// <summary>
-    /// UML inherited base object
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.ControlMessageInfo ControlMessageInfo {
-      get { return controlMessageInfo_; }
-      set {
-        controlMessageInfo_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 2;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "protectedSwitch" field.</summary>
-    public const int ProtectedSwitchFieldNumber = 3;
-    private global::openfmb.switchmodule.ProtectedSwitch protectedSwitch_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.switchmodule.ProtectedSwitch ProtectedSwitch {
-      get { return protectedSwitch_; }
-      set {
-        protectedSwitch_ = value;
-      }
-    }
-
-    /// <summary>Field number for the "switchControl" field.</summary>
-    public const int SwitchControlFieldNumber = 4;
-    private global::openfmb.switchmodule.SwitchControl switchControl_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.switchmodule.SwitchControl SwitchControl {
-      get { return switchControl_; }
-      set {
-        switchControl_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override bool Equals(object other) {
-      return Equals(other as SwitchControlProfile);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public bool Equals(SwitchControlProfile other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!object.Equals(ControlMessageInfo, other.ControlMessageInfo)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
-      if (!object.Equals(ProtectedSwitch, other.ProtectedSwitch)) return false;
-      if (!object.Equals(SwitchControl, other.SwitchControl)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (controlMessageInfo_ != null) hash ^= ControlMessageInfo.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
-      if (protectedSwitch_ != null) hash ^= ProtectedSwitch.GetHashCode();
-      if (switchControl_ != null) hash ^= SwitchControl.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void WriteTo(pb::CodedOutputStream output) {
-      if (controlMessageInfo_ != null) {
-        output.WriteRawTag(10);
-        output.WriteMessage(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(Ied);
-      }
-      if (protectedSwitch_ != null) {
-        output.WriteRawTag(26);
-        output.WriteMessage(ProtectedSwitch);
-      }
-      if (switchControl_ != null) {
-        output.WriteRawTag(34);
-        output.WriteMessage(SwitchControl);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public int CalculateSize() {
-      int size = 0;
-      if (controlMessageInfo_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlMessageInfo);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
-      }
-      if (protectedSwitch_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProtectedSwitch);
-      }
-      if (switchControl_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SwitchControl);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(SwitchControlProfile other) {
-      if (other == null) {
-        return;
-      }
-      if (other.controlMessageInfo_ != null) {
-        if (controlMessageInfo_ == null) {
-          ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
-        }
-        ControlMessageInfo.MergeFrom(other.ControlMessageInfo);
-      }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
-      if (other.protectedSwitch_ != null) {
-        if (protectedSwitch_ == null) {
-          ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
-        }
-        ProtectedSwitch.MergeFrom(other.ProtectedSwitch);
-      }
-      if (other.switchControl_ != null) {
-        if (switchControl_ == null) {
-          SwitchControl = new global::openfmb.switchmodule.SwitchControl();
-        }
-        SwitchControl.MergeFrom(other.SwitchControl);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public void MergeFrom(pb::CodedInputStream input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            if (controlMessageInfo_ == null) {
-              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
-            }
-            input.ReadMessage(ControlMessageInfo);
-            break;
-          }
-          case 18: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
-            }
-            input.ReadMessage(Ied);
-            break;
-          }
-          case 26: {
-            if (protectedSwitch_ == null) {
-              ProtectedSwitch = new global::openfmb.switchmodule.ProtectedSwitch();
-            }
-            input.ReadMessage(ProtectedSwitch);
-            break;
-          }
-          case 34: {
-            if (switchControl_ == null) {
-              SwitchControl = new global::openfmb.switchmodule.SwitchControl();
-            }
-            input.ReadMessage(SwitchControl);
-            break;
-          }
-        }
-      }
-    }
+    #endif
 
   }
 
