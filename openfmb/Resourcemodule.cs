@@ -26,43 +26,96 @@ namespace openfmb.resourcemodule {
           string.Concat(
             "CiNyZXNvdXJjZW1vZHVsZS9yZXNvdXJjZW1vZHVsZS5wcm90bxIOcmVzb3Vy",
             "Y2Vtb2R1bGUaCXVtbC5wcm90bxofY29tbW9ubW9kdWxlL2NvbW1vbm1vZHVs",
-            "ZS5wcm90byKBAgoPUmVzb3VyY2VSZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVp",
-            "cG1lbnRUZXJtaW5hbFJlYWRpbmcYASABKAsyMC5jb21tb25tb2R1bGUuQ29u",
-            "ZHVjdGluZ0VxdWlwbWVudFRlcm1pbmFsUmVhZGluZ0IEgLUYARIqCglwaGFz",
-            "ZU1NVE4YAiABKAsyFy5jb21tb25tb2R1bGUuUGhhc2VNTVROEi4KC3JlYWRp",
-            "bmdNTVRSGAMgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVRSEi4KC3Jl",
-            "YWRpbmdNTVhVGAQgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVIpoC",
-            "ChZSZXNvdXJjZVJlYWRpbmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdlSW5m",
-            "bxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1",
-            "GAESSAoTY29uZHVjdGluZ0VxdWlwbWVudBgCIAEoCzIhLmNvbW1vbm1vZHVs",
-            "ZS5Db25kdWN0aW5nRXF1aXBtZW50QgiItRgBkLUYARIoCgNpZWQYAyABKAsy",
-            "ES5jb21tb25tb2R1bGUuSUVEQgiItRgBkLUYARJCCg9yZXNvdXJjZVJlYWRp",
-            "bmcYBCABKAsyHy5yZXNvdXJjZW1vZHVsZS5SZXNvdXJjZVJlYWRpbmdCCIi1",
-            "GAGQtRgBOgTA8xgBIsoCCg5SZXNvdXJjZVN0YXR1cxI0CgtzdGF0dXNWYWx1",
-            "ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5TdGF0dXNWYWx1ZUIEgLUYARI+ChBh",
-            "bmFsb2dTdGF0dXNHR0lPGAIgAygLMh4uY29tbW9ubW9kdWxlLkFuYWxvZ1N0",
-            "YXR1c0dHSU9CBJC1GAASQAoRYm9vbGVhblN0YXR1c0dHSU8YAyADKAsyHy5j",
-            "b21tb25tb2R1bGUuQm9vbGVhblN0YXR1c0dHSU9CBJC1GAASQAoRaW50ZWdl",
-            "clN0YXR1c0dHSU8YBCADKAsyHy5jb21tb25tb2R1bGUuSW50ZWdlclN0YXR1",
-            "c0dHSU9CBJC1GAASPgoQc3RyaW5nU3RhdHVzR0dJTxgFIAMoCzIeLmNvbW1v",
-            "bm1vZHVsZS5TdHJpbmdTdGF0dXNHR0lPQgSQtRgAIpUCChVSZXNvdXJjZVN0",
-            "YXR1c1Byb2ZpbGUSQAoRc3RhdHVzTWVzc2FnZUluZm8YASABKAsyHy5jb21t",
-            "b25tb2R1bGUuU3RhdHVzTWVzc2FnZUluZm9CBIC1GAESSAoTY29uZHVjdGlu",
-            "Z0VxdWlwbWVudBgCIAEoCzIhLmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1",
-            "aXBtZW50QgiItRgBkLUYARIoCgNpZWQYAyABKAsyES5jb21tb25tb2R1bGUu",
-            "SUVEQgiItRgBkLUYARJACg5yZXNvdXJjZVN0YXR1cxgEIAEoCzIeLnJlc291",
-            "cmNlbW9kdWxlLlJlc291cmNlU3RhdHVzQgiItRgBkLUYAToEwPMYAUKHAQoW",
-            "b3BlbmZtYi5yZXNvdXJjZW1vZHVsZVABWlJnaXRsYWIuY29tL29wZW5mbWIv",
-            "cHNtL29wcy9wcm90b2J1Zi9nby1vcGVuZm1iLW9wcy1wcm90b2J1Zi9vcGVu",
-            "Zm1iL3Jlc291cmNlbW9kdWxlqgIWb3BlbmZtYi5yZXNvdXJjZW1vZHVsZWIG",
-            "cHJvdG8z"));
+            "ZS5wcm90byKyAQoSQm9vbGVhbkNvbnRyb2xHR0lPEjQKC2xvZ2ljYWxOb2Rl",
+            "GAEgASgLMhkuY29tbW9ubW9kdWxlLkxvZ2ljYWxOb2RlQgSAtRgBEjMKBVBo",
+            "YXNlGAIgASgLMiQuY29tbW9ubW9kdWxlLk9wdGlvbmFsX1BoYXNlQ29kZUtp",
+            "bmQSMQoFU1BDU08YAyABKAsyGC5jb21tb25tb2R1bGUuQ29udHJvbFNQQ0II",
+            "iLUYAZC1GAEisgEKEkludGVnZXJDb250cm9sR0dJTxI0Cgtsb2dpY2FsTm9k",
+            "ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5Mb2dpY2FsTm9kZUIEgLUYARIxCgVJ",
+            "U0NTTxgCIAEoCzIYLmNvbW1vbm1vZHVsZS5Db250cm9sSU5DQgiItRgBkLUY",
+            "ARIzCgVQaGFzZRgDIAEoCzIkLmNvbW1vbm1vZHVsZS5PcHRpb25hbF9QaGFz",
+            "ZUNvZGVLaW5kIqsBChFTdHJpbmdDb250cm9sR0dJTxI0Cgtsb2dpY2FsTm9k",
+            "ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5Mb2dpY2FsTm9kZUIEgLUYARIzCgVQ",
+            "aGFzZRgCIAEoCzIkLmNvbW1vbm1vZHVsZS5PcHRpb25hbF9QaGFzZUNvZGVL",
+            "aW5kEisKBlN0ck91dBgDIAEoCzIRLmNvbW1vbm1vZHVsZS5WU0NCCIi1GAGQ",
+            "tRgBIrEBChFBbmFsb2dDb250cm9sR0dJTxI0Cgtsb2dpY2FsTm9kZRgBIAEo",
+            "CzIZLmNvbW1vbm1vZHVsZS5Mb2dpY2FsTm9kZUIEgLUYARIxCgVBbk91dBgC",
+            "IAEoCzIYLmNvbW1vbm1vZHVsZS5Db250cm9sQVBDQgiItRgBkLUYARIzCgVQ",
+            "aGFzZRgDIAEoCzIkLmNvbW1vbm1vZHVsZS5PcHRpb25hbF9QaGFzZUNvZGVL",
+            "aW5kIpsDChdSZXNvdXJjZURpc2NyZXRlQ29udHJvbBI+ChBpZGVudGlmaWVk",
+            "T2JqZWN0GAEgASgLMh4uY29tbW9ubW9kdWxlLklkZW50aWZpZWRPYmplY3RC",
+            "BIC1GAESLAoFY2hlY2sYAiABKAsyHS5jb21tb25tb2R1bGUuQ2hlY2tDb25k",
+            "aXRpb25zEkIKEWFuYWxvZ0NvbnRyb2xHR0lPGAMgAygLMiEucmVzb3VyY2Vt",
+            "b2R1bGUuQW5hbG9nQ29udHJvbEdHSU9CBJC1GAASRAoSYm9vbGVhbkNvbnRy",
+            "b2xHR0lPGAQgAygLMiIucmVzb3VyY2Vtb2R1bGUuQm9vbGVhbkNvbnRyb2xH",
+            "R0lPQgSQtRgAEkQKEmludGVnZXJDb250cm9sR0dJTxgFIAMoCzIiLnJlc291",
+            "cmNlbW9kdWxlLkludGVnZXJDb250cm9sR0dJT0IEkLUYABJCChFzdHJpbmdD",
+            "b250cm9sR0dJTxgGIAMoCzIhLnJlc291cmNlbW9kdWxlLlN0cmluZ0NvbnRy",
+            "b2xHR0lPQgSQtRgAIogCCh5SZXNvdXJjZURpc2NyZXRlQ29udHJvbFByb2Zp",
+            "bGUSQgoSY29udHJvbE1lc3NhZ2VJbmZvGAEgASgLMiAuY29tbW9ubW9kdWxl",
+            "LkNvbnRyb2xNZXNzYWdlSW5mb0IEgLUYARJIChNjb25kdWN0aW5nRXF1aXBt",
+            "ZW50GAIgASgLMiEuY29tbW9ubW9kdWxlLkNvbmR1Y3RpbmdFcXVpcG1lbnRC",
+            "CIi1GAGQtRgBElIKF3Jlc291cmNlRGlzY3JldGVDb250cm9sGAMgASgLMicu",
+            "cmVzb3VyY2Vtb2R1bGUuUmVzb3VyY2VEaXNjcmV0ZUNvbnRyb2xCCIi1GAGQ",
+            "tRgBOgTA8xgBIoECCg9SZXNvdXJjZVJlYWRpbmcSYgoiY29uZHVjdGluZ0Vx",
+            "dWlwbWVudFRlcm1pbmFsUmVhZGluZxgBIAEoCzIwLmNvbW1vbm1vZHVsZS5D",
+            "b25kdWN0aW5nRXF1aXBtZW50VGVybWluYWxSZWFkaW5nQgSAtRgBEioKCXBo",
+            "YXNlTU1UThgCIAEoCzIXLmNvbW1vbm1vZHVsZS5QaGFzZU1NVE4SLgoLcmVh",
+            "ZGluZ01NVFIYAyABKAsyGS5jb21tb25tb2R1bGUuUmVhZGluZ01NVFISLgoL",
+            "cmVhZGluZ01NWFUYBCABKAsyGS5jb21tb25tb2R1bGUuUmVhZGluZ01NWFUi",
+            "/AEKFlJlc291cmNlUmVhZGluZ1Byb2ZpbGUSQgoScmVhZGluZ01lc3NhZ2VJ",
+            "bmZvGAEgASgLMiAuY29tbW9ubW9kdWxlLlJlYWRpbmdNZXNzYWdlSW5mb0IE",
+            "gLUYARJIChNjb25kdWN0aW5nRXF1aXBtZW50GAIgASgLMiEuY29tbW9ubW9k",
+            "dWxlLkNvbmR1Y3RpbmdFcXVpcG1lbnRCCIi1GAGQtRgBEkIKD3Jlc291cmNl",
+            "UmVhZGluZxgDIAEoCzIfLnJlc291cmNlbW9kdWxlLlJlc291cmNlUmVhZGlu",
+            "Z0IIiLUYAZC1GAE6BMDzGAFKBAgUEBVKBAgWEBcikwMKDVJlc291cmNlRXZl",
+            "bnQSPgoQaWRlbnRpZmllZE9iamVjdBgBIAEoCzIeLmNvbW1vbm1vZHVsZS5J",
+            "ZGVudGlmaWVkT2JqZWN0QgSAtRgBEk4KGGFuYWxvZ0V2ZW50QW5kU3RhdHVz",
+            "R0dJTxgCIAMoCzImLmNvbW1vbm1vZHVsZS5BbmFsb2dFdmVudEFuZFN0YXR1",
+            "c0dHSU9CBJC1GAASUAoZYm9vbGVhbkV2ZW50QW5kU3RhdHVzR0dJTxgDIAMo",
+            "CzInLmNvbW1vbm1vZHVsZS5Cb29sZWFuRXZlbnRBbmRTdGF0dXNHR0lPQgSQ",
+            "tRgAElAKGWludGVnZXJFdmVudEFuZFN0YXR1c0dHSU8YBCADKAsyJy5jb21t",
+            "b25tb2R1bGUuSW50ZWdlckV2ZW50QW5kU3RhdHVzR0dJT0IEkLUYABJOChhz",
+            "dHJpbmdFdmVudEFuZFN0YXR1c0dHSU8YBSADKAsyJi5jb21tb25tb2R1bGUu",
+            "U3RyaW5nRXZlbnRBbmRTdGF0dXNHR0lPQgSQtRgAIuYBChRSZXNvdXJjZUV2",
+            "ZW50UHJvZmlsZRI+ChBldmVudE1lc3NhZ2VJbmZvGAEgASgLMh4uY29tbW9u",
+            "bW9kdWxlLkV2ZW50TWVzc2FnZUluZm9CBIC1GAESSAoTY29uZHVjdGluZ0Vx",
+            "dWlwbWVudBgCIAEoCzIhLmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1aXBt",
+            "ZW50QgiItRgBkLUYARI+Cg1yZXNvdXJjZUV2ZW50GAMgASgLMh0ucmVzb3Vy",
+            "Y2Vtb2R1bGUuUmVzb3VyY2VFdmVudEIIiLUYAZC1GAE6BMDzGAEilAMKDlJl",
+            "c291cmNlU3RhdHVzEj4KEGlkZW50aWZpZWRPYmplY3QYASABKAsyHi5jb21t",
+            "b25tb2R1bGUuSWRlbnRpZmllZE9iamVjdEIEgLUYARJOChhhbmFsb2dFdmVu",
+            "dEFuZFN0YXR1c0dHSU8YAiADKAsyJi5jb21tb25tb2R1bGUuQW5hbG9nRXZl",
+            "bnRBbmRTdGF0dXNHR0lPQgSQtRgAElAKGWJvb2xlYW5FdmVudEFuZFN0YXR1",
+            "c0dHSU8YAyADKAsyJy5jb21tb25tb2R1bGUuQm9vbGVhbkV2ZW50QW5kU3Rh",
+            "dHVzR0dJT0IEkLUYABJQChlpbnRlZ2VyRXZlbnRBbmRTdGF0dXNHR0lPGAQg",
+            "AygLMicuY29tbW9ubW9kdWxlLkludGVnZXJFdmVudEFuZFN0YXR1c0dHSU9C",
+            "BJC1GAASTgoYc3RyaW5nRXZlbnRBbmRTdGF0dXNHR0lPGAUgAygLMiYuY29t",
+            "bW9ubW9kdWxlLlN0cmluZ0V2ZW50QW5kU3RhdHVzR0dJT0IEkLUYACLrAQoV",
+            "UmVzb3VyY2VTdGF0dXNQcm9maWxlEkAKEXN0YXR1c01lc3NhZ2VJbmZvGAEg",
+            "ASgLMh8uY29tbW9ubW9kdWxlLlN0YXR1c01lc3NhZ2VJbmZvQgSAtRgBEkgK",
+            "E2NvbmR1Y3RpbmdFcXVpcG1lbnQYAiABKAsyIS5jb21tb25tb2R1bGUuQ29u",
+            "ZHVjdGluZ0VxdWlwbWVudEIIiLUYAZC1GAESQAoOcmVzb3VyY2VTdGF0dXMY",
+            "AyABKAsyHi5yZXNvdXJjZW1vZHVsZS5SZXNvdXJjZVN0YXR1c0IIiLUYAZC1",
+            "GAE6BMDzGAFCigEKFm9wZW5mbWIucmVzb3VyY2Vtb2R1bGVQAVpVZ2l0bGFi",
+            "LmNvbS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMt",
+            "cHJvdG9idWYvdjIvb3BlbmZtYi9yZXNvdXJjZW1vZHVsZaoCFm9wZW5mbWIu",
+            "cmVzb3VyY2Vtb2R1bGViBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceReading), global::openfmb.resourcemodule.ResourceReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceReadingProfile), global::openfmb.resourcemodule.ResourceReadingProfile.Parser, new[]{ "ReadingMessageInfo", "ConductingEquipment", "Ied", "ResourceReading" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceStatus), global::openfmb.resourcemodule.ResourceStatus.Parser, new[]{ "StatusValue", "AnalogStatusGGIO", "BooleanStatusGGIO", "IntegerStatusGGIO", "StringStatusGGIO" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceStatusProfile), global::openfmb.resourcemodule.ResourceStatusProfile.Parser, new[]{ "StatusMessageInfo", "ConductingEquipment", "Ied", "ResourceStatus" }, null, null, null)
+          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.BooleanControlGGIO), global::openfmb.resourcemodule.BooleanControlGGIO.Parser, new[]{ "LogicalNode", "Phase", "SPCSO" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.IntegerControlGGIO), global::openfmb.resourcemodule.IntegerControlGGIO.Parser, new[]{ "LogicalNode", "ISCSO", "Phase" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.StringControlGGIO), global::openfmb.resourcemodule.StringControlGGIO.Parser, new[]{ "LogicalNode", "Phase", "StrOut" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.AnalogControlGGIO), global::openfmb.resourcemodule.AnalogControlGGIO.Parser, new[]{ "LogicalNode", "AnOut", "Phase" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceDiscreteControl), global::openfmb.resourcemodule.ResourceDiscreteControl.Parser, new[]{ "IdentifiedObject", "Check", "AnalogControlGGIO", "BooleanControlGGIO", "IntegerControlGGIO", "StringControlGGIO" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceDiscreteControlProfile), global::openfmb.resourcemodule.ResourceDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "ConductingEquipment", "ResourceDiscreteControl" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceReading), global::openfmb.resourcemodule.ResourceReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceReadingProfile), global::openfmb.resourcemodule.ResourceReadingProfile.Parser, new[]{ "ReadingMessageInfo", "ConductingEquipment", "ResourceReading" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceEvent), global::openfmb.resourcemodule.ResourceEvent.Parser, new[]{ "IdentifiedObject", "AnalogEventAndStatusGGIO", "BooleanEventAndStatusGGIO", "IntegerEventAndStatusGGIO", "StringEventAndStatusGGIO" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceEventProfile), global::openfmb.resourcemodule.ResourceEventProfile.Parser, new[]{ "EventMessageInfo", "ConductingEquipment", "ResourceEvent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceStatus), global::openfmb.resourcemodule.ResourceStatus.Parser, new[]{ "IdentifiedObject", "AnalogEventAndStatusGGIO", "BooleanEventAndStatusGGIO", "IntegerEventAndStatusGGIO", "StringEventAndStatusGGIO" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.resourcemodule.ResourceStatusProfile), global::openfmb.resourcemodule.ResourceStatusProfile.Parser, new[]{ "StatusMessageInfo", "ConductingEquipment", "ResourceStatus" }, null, null, null, null)
           }));
     }
     #endregion
@@ -70,9 +123,1777 @@ namespace openfmb.resourcemodule {
   }
   #region Messages
   /// <summary>
+  /// LN: Generic process I/O   Name: GGIO
+  /// </summary>
+  public sealed partial class BooleanControlGGIO : pb::IMessage<BooleanControlGGIO>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BooleanControlGGIO> _parser = new pb::MessageParser<BooleanControlGGIO>(() => new BooleanControlGGIO());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<BooleanControlGGIO> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[0]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public BooleanControlGGIO() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public BooleanControlGGIO(BooleanControlGGIO other) : this() {
+      logicalNode_ = other.logicalNode_ != null ? other.logicalNode_.Clone() : null;
+      phase_ = other.phase_ != null ? other.phase_.Clone() : null;
+      sPCSO_ = other.sPCSO_ != null ? other.sPCSO_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public BooleanControlGGIO Clone() {
+      return new BooleanControlGGIO(this);
+    }
+
+    /// <summary>Field number for the "logicalNode" field.</summary>
+    public const int LogicalNodeFieldNumber = 1;
+    private global::openfmb.commonmodule.LogicalNode logicalNode_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.LogicalNode LogicalNode {
+      get { return logicalNode_; }
+      set {
+        logicalNode_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "Phase" field.</summary>
+    public const int PhaseFieldNumber = 2;
+    private global::openfmb.commonmodule.Optional_PhaseCodeKind phase_;
+    /// <summary>
+    /// Phase code
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.Optional_PhaseCodeKind Phase {
+      get { return phase_; }
+      set {
+        phase_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "SPCSO" field.</summary>
+    public const int SPCSOFieldNumber = 3;
+    private global::openfmb.commonmodule.ControlSPC sPCSO_;
+    /// <summary>
+    /// (controllable) If true, generic single point controllable status output &lt;i>n&lt;/i> has been
+    /// enabled, otherwise it has been disabled.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ControlSPC SPCSO {
+      get { return sPCSO_; }
+      set {
+        sPCSO_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as BooleanControlGGIO);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(BooleanControlGGIO other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(LogicalNode, other.LogicalNode)) return false;
+      if (!object.Equals(Phase, other.Phase)) return false;
+      if (!object.Equals(SPCSO, other.SPCSO)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (logicalNode_ != null) hash ^= LogicalNode.GetHashCode();
+      if (phase_ != null) hash ^= Phase.GetHashCode();
+      if (sPCSO_ != null) hash ^= SPCSO.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Phase);
+      }
+      if (sPCSO_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SPCSO);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Phase);
+      }
+      if (sPCSO_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(SPCSO);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (logicalNode_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNode);
+      }
+      if (phase_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Phase);
+      }
+      if (sPCSO_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SPCSO);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(BooleanControlGGIO other) {
+      if (other == null) {
+        return;
+      }
+      if (other.logicalNode_ != null) {
+        if (logicalNode_ == null) {
+          LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+        }
+        LogicalNode.MergeFrom(other.LogicalNode);
+      }
+      if (other.phase_ != null) {
+        if (phase_ == null) {
+          Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+        }
+        Phase.MergeFrom(other.Phase);
+      }
+      if (other.sPCSO_ != null) {
+        if (sPCSO_ == null) {
+          SPCSO = new global::openfmb.commonmodule.ControlSPC();
+        }
+        SPCSO.MergeFrom(other.SPCSO);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+          case 26: {
+            if (sPCSO_ == null) {
+              SPCSO = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(SPCSO);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+          case 26: {
+            if (sPCSO_ == null) {
+              SPCSO = new global::openfmb.commonmodule.ControlSPC();
+            }
+            input.ReadMessage(SPCSO);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Status expressed in integer based on IEC61850 GGIO.
+  /// </summary>
+  public sealed partial class IntegerControlGGIO : pb::IMessage<IntegerControlGGIO>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<IntegerControlGGIO> _parser = new pb::MessageParser<IntegerControlGGIO>(() => new IntegerControlGGIO());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<IntegerControlGGIO> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[1]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public IntegerControlGGIO() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public IntegerControlGGIO(IntegerControlGGIO other) : this() {
+      logicalNode_ = other.logicalNode_ != null ? other.logicalNode_.Clone() : null;
+      iSCSO_ = other.iSCSO_ != null ? other.iSCSO_.Clone() : null;
+      phase_ = other.phase_ != null ? other.phase_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public IntegerControlGGIO Clone() {
+      return new IntegerControlGGIO(this);
+    }
+
+    /// <summary>Field number for the "logicalNode" field.</summary>
+    public const int LogicalNodeFieldNumber = 1;
+    private global::openfmb.commonmodule.LogicalNode logicalNode_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.LogicalNode LogicalNode {
+      get { return logicalNode_; }
+      set {
+        logicalNode_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "ISCSO" field.</summary>
+    public const int ISCSOFieldNumber = 2;
+    private global::openfmb.commonmodule.ControlINC iSCSO_;
+    /// <summary>
+    /// (controllable) Generic integer controllable status output &lt;i>n&lt;/i>.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ControlINC ISCSO {
+      get { return iSCSO_; }
+      set {
+        iSCSO_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "Phase" field.</summary>
+    public const int PhaseFieldNumber = 3;
+    private global::openfmb.commonmodule.Optional_PhaseCodeKind phase_;
+    /// <summary>
+    /// Phase code
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.Optional_PhaseCodeKind Phase {
+      get { return phase_; }
+      set {
+        phase_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as IntegerControlGGIO);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(IntegerControlGGIO other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(LogicalNode, other.LogicalNode)) return false;
+      if (!object.Equals(ISCSO, other.ISCSO)) return false;
+      if (!object.Equals(Phase, other.Phase)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (logicalNode_ != null) hash ^= LogicalNode.GetHashCode();
+      if (iSCSO_ != null) hash ^= ISCSO.GetHashCode();
+      if (phase_ != null) hash ^= Phase.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (iSCSO_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ISCSO);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Phase);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (iSCSO_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ISCSO);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Phase);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (logicalNode_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNode);
+      }
+      if (iSCSO_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ISCSO);
+      }
+      if (phase_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Phase);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(IntegerControlGGIO other) {
+      if (other == null) {
+        return;
+      }
+      if (other.logicalNode_ != null) {
+        if (logicalNode_ == null) {
+          LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+        }
+        LogicalNode.MergeFrom(other.LogicalNode);
+      }
+      if (other.iSCSO_ != null) {
+        if (iSCSO_ == null) {
+          ISCSO = new global::openfmb.commonmodule.ControlINC();
+        }
+        ISCSO.MergeFrom(other.ISCSO);
+      }
+      if (other.phase_ != null) {
+        if (phase_ == null) {
+          Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+        }
+        Phase.MergeFrom(other.Phase);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (iSCSO_ == null) {
+              ISCSO = new global::openfmb.commonmodule.ControlINC();
+            }
+            input.ReadMessage(ISCSO);
+            break;
+          }
+          case 26: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (iSCSO_ == null) {
+              ISCSO = new global::openfmb.commonmodule.ControlINC();
+            }
+            input.ReadMessage(ISCSO);
+            break;
+          }
+          case 26: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// LN: Generic process I/O   Name: GGIO
+  /// </summary>
+  public sealed partial class StringControlGGIO : pb::IMessage<StringControlGGIO>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StringControlGGIO> _parser = new pb::MessageParser<StringControlGGIO>(() => new StringControlGGIO());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<StringControlGGIO> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[2]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public StringControlGGIO() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public StringControlGGIO(StringControlGGIO other) : this() {
+      logicalNode_ = other.logicalNode_ != null ? other.logicalNode_.Clone() : null;
+      phase_ = other.phase_ != null ? other.phase_.Clone() : null;
+      strOut_ = other.strOut_ != null ? other.strOut_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public StringControlGGIO Clone() {
+      return new StringControlGGIO(this);
+    }
+
+    /// <summary>Field number for the "logicalNode" field.</summary>
+    public const int LogicalNodeFieldNumber = 1;
+    private global::openfmb.commonmodule.LogicalNode logicalNode_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.LogicalNode LogicalNode {
+      get { return logicalNode_; }
+      set {
+        logicalNode_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "Phase" field.</summary>
+    public const int PhaseFieldNumber = 2;
+    private global::openfmb.commonmodule.Optional_PhaseCodeKind phase_;
+    /// <summary>
+    /// Phase code
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.Optional_PhaseCodeKind Phase {
+      get { return phase_; }
+      set {
+        phase_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "StrOut" field.</summary>
+    public const int StrOutFieldNumber = 3;
+    private global::openfmb.commonmodule.VSC strOut_;
+    /// <summary>
+    /// String control
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.VSC StrOut {
+      get { return strOut_; }
+      set {
+        strOut_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as StringControlGGIO);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(StringControlGGIO other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(LogicalNode, other.LogicalNode)) return false;
+      if (!object.Equals(Phase, other.Phase)) return false;
+      if (!object.Equals(StrOut, other.StrOut)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (logicalNode_ != null) hash ^= LogicalNode.GetHashCode();
+      if (phase_ != null) hash ^= Phase.GetHashCode();
+      if (strOut_ != null) hash ^= StrOut.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Phase);
+      }
+      if (strOut_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(StrOut);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Phase);
+      }
+      if (strOut_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(StrOut);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (logicalNode_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNode);
+      }
+      if (phase_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Phase);
+      }
+      if (strOut_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(StrOut);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(StringControlGGIO other) {
+      if (other == null) {
+        return;
+      }
+      if (other.logicalNode_ != null) {
+        if (logicalNode_ == null) {
+          LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+        }
+        LogicalNode.MergeFrom(other.LogicalNode);
+      }
+      if (other.phase_ != null) {
+        if (phase_ == null) {
+          Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+        }
+        Phase.MergeFrom(other.Phase);
+      }
+      if (other.strOut_ != null) {
+        if (strOut_ == null) {
+          StrOut = new global::openfmb.commonmodule.VSC();
+        }
+        StrOut.MergeFrom(other.StrOut);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+          case 26: {
+            if (strOut_ == null) {
+              StrOut = new global::openfmb.commonmodule.VSC();
+            }
+            input.ReadMessage(StrOut);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+          case 26: {
+            if (strOut_ == null) {
+              StrOut = new global::openfmb.commonmodule.VSC();
+            }
+            input.ReadMessage(StrOut);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// LN: Generic process I/O   Name: GGIO
+  /// </summary>
+  public sealed partial class AnalogControlGGIO : pb::IMessage<AnalogControlGGIO>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AnalogControlGGIO> _parser = new pb::MessageParser<AnalogControlGGIO>(() => new AnalogControlGGIO());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<AnalogControlGGIO> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[3]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public AnalogControlGGIO() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public AnalogControlGGIO(AnalogControlGGIO other) : this() {
+      logicalNode_ = other.logicalNode_ != null ? other.logicalNode_.Clone() : null;
+      anOut_ = other.anOut_ != null ? other.anOut_.Clone() : null;
+      phase_ = other.phase_ != null ? other.phase_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public AnalogControlGGIO Clone() {
+      return new AnalogControlGGIO(this);
+    }
+
+    /// <summary>Field number for the "logicalNode" field.</summary>
+    public const int LogicalNodeFieldNumber = 1;
+    private global::openfmb.commonmodule.LogicalNode logicalNode_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.LogicalNode LogicalNode {
+      get { return logicalNode_; }
+      set {
+        logicalNode_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "AnOut" field.</summary>
+    public const int AnOutFieldNumber = 2;
+    private global::openfmb.commonmodule.ControlAPC anOut_;
+    /// <summary>
+    /// (controllable) Value of the generic controllable analogue output setpoint &lt;i>n&lt;/i>. Analog value
+    /// (MX) feeds back the setpoint of the output.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ControlAPC AnOut {
+      get { return anOut_; }
+      set {
+        anOut_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "Phase" field.</summary>
+    public const int PhaseFieldNumber = 3;
+    private global::openfmb.commonmodule.Optional_PhaseCodeKind phase_;
+    /// <summary>
+    /// Phase code
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.Optional_PhaseCodeKind Phase {
+      get { return phase_; }
+      set {
+        phase_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as AnalogControlGGIO);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(AnalogControlGGIO other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(LogicalNode, other.LogicalNode)) return false;
+      if (!object.Equals(AnOut, other.AnOut)) return false;
+      if (!object.Equals(Phase, other.Phase)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (logicalNode_ != null) hash ^= LogicalNode.GetHashCode();
+      if (anOut_ != null) hash ^= AnOut.GetHashCode();
+      if (phase_ != null) hash ^= Phase.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (anOut_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(AnOut);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Phase);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (logicalNode_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(LogicalNode);
+      }
+      if (anOut_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(AnOut);
+      }
+      if (phase_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Phase);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (logicalNode_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(LogicalNode);
+      }
+      if (anOut_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(AnOut);
+      }
+      if (phase_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Phase);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(AnalogControlGGIO other) {
+      if (other == null) {
+        return;
+      }
+      if (other.logicalNode_ != null) {
+        if (logicalNode_ == null) {
+          LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+        }
+        LogicalNode.MergeFrom(other.LogicalNode);
+      }
+      if (other.anOut_ != null) {
+        if (anOut_ == null) {
+          AnOut = new global::openfmb.commonmodule.ControlAPC();
+        }
+        AnOut.MergeFrom(other.AnOut);
+      }
+      if (other.phase_ != null) {
+        if (phase_ == null) {
+          Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+        }
+        Phase.MergeFrom(other.Phase);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (anOut_ == null) {
+              AnOut = new global::openfmb.commonmodule.ControlAPC();
+            }
+            input.ReadMessage(AnOut);
+            break;
+          }
+          case 26: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (logicalNode_ == null) {
+              LogicalNode = new global::openfmb.commonmodule.LogicalNode();
+            }
+            input.ReadMessage(LogicalNode);
+            break;
+          }
+          case 18: {
+            if (anOut_ == null) {
+              AnOut = new global::openfmb.commonmodule.ControlAPC();
+            }
+            input.ReadMessage(AnOut);
+            break;
+          }
+          case 26: {
+            if (phase_ == null) {
+              Phase = new global::openfmb.commonmodule.Optional_PhaseCodeKind();
+            }
+            input.ReadMessage(Phase);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Resource discrete control class
+  /// </summary>
+  public sealed partial class ResourceDiscreteControl : pb::IMessage<ResourceDiscreteControl>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ResourceDiscreteControl> _parser = new pb::MessageParser<ResourceDiscreteControl>(() => new ResourceDiscreteControl());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<ResourceDiscreteControl> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[4]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceDiscreteControl() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceDiscreteControl(ResourceDiscreteControl other) : this() {
+      identifiedObject_ = other.identifiedObject_ != null ? other.identifiedObject_.Clone() : null;
+      check_ = other.check_ != null ? other.check_.Clone() : null;
+      analogControlGGIO_ = other.analogControlGGIO_.Clone();
+      booleanControlGGIO_ = other.booleanControlGGIO_.Clone();
+      integerControlGGIO_ = other.integerControlGGIO_.Clone();
+      stringControlGGIO_ = other.stringControlGGIO_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceDiscreteControl Clone() {
+      return new ResourceDiscreteControl(this);
+    }
+
+    /// <summary>Field number for the "identifiedObject" field.</summary>
+    public const int IdentifiedObjectFieldNumber = 1;
+    private global::openfmb.commonmodule.IdentifiedObject identifiedObject_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.IdentifiedObject IdentifiedObject {
+      get { return identifiedObject_; }
+      set {
+        identifiedObject_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "check" field.</summary>
+    public const int CheckFieldNumber = 2;
+    private global::openfmb.commonmodule.CheckConditions check_;
+    /// <summary>
+    /// IEC61850 enhanced control parameters.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.CheckConditions Check {
+      get { return check_; }
+      set {
+        check_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "analogControlGGIO" field.</summary>
+    public const int AnalogControlGGIOFieldNumber = 3;
+    private static readonly pb::FieldCodec<global::openfmb.resourcemodule.AnalogControlGGIO> _repeated_analogControlGGIO_codec
+        = pb::FieldCodec.ForMessage(26, global::openfmb.resourcemodule.AnalogControlGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.resourcemodule.AnalogControlGGIO> analogControlGGIO_ = new pbc::RepeatedField<global::openfmb.resourcemodule.AnalogControlGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.resourcemodule.AnalogControlGGIO> AnalogControlGGIO {
+      get { return analogControlGGIO_; }
+    }
+
+    /// <summary>Field number for the "booleanControlGGIO" field.</summary>
+    public const int BooleanControlGGIOFieldNumber = 4;
+    private static readonly pb::FieldCodec<global::openfmb.resourcemodule.BooleanControlGGIO> _repeated_booleanControlGGIO_codec
+        = pb::FieldCodec.ForMessage(34, global::openfmb.resourcemodule.BooleanControlGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.resourcemodule.BooleanControlGGIO> booleanControlGGIO_ = new pbc::RepeatedField<global::openfmb.resourcemodule.BooleanControlGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.resourcemodule.BooleanControlGGIO> BooleanControlGGIO {
+      get { return booleanControlGGIO_; }
+    }
+
+    /// <summary>Field number for the "integerControlGGIO" field.</summary>
+    public const int IntegerControlGGIOFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::openfmb.resourcemodule.IntegerControlGGIO> _repeated_integerControlGGIO_codec
+        = pb::FieldCodec.ForMessage(42, global::openfmb.resourcemodule.IntegerControlGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.resourcemodule.IntegerControlGGIO> integerControlGGIO_ = new pbc::RepeatedField<global::openfmb.resourcemodule.IntegerControlGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.resourcemodule.IntegerControlGGIO> IntegerControlGGIO {
+      get { return integerControlGGIO_; }
+    }
+
+    /// <summary>Field number for the "stringControlGGIO" field.</summary>
+    public const int StringControlGGIOFieldNumber = 6;
+    private static readonly pb::FieldCodec<global::openfmb.resourcemodule.StringControlGGIO> _repeated_stringControlGGIO_codec
+        = pb::FieldCodec.ForMessage(50, global::openfmb.resourcemodule.StringControlGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.resourcemodule.StringControlGGIO> stringControlGGIO_ = new pbc::RepeatedField<global::openfmb.resourcemodule.StringControlGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.resourcemodule.StringControlGGIO> StringControlGGIO {
+      get { return stringControlGGIO_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as ResourceDiscreteControl);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(ResourceDiscreteControl other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(IdentifiedObject, other.IdentifiedObject)) return false;
+      if (!object.Equals(Check, other.Check)) return false;
+      if(!analogControlGGIO_.Equals(other.analogControlGGIO_)) return false;
+      if(!booleanControlGGIO_.Equals(other.booleanControlGGIO_)) return false;
+      if(!integerControlGGIO_.Equals(other.integerControlGGIO_)) return false;
+      if(!stringControlGGIO_.Equals(other.stringControlGGIO_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (identifiedObject_ != null) hash ^= IdentifiedObject.GetHashCode();
+      if (check_ != null) hash ^= Check.GetHashCode();
+      hash ^= analogControlGGIO_.GetHashCode();
+      hash ^= booleanControlGGIO_.GetHashCode();
+      hash ^= integerControlGGIO_.GetHashCode();
+      hash ^= stringControlGGIO_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (identifiedObject_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(IdentifiedObject);
+      }
+      if (check_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Check);
+      }
+      analogControlGGIO_.WriteTo(output, _repeated_analogControlGGIO_codec);
+      booleanControlGGIO_.WriteTo(output, _repeated_booleanControlGGIO_codec);
+      integerControlGGIO_.WriteTo(output, _repeated_integerControlGGIO_codec);
+      stringControlGGIO_.WriteTo(output, _repeated_stringControlGGIO_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (identifiedObject_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(IdentifiedObject);
+      }
+      if (check_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Check);
+      }
+      analogControlGGIO_.WriteTo(ref output, _repeated_analogControlGGIO_codec);
+      booleanControlGGIO_.WriteTo(ref output, _repeated_booleanControlGGIO_codec);
+      integerControlGGIO_.WriteTo(ref output, _repeated_integerControlGGIO_codec);
+      stringControlGGIO_.WriteTo(ref output, _repeated_stringControlGGIO_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (identifiedObject_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(IdentifiedObject);
+      }
+      if (check_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Check);
+      }
+      size += analogControlGGIO_.CalculateSize(_repeated_analogControlGGIO_codec);
+      size += booleanControlGGIO_.CalculateSize(_repeated_booleanControlGGIO_codec);
+      size += integerControlGGIO_.CalculateSize(_repeated_integerControlGGIO_codec);
+      size += stringControlGGIO_.CalculateSize(_repeated_stringControlGGIO_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(ResourceDiscreteControl other) {
+      if (other == null) {
+        return;
+      }
+      if (other.identifiedObject_ != null) {
+        if (identifiedObject_ == null) {
+          IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+        }
+        IdentifiedObject.MergeFrom(other.IdentifiedObject);
+      }
+      if (other.check_ != null) {
+        if (check_ == null) {
+          Check = new global::openfmb.commonmodule.CheckConditions();
+        }
+        Check.MergeFrom(other.Check);
+      }
+      analogControlGGIO_.Add(other.analogControlGGIO_);
+      booleanControlGGIO_.Add(other.booleanControlGGIO_);
+      integerControlGGIO_.Add(other.integerControlGGIO_);
+      stringControlGGIO_.Add(other.stringControlGGIO_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (identifiedObject_ == null) {
+              IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+            }
+            input.ReadMessage(IdentifiedObject);
+            break;
+          }
+          case 18: {
+            if (check_ == null) {
+              Check = new global::openfmb.commonmodule.CheckConditions();
+            }
+            input.ReadMessage(Check);
+            break;
+          }
+          case 26: {
+            analogControlGGIO_.AddEntriesFrom(input, _repeated_analogControlGGIO_codec);
+            break;
+          }
+          case 34: {
+            booleanControlGGIO_.AddEntriesFrom(input, _repeated_booleanControlGGIO_codec);
+            break;
+          }
+          case 42: {
+            integerControlGGIO_.AddEntriesFrom(input, _repeated_integerControlGGIO_codec);
+            break;
+          }
+          case 50: {
+            stringControlGGIO_.AddEntriesFrom(input, _repeated_stringControlGGIO_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (identifiedObject_ == null) {
+              IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+            }
+            input.ReadMessage(IdentifiedObject);
+            break;
+          }
+          case 18: {
+            if (check_ == null) {
+              Check = new global::openfmb.commonmodule.CheckConditions();
+            }
+            input.ReadMessage(Check);
+            break;
+          }
+          case 26: {
+            analogControlGGIO_.AddEntriesFrom(ref input, _repeated_analogControlGGIO_codec);
+            break;
+          }
+          case 34: {
+            booleanControlGGIO_.AddEntriesFrom(ref input, _repeated_booleanControlGGIO_codec);
+            break;
+          }
+          case 42: {
+            integerControlGGIO_.AddEntriesFrom(ref input, _repeated_integerControlGGIO_codec);
+            break;
+          }
+          case 50: {
+            stringControlGGIO_.AddEntriesFrom(ref input, _repeated_stringControlGGIO_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Instructs a resource to perform a specified action.
+  /// </summary>
+  public sealed partial class ResourceDiscreteControlProfile : pb::IMessage<ResourceDiscreteControlProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ResourceDiscreteControlProfile> _parser = new pb::MessageParser<ResourceDiscreteControlProfile>(() => new ResourceDiscreteControlProfile());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<ResourceDiscreteControlProfile> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[5]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceDiscreteControlProfile() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceDiscreteControlProfile(ResourceDiscreteControlProfile other) : this() {
+      controlMessageInfo_ = other.controlMessageInfo_ != null ? other.controlMessageInfo_.Clone() : null;
+      conductingEquipment_ = other.conductingEquipment_ != null ? other.conductingEquipment_.Clone() : null;
+      resourceDiscreteControl_ = other.resourceDiscreteControl_ != null ? other.resourceDiscreteControl_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceDiscreteControlProfile Clone() {
+      return new ResourceDiscreteControlProfile(this);
+    }
+
+    /// <summary>Field number for the "controlMessageInfo" field.</summary>
+    public const int ControlMessageInfoFieldNumber = 1;
+    private global::openfmb.commonmodule.ControlMessageInfo controlMessageInfo_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ControlMessageInfo ControlMessageInfo {
+      get { return controlMessageInfo_; }
+      set {
+        controlMessageInfo_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "conductingEquipment" field.</summary>
+    public const int ConductingEquipmentFieldNumber = 2;
+    private global::openfmb.commonmodule.ConductingEquipment conductingEquipment_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ConductingEquipment ConductingEquipment {
+      get { return conductingEquipment_; }
+      set {
+        conductingEquipment_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "resourceDiscreteControl" field.</summary>
+    public const int ResourceDiscreteControlFieldNumber = 3;
+    private global::openfmb.resourcemodule.ResourceDiscreteControl resourceDiscreteControl_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.resourcemodule.ResourceDiscreteControl ResourceDiscreteControl {
+      get { return resourceDiscreteControl_; }
+      set {
+        resourceDiscreteControl_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as ResourceDiscreteControlProfile);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(ResourceDiscreteControlProfile other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ControlMessageInfo, other.ControlMessageInfo)) return false;
+      if (!object.Equals(ConductingEquipment, other.ConductingEquipment)) return false;
+      if (!object.Equals(ResourceDiscreteControl, other.ResourceDiscreteControl)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (controlMessageInfo_ != null) hash ^= ControlMessageInfo.GetHashCode();
+      if (conductingEquipment_ != null) hash ^= ConductingEquipment.GetHashCode();
+      if (resourceDiscreteControl_ != null) hash ^= ResourceDiscreteControl.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (controlMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (resourceDiscreteControl_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResourceDiscreteControl);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (controlMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ControlMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (resourceDiscreteControl_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResourceDiscreteControl);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (controlMessageInfo_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ControlMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConductingEquipment);
+      }
+      if (resourceDiscreteControl_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ResourceDiscreteControl);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(ResourceDiscreteControlProfile other) {
+      if (other == null) {
+        return;
+      }
+      if (other.controlMessageInfo_ != null) {
+        if (controlMessageInfo_ == null) {
+          ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
+        }
+        ControlMessageInfo.MergeFrom(other.ControlMessageInfo);
+      }
+      if (other.conductingEquipment_ != null) {
+        if (conductingEquipment_ == null) {
+          ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+        }
+        ConductingEquipment.MergeFrom(other.ConductingEquipment);
+      }
+      if (other.resourceDiscreteControl_ != null) {
+        if (resourceDiscreteControl_ == null) {
+          ResourceDiscreteControl = new global::openfmb.resourcemodule.ResourceDiscreteControl();
+        }
+        ResourceDiscreteControl.MergeFrom(other.ResourceDiscreteControl);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (controlMessageInfo_ == null) {
+              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
+            }
+            input.ReadMessage(ControlMessageInfo);
+            break;
+          }
+          case 18: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 26: {
+            if (resourceDiscreteControl_ == null) {
+              ResourceDiscreteControl = new global::openfmb.resourcemodule.ResourceDiscreteControl();
+            }
+            input.ReadMessage(ResourceDiscreteControl);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (controlMessageInfo_ == null) {
+              ControlMessageInfo = new global::openfmb.commonmodule.ControlMessageInfo();
+            }
+            input.ReadMessage(ControlMessageInfo);
+            break;
+          }
+          case 18: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 26: {
+            if (resourceDiscreteControl_ == null) {
+              ResourceDiscreteControl = new global::openfmb.resourcemodule.ResourceDiscreteControl();
+            }
+            input.ReadMessage(ResourceDiscreteControl);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Resource reading value
   /// </summary>
-  public sealed partial class ResourceReading : pb::IMessage<ResourceReading> {
+  public sealed partial class ResourceReading : pb::IMessage<ResourceReading>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<ResourceReading> _parser = new pb::MessageParser<ResourceReading>(() => new ResourceReading());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -80,7 +1901,7 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[0]; }
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[6]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -205,6 +2026,9 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (conductingEquipmentTerminalReading_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ConductingEquipmentTerminalReading);
@@ -224,7 +2048,33 @@ namespace openfmb.resourcemodule {
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (conductingEquipmentTerminalReading_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ConductingEquipmentTerminalReading);
+      }
+      if (phaseMMTN_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PhaseMMTN);
+      }
+      if (readingMMTR_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ReadingMMTR);
+      }
+      if (readingMMXU_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ReadingMMXU);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -281,6 +2131,9 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -317,14 +2170,61 @@ namespace openfmb.resourcemodule {
           }
         }
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (conductingEquipmentTerminalReading_ == null) {
+              ConductingEquipmentTerminalReading = new global::openfmb.commonmodule.ConductingEquipmentTerminalReading();
+            }
+            input.ReadMessage(ConductingEquipmentTerminalReading);
+            break;
+          }
+          case 18: {
+            if (phaseMMTN_ == null) {
+              PhaseMMTN = new global::openfmb.commonmodule.PhaseMMTN();
+            }
+            input.ReadMessage(PhaseMMTN);
+            break;
+          }
+          case 26: {
+            if (readingMMTR_ == null) {
+              ReadingMMTR = new global::openfmb.commonmodule.ReadingMMTR();
+            }
+            input.ReadMessage(ReadingMMTR);
+            break;
+          }
+          case 34: {
+            if (readingMMXU_ == null) {
+              ReadingMMXU = new global::openfmb.commonmodule.ReadingMMXU();
+            }
+            input.ReadMessage(ReadingMMXU);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Resource reading profile
   /// </summary>
-  public sealed partial class ResourceReadingProfile : pb::IMessage<ResourceReadingProfile> {
+  public sealed partial class ResourceReadingProfile : pb::IMessage<ResourceReadingProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<ResourceReadingProfile> _parser = new pb::MessageParser<ResourceReadingProfile>(() => new ResourceReadingProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -332,7 +2232,7 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[1]; }
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -351,7 +2251,6 @@ namespace openfmb.resourcemodule {
     public ResourceReadingProfile(ResourceReadingProfile other) : this() {
       readingMessageInfo_ = other.readingMessageInfo_ != null ? other.readingMessageInfo_.Clone() : null;
       conductingEquipment_ = other.conductingEquipment_ != null ? other.conductingEquipment_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       resourceReading_ = other.resourceReading_ != null ? other.resourceReading_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -389,22 +2288,8 @@ namespace openfmb.resourcemodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 3;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "resourceReading" field.</summary>
-    public const int ResourceReadingFieldNumber = 4;
+    public const int ResourceReadingFieldNumber = 3;
     private global::openfmb.resourcemodule.ResourceReading resourceReading_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -432,7 +2317,6 @@ namespace openfmb.resourcemodule {
       }
       if (!object.Equals(ReadingMessageInfo, other.ReadingMessageInfo)) return false;
       if (!object.Equals(ConductingEquipment, other.ConductingEquipment)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(ResourceReading, other.ResourceReading)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -442,7 +2326,6 @@ namespace openfmb.resourcemodule {
       int hash = 1;
       if (readingMessageInfo_ != null) hash ^= ReadingMessageInfo.GetHashCode();
       if (conductingEquipment_ != null) hash ^= ConductingEquipment.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (resourceReading_ != null) hash ^= ResourceReading.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -457,6 +2340,9 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (readingMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(ReadingMessageInfo);
@@ -465,18 +2351,36 @@ namespace openfmb.resourcemodule {
         output.WriteRawTag(18);
         output.WriteMessage(ConductingEquipment);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(26);
-        output.WriteMessage(Ied);
-      }
       if (resourceReading_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(ResourceReading);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (readingMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ReadingMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (resourceReading_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResourceReading);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -486,9 +2390,6 @@ namespace openfmb.resourcemodule {
       }
       if (conductingEquipment_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConductingEquipment);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (resourceReading_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ResourceReading);
@@ -516,12 +2417,6 @@ namespace openfmb.resourcemodule {
         }
         ConductingEquipment.MergeFrom(other.ConductingEquipment);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.resourceReading_ != null) {
         if (resourceReading_ == null) {
           ResourceReading = new global::openfmb.resourcemodule.ResourceReading();
@@ -533,6 +2428,9 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -554,13 +2452,41 @@ namespace openfmb.resourcemodule {
             break;
           }
           case 26: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
+            if (resourceReading_ == null) {
+              ResourceReading = new global::openfmb.resourcemodule.ResourceReading();
             }
-            input.ReadMessage(Ied);
+            input.ReadMessage(ResourceReading);
             break;
           }
-          case 34: {
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (readingMessageInfo_ == null) {
+              ReadingMessageInfo = new global::openfmb.commonmodule.ReadingMessageInfo();
+            }
+            input.ReadMessage(ReadingMessageInfo);
+            break;
+          }
+          case 18: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 26: {
             if (resourceReading_ == null) {
               ResourceReading = new global::openfmb.resourcemodule.ResourceReading();
             }
@@ -570,13 +2496,600 @@ namespace openfmb.resourcemodule {
         }
       }
     }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Current event information relevant to an entity.
+  /// </summary>
+  public sealed partial class ResourceEvent : pb::IMessage<ResourceEvent>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ResourceEvent> _parser = new pb::MessageParser<ResourceEvent>(() => new ResourceEvent());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<ResourceEvent> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceEvent() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceEvent(ResourceEvent other) : this() {
+      identifiedObject_ = other.identifiedObject_ != null ? other.identifiedObject_.Clone() : null;
+      analogEventAndStatusGGIO_ = other.analogEventAndStatusGGIO_.Clone();
+      booleanEventAndStatusGGIO_ = other.booleanEventAndStatusGGIO_.Clone();
+      integerEventAndStatusGGIO_ = other.integerEventAndStatusGGIO_.Clone();
+      stringEventAndStatusGGIO_ = other.stringEventAndStatusGGIO_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceEvent Clone() {
+      return new ResourceEvent(this);
+    }
+
+    /// <summary>Field number for the "identifiedObject" field.</summary>
+    public const int IdentifiedObjectFieldNumber = 1;
+    private global::openfmb.commonmodule.IdentifiedObject identifiedObject_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.IdentifiedObject IdentifiedObject {
+      get { return identifiedObject_; }
+      set {
+        identifiedObject_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "analogEventAndStatusGGIO" field.</summary>
+    public const int AnalogEventAndStatusGGIOFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.AnalogEventAndStatusGGIO> _repeated_analogEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(18, global::openfmb.commonmodule.AnalogEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.AnalogEventAndStatusGGIO> analogEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.AnalogEventAndStatusGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.commonmodule.AnalogEventAndStatusGGIO> AnalogEventAndStatusGGIO {
+      get { return analogEventAndStatusGGIO_; }
+    }
+
+    /// <summary>Field number for the "booleanEventAndStatusGGIO" field.</summary>
+    public const int BooleanEventAndStatusGGIOFieldNumber = 3;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.BooleanEventAndStatusGGIO> _repeated_booleanEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(26, global::openfmb.commonmodule.BooleanEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.BooleanEventAndStatusGGIO> booleanEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.BooleanEventAndStatusGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.commonmodule.BooleanEventAndStatusGGIO> BooleanEventAndStatusGGIO {
+      get { return booleanEventAndStatusGGIO_; }
+    }
+
+    /// <summary>Field number for the "integerEventAndStatusGGIO" field.</summary>
+    public const int IntegerEventAndStatusGGIOFieldNumber = 4;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.IntegerEventAndStatusGGIO> _repeated_integerEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(34, global::openfmb.commonmodule.IntegerEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.IntegerEventAndStatusGGIO> integerEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.IntegerEventAndStatusGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.commonmodule.IntegerEventAndStatusGGIO> IntegerEventAndStatusGGIO {
+      get { return integerEventAndStatusGGIO_; }
+    }
+
+    /// <summary>Field number for the "stringEventAndStatusGGIO" field.</summary>
+    public const int StringEventAndStatusGGIOFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.StringEventAndStatusGGIO> _repeated_stringEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(42, global::openfmb.commonmodule.StringEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.StringEventAndStatusGGIO> stringEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.StringEventAndStatusGGIO>();
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::openfmb.commonmodule.StringEventAndStatusGGIO> StringEventAndStatusGGIO {
+      get { return stringEventAndStatusGGIO_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as ResourceEvent);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(ResourceEvent other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(IdentifiedObject, other.IdentifiedObject)) return false;
+      if(!analogEventAndStatusGGIO_.Equals(other.analogEventAndStatusGGIO_)) return false;
+      if(!booleanEventAndStatusGGIO_.Equals(other.booleanEventAndStatusGGIO_)) return false;
+      if(!integerEventAndStatusGGIO_.Equals(other.integerEventAndStatusGGIO_)) return false;
+      if(!stringEventAndStatusGGIO_.Equals(other.stringEventAndStatusGGIO_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (identifiedObject_ != null) hash ^= IdentifiedObject.GetHashCode();
+      hash ^= analogEventAndStatusGGIO_.GetHashCode();
+      hash ^= booleanEventAndStatusGGIO_.GetHashCode();
+      hash ^= integerEventAndStatusGGIO_.GetHashCode();
+      hash ^= stringEventAndStatusGGIO_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (identifiedObject_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(IdentifiedObject);
+      }
+      analogEventAndStatusGGIO_.WriteTo(output, _repeated_analogEventAndStatusGGIO_codec);
+      booleanEventAndStatusGGIO_.WriteTo(output, _repeated_booleanEventAndStatusGGIO_codec);
+      integerEventAndStatusGGIO_.WriteTo(output, _repeated_integerEventAndStatusGGIO_codec);
+      stringEventAndStatusGGIO_.WriteTo(output, _repeated_stringEventAndStatusGGIO_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (identifiedObject_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(IdentifiedObject);
+      }
+      analogEventAndStatusGGIO_.WriteTo(ref output, _repeated_analogEventAndStatusGGIO_codec);
+      booleanEventAndStatusGGIO_.WriteTo(ref output, _repeated_booleanEventAndStatusGGIO_codec);
+      integerEventAndStatusGGIO_.WriteTo(ref output, _repeated_integerEventAndStatusGGIO_codec);
+      stringEventAndStatusGGIO_.WriteTo(ref output, _repeated_stringEventAndStatusGGIO_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (identifiedObject_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(IdentifiedObject);
+      }
+      size += analogEventAndStatusGGIO_.CalculateSize(_repeated_analogEventAndStatusGGIO_codec);
+      size += booleanEventAndStatusGGIO_.CalculateSize(_repeated_booleanEventAndStatusGGIO_codec);
+      size += integerEventAndStatusGGIO_.CalculateSize(_repeated_integerEventAndStatusGGIO_codec);
+      size += stringEventAndStatusGGIO_.CalculateSize(_repeated_stringEventAndStatusGGIO_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(ResourceEvent other) {
+      if (other == null) {
+        return;
+      }
+      if (other.identifiedObject_ != null) {
+        if (identifiedObject_ == null) {
+          IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+        }
+        IdentifiedObject.MergeFrom(other.IdentifiedObject);
+      }
+      analogEventAndStatusGGIO_.Add(other.analogEventAndStatusGGIO_);
+      booleanEventAndStatusGGIO_.Add(other.booleanEventAndStatusGGIO_);
+      integerEventAndStatusGGIO_.Add(other.integerEventAndStatusGGIO_);
+      stringEventAndStatusGGIO_.Add(other.stringEventAndStatusGGIO_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (identifiedObject_ == null) {
+              IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+            }
+            input.ReadMessage(IdentifiedObject);
+            break;
+          }
+          case 18: {
+            analogEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_analogEventAndStatusGGIO_codec);
+            break;
+          }
+          case 26: {
+            booleanEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_booleanEventAndStatusGGIO_codec);
+            break;
+          }
+          case 34: {
+            integerEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_integerEventAndStatusGGIO_codec);
+            break;
+          }
+          case 42: {
+            stringEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_stringEventAndStatusGGIO_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (identifiedObject_ == null) {
+              IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+            }
+            input.ReadMessage(IdentifiedObject);
+            break;
+          }
+          case 18: {
+            analogEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_analogEventAndStatusGGIO_codec);
+            break;
+          }
+          case 26: {
+            booleanEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_booleanEventAndStatusGGIO_codec);
+            break;
+          }
+          case 34: {
+            integerEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_integerEventAndStatusGGIO_codec);
+            break;
+          }
+          case 42: {
+            stringEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_stringEventAndStatusGGIO_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Resource event module
+  /// </summary>
+  public sealed partial class ResourceEventProfile : pb::IMessage<ResourceEventProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ResourceEventProfile> _parser = new pb::MessageParser<ResourceEventProfile>(() => new ResourceEventProfile());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<ResourceEventProfile> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceEventProfile() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceEventProfile(ResourceEventProfile other) : this() {
+      eventMessageInfo_ = other.eventMessageInfo_ != null ? other.eventMessageInfo_.Clone() : null;
+      conductingEquipment_ = other.conductingEquipment_ != null ? other.conductingEquipment_.Clone() : null;
+      resourceEvent_ = other.resourceEvent_ != null ? other.resourceEvent_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ResourceEventProfile Clone() {
+      return new ResourceEventProfile(this);
+    }
+
+    /// <summary>Field number for the "eventMessageInfo" field.</summary>
+    public const int EventMessageInfoFieldNumber = 1;
+    private global::openfmb.commonmodule.EventMessageInfo eventMessageInfo_;
+    /// <summary>
+    /// UML inherited base object
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.EventMessageInfo EventMessageInfo {
+      get { return eventMessageInfo_; }
+      set {
+        eventMessageInfo_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "conductingEquipment" field.</summary>
+    public const int ConductingEquipmentFieldNumber = 2;
+    private global::openfmb.commonmodule.ConductingEquipment conductingEquipment_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.commonmodule.ConductingEquipment ConductingEquipment {
+      get { return conductingEquipment_; }
+      set {
+        conductingEquipment_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "resourceEvent" field.</summary>
+    public const int ResourceEventFieldNumber = 3;
+    private global::openfmb.resourcemodule.ResourceEvent resourceEvent_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public global::openfmb.resourcemodule.ResourceEvent ResourceEvent {
+      get { return resourceEvent_; }
+      set {
+        resourceEvent_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as ResourceEventProfile);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(ResourceEventProfile other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(EventMessageInfo, other.EventMessageInfo)) return false;
+      if (!object.Equals(ConductingEquipment, other.ConductingEquipment)) return false;
+      if (!object.Equals(ResourceEvent, other.ResourceEvent)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (eventMessageInfo_ != null) hash ^= EventMessageInfo.GetHashCode();
+      if (conductingEquipment_ != null) hash ^= ConductingEquipment.GetHashCode();
+      if (resourceEvent_ != null) hash ^= ResourceEvent.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (eventMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (resourceEvent_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResourceEvent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (eventMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(EventMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (resourceEvent_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResourceEvent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (eventMessageInfo_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(EventMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConductingEquipment);
+      }
+      if (resourceEvent_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ResourceEvent);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(ResourceEventProfile other) {
+      if (other == null) {
+        return;
+      }
+      if (other.eventMessageInfo_ != null) {
+        if (eventMessageInfo_ == null) {
+          EventMessageInfo = new global::openfmb.commonmodule.EventMessageInfo();
+        }
+        EventMessageInfo.MergeFrom(other.EventMessageInfo);
+      }
+      if (other.conductingEquipment_ != null) {
+        if (conductingEquipment_ == null) {
+          ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+        }
+        ConductingEquipment.MergeFrom(other.ConductingEquipment);
+      }
+      if (other.resourceEvent_ != null) {
+        if (resourceEvent_ == null) {
+          ResourceEvent = new global::openfmb.resourcemodule.ResourceEvent();
+        }
+        ResourceEvent.MergeFrom(other.ResourceEvent);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (eventMessageInfo_ == null) {
+              EventMessageInfo = new global::openfmb.commonmodule.EventMessageInfo();
+            }
+            input.ReadMessage(EventMessageInfo);
+            break;
+          }
+          case 18: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 26: {
+            if (resourceEvent_ == null) {
+              ResourceEvent = new global::openfmb.resourcemodule.ResourceEvent();
+            }
+            input.ReadMessage(ResourceEvent);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (eventMessageInfo_ == null) {
+              EventMessageInfo = new global::openfmb.commonmodule.EventMessageInfo();
+            }
+            input.ReadMessage(EventMessageInfo);
+            break;
+          }
+          case 18: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 26: {
+            if (resourceEvent_ == null) {
+              ResourceEvent = new global::openfmb.resourcemodule.ResourceEvent();
+            }
+            input.ReadMessage(ResourceEvent);
+            break;
+          }
+        }
+      }
+    }
+    #endif
 
   }
 
   /// <summary>
   /// Current status information relevant to an entity.
   /// </summary>
-  public sealed partial class ResourceStatus : pb::IMessage<ResourceStatus> {
+  public sealed partial class ResourceStatus : pb::IMessage<ResourceStatus>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<ResourceStatus> _parser = new pb::MessageParser<ResourceStatus>(() => new ResourceStatus());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -584,7 +3097,7 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[2]; }
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -601,11 +3114,11 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public ResourceStatus(ResourceStatus other) : this() {
-      statusValue_ = other.statusValue_ != null ? other.statusValue_.Clone() : null;
-      analogStatusGGIO_ = other.analogStatusGGIO_.Clone();
-      booleanStatusGGIO_ = other.booleanStatusGGIO_.Clone();
-      integerStatusGGIO_ = other.integerStatusGGIO_.Clone();
-      stringStatusGGIO_ = other.stringStatusGGIO_.Clone();
+      identifiedObject_ = other.identifiedObject_ != null ? other.identifiedObject_.Clone() : null;
+      analogEventAndStatusGGIO_ = other.analogEventAndStatusGGIO_.Clone();
+      booleanEventAndStatusGGIO_ = other.booleanEventAndStatusGGIO_.Clone();
+      integerEventAndStatusGGIO_ = other.integerEventAndStatusGGIO_.Clone();
+      stringEventAndStatusGGIO_ = other.stringEventAndStatusGGIO_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -614,70 +3127,70 @@ namespace openfmb.resourcemodule {
       return new ResourceStatus(this);
     }
 
-    /// <summary>Field number for the "statusValue" field.</summary>
-    public const int StatusValueFieldNumber = 1;
-    private global::openfmb.commonmodule.StatusValue statusValue_;
+    /// <summary>Field number for the "identifiedObject" field.</summary>
+    public const int IdentifiedObjectFieldNumber = 1;
+    private global::openfmb.commonmodule.IdentifiedObject identifiedObject_;
     /// <summary>
     /// UML inherited base object
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.StatusValue StatusValue {
-      get { return statusValue_; }
+    public global::openfmb.commonmodule.IdentifiedObject IdentifiedObject {
+      get { return identifiedObject_; }
       set {
-        statusValue_ = value;
+        identifiedObject_ = value;
       }
     }
 
-    /// <summary>Field number for the "analogStatusGGIO" field.</summary>
-    public const int AnalogStatusGGIOFieldNumber = 2;
-    private static readonly pb::FieldCodec<global::openfmb.commonmodule.AnalogStatusGGIO> _repeated_analogStatusGGIO_codec
-        = pb::FieldCodec.ForMessage(18, global::openfmb.commonmodule.AnalogStatusGGIO.Parser);
-    private readonly pbc::RepeatedField<global::openfmb.commonmodule.AnalogStatusGGIO> analogStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.AnalogStatusGGIO>();
+    /// <summary>Field number for the "analogEventAndStatusGGIO" field.</summary>
+    public const int AnalogEventAndStatusGGIOFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.AnalogEventAndStatusGGIO> _repeated_analogEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(18, global::openfmb.commonmodule.AnalogEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.AnalogEventAndStatusGGIO> analogEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.AnalogEventAndStatusGGIO>();
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public pbc::RepeatedField<global::openfmb.commonmodule.AnalogStatusGGIO> AnalogStatusGGIO {
-      get { return analogStatusGGIO_; }
+    public pbc::RepeatedField<global::openfmb.commonmodule.AnalogEventAndStatusGGIO> AnalogEventAndStatusGGIO {
+      get { return analogEventAndStatusGGIO_; }
     }
 
-    /// <summary>Field number for the "booleanStatusGGIO" field.</summary>
-    public const int BooleanStatusGGIOFieldNumber = 3;
-    private static readonly pb::FieldCodec<global::openfmb.commonmodule.BooleanStatusGGIO> _repeated_booleanStatusGGIO_codec
-        = pb::FieldCodec.ForMessage(26, global::openfmb.commonmodule.BooleanStatusGGIO.Parser);
-    private readonly pbc::RepeatedField<global::openfmb.commonmodule.BooleanStatusGGIO> booleanStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.BooleanStatusGGIO>();
+    /// <summary>Field number for the "booleanEventAndStatusGGIO" field.</summary>
+    public const int BooleanEventAndStatusGGIOFieldNumber = 3;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.BooleanEventAndStatusGGIO> _repeated_booleanEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(26, global::openfmb.commonmodule.BooleanEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.BooleanEventAndStatusGGIO> booleanEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.BooleanEventAndStatusGGIO>();
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public pbc::RepeatedField<global::openfmb.commonmodule.BooleanStatusGGIO> BooleanStatusGGIO {
-      get { return booleanStatusGGIO_; }
+    public pbc::RepeatedField<global::openfmb.commonmodule.BooleanEventAndStatusGGIO> BooleanEventAndStatusGGIO {
+      get { return booleanEventAndStatusGGIO_; }
     }
 
-    /// <summary>Field number for the "integerStatusGGIO" field.</summary>
-    public const int IntegerStatusGGIOFieldNumber = 4;
-    private static readonly pb::FieldCodec<global::openfmb.commonmodule.IntegerStatusGGIO> _repeated_integerStatusGGIO_codec
-        = pb::FieldCodec.ForMessage(34, global::openfmb.commonmodule.IntegerStatusGGIO.Parser);
-    private readonly pbc::RepeatedField<global::openfmb.commonmodule.IntegerStatusGGIO> integerStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.IntegerStatusGGIO>();
+    /// <summary>Field number for the "integerEventAndStatusGGIO" field.</summary>
+    public const int IntegerEventAndStatusGGIOFieldNumber = 4;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.IntegerEventAndStatusGGIO> _repeated_integerEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(34, global::openfmb.commonmodule.IntegerEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.IntegerEventAndStatusGGIO> integerEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.IntegerEventAndStatusGGIO>();
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public pbc::RepeatedField<global::openfmb.commonmodule.IntegerStatusGGIO> IntegerStatusGGIO {
-      get { return integerStatusGGIO_; }
+    public pbc::RepeatedField<global::openfmb.commonmodule.IntegerEventAndStatusGGIO> IntegerEventAndStatusGGIO {
+      get { return integerEventAndStatusGGIO_; }
     }
 
-    /// <summary>Field number for the "stringStatusGGIO" field.</summary>
-    public const int StringStatusGGIOFieldNumber = 5;
-    private static readonly pb::FieldCodec<global::openfmb.commonmodule.StringStatusGGIO> _repeated_stringStatusGGIO_codec
-        = pb::FieldCodec.ForMessage(42, global::openfmb.commonmodule.StringStatusGGIO.Parser);
-    private readonly pbc::RepeatedField<global::openfmb.commonmodule.StringStatusGGIO> stringStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.StringStatusGGIO>();
+    /// <summary>Field number for the "stringEventAndStatusGGIO" field.</summary>
+    public const int StringEventAndStatusGGIOFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::openfmb.commonmodule.StringEventAndStatusGGIO> _repeated_stringEventAndStatusGGIO_codec
+        = pb::FieldCodec.ForMessage(42, global::openfmb.commonmodule.StringEventAndStatusGGIO.Parser);
+    private readonly pbc::RepeatedField<global::openfmb.commonmodule.StringEventAndStatusGGIO> stringEventAndStatusGGIO_ = new pbc::RepeatedField<global::openfmb.commonmodule.StringEventAndStatusGGIO>();
     /// <summary>
     /// MISSING DOCUMENTATION!!!
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public pbc::RepeatedField<global::openfmb.commonmodule.StringStatusGGIO> StringStatusGGIO {
-      get { return stringStatusGGIO_; }
+    public pbc::RepeatedField<global::openfmb.commonmodule.StringEventAndStatusGGIO> StringEventAndStatusGGIO {
+      get { return stringEventAndStatusGGIO_; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -693,22 +3206,22 @@ namespace openfmb.resourcemodule {
       if (ReferenceEquals(other, this)) {
         return true;
       }
-      if (!object.Equals(StatusValue, other.StatusValue)) return false;
-      if(!analogStatusGGIO_.Equals(other.analogStatusGGIO_)) return false;
-      if(!booleanStatusGGIO_.Equals(other.booleanStatusGGIO_)) return false;
-      if(!integerStatusGGIO_.Equals(other.integerStatusGGIO_)) return false;
-      if(!stringStatusGGIO_.Equals(other.stringStatusGGIO_)) return false;
+      if (!object.Equals(IdentifiedObject, other.IdentifiedObject)) return false;
+      if(!analogEventAndStatusGGIO_.Equals(other.analogEventAndStatusGGIO_)) return false;
+      if(!booleanEventAndStatusGGIO_.Equals(other.booleanEventAndStatusGGIO_)) return false;
+      if(!integerEventAndStatusGGIO_.Equals(other.integerEventAndStatusGGIO_)) return false;
+      if(!stringEventAndStatusGGIO_.Equals(other.stringEventAndStatusGGIO_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override int GetHashCode() {
       int hash = 1;
-      if (statusValue_ != null) hash ^= StatusValue.GetHashCode();
-      hash ^= analogStatusGGIO_.GetHashCode();
-      hash ^= booleanStatusGGIO_.GetHashCode();
-      hash ^= integerStatusGGIO_.GetHashCode();
-      hash ^= stringStatusGGIO_.GetHashCode();
+      if (identifiedObject_ != null) hash ^= IdentifiedObject.GetHashCode();
+      hash ^= analogEventAndStatusGGIO_.GetHashCode();
+      hash ^= booleanEventAndStatusGGIO_.GetHashCode();
+      hash ^= integerEventAndStatusGGIO_.GetHashCode();
+      hash ^= stringEventAndStatusGGIO_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -722,29 +3235,50 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
-      if (statusValue_ != null) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (identifiedObject_ != null) {
         output.WriteRawTag(10);
-        output.WriteMessage(StatusValue);
+        output.WriteMessage(IdentifiedObject);
       }
-      analogStatusGGIO_.WriteTo(output, _repeated_analogStatusGGIO_codec);
-      booleanStatusGGIO_.WriteTo(output, _repeated_booleanStatusGGIO_codec);
-      integerStatusGGIO_.WriteTo(output, _repeated_integerStatusGGIO_codec);
-      stringStatusGGIO_.WriteTo(output, _repeated_stringStatusGGIO_codec);
+      analogEventAndStatusGGIO_.WriteTo(output, _repeated_analogEventAndStatusGGIO_codec);
+      booleanEventAndStatusGGIO_.WriteTo(output, _repeated_booleanEventAndStatusGGIO_codec);
+      integerEventAndStatusGGIO_.WriteTo(output, _repeated_integerEventAndStatusGGIO_codec);
+      stringEventAndStatusGGIO_.WriteTo(output, _repeated_stringEventAndStatusGGIO_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (identifiedObject_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(IdentifiedObject);
+      }
+      analogEventAndStatusGGIO_.WriteTo(ref output, _repeated_analogEventAndStatusGGIO_codec);
+      booleanEventAndStatusGGIO_.WriteTo(ref output, _repeated_booleanEventAndStatusGGIO_codec);
+      integerEventAndStatusGGIO_.WriteTo(ref output, _repeated_integerEventAndStatusGGIO_codec);
+      stringEventAndStatusGGIO_.WriteTo(ref output, _repeated_stringEventAndStatusGGIO_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
       int size = 0;
-      if (statusValue_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(StatusValue);
+      if (identifiedObject_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(IdentifiedObject);
       }
-      size += analogStatusGGIO_.CalculateSize(_repeated_analogStatusGGIO_codec);
-      size += booleanStatusGGIO_.CalculateSize(_repeated_booleanStatusGGIO_codec);
-      size += integerStatusGGIO_.CalculateSize(_repeated_integerStatusGGIO_codec);
-      size += stringStatusGGIO_.CalculateSize(_repeated_stringStatusGGIO_codec);
+      size += analogEventAndStatusGGIO_.CalculateSize(_repeated_analogEventAndStatusGGIO_codec);
+      size += booleanEventAndStatusGGIO_.CalculateSize(_repeated_booleanEventAndStatusGGIO_codec);
+      size += integerEventAndStatusGGIO_.CalculateSize(_repeated_integerEventAndStatusGGIO_codec);
+      size += stringEventAndStatusGGIO_.CalculateSize(_repeated_stringEventAndStatusGGIO_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -756,21 +3290,24 @@ namespace openfmb.resourcemodule {
       if (other == null) {
         return;
       }
-      if (other.statusValue_ != null) {
-        if (statusValue_ == null) {
-          StatusValue = new global::openfmb.commonmodule.StatusValue();
+      if (other.identifiedObject_ != null) {
+        if (identifiedObject_ == null) {
+          IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
         }
-        StatusValue.MergeFrom(other.StatusValue);
+        IdentifiedObject.MergeFrom(other.IdentifiedObject);
       }
-      analogStatusGGIO_.Add(other.analogStatusGGIO_);
-      booleanStatusGGIO_.Add(other.booleanStatusGGIO_);
-      integerStatusGGIO_.Add(other.integerStatusGGIO_);
-      stringStatusGGIO_.Add(other.stringStatusGGIO_);
+      analogEventAndStatusGGIO_.Add(other.analogEventAndStatusGGIO_);
+      booleanEventAndStatusGGIO_.Add(other.booleanEventAndStatusGGIO_);
+      integerEventAndStatusGGIO_.Add(other.integerEventAndStatusGGIO_);
+      stringEventAndStatusGGIO_.Add(other.stringEventAndStatusGGIO_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -778,38 +3315,80 @@ namespace openfmb.resourcemodule {
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
           case 10: {
-            if (statusValue_ == null) {
-              StatusValue = new global::openfmb.commonmodule.StatusValue();
+            if (identifiedObject_ == null) {
+              IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
             }
-            input.ReadMessage(StatusValue);
+            input.ReadMessage(IdentifiedObject);
             break;
           }
           case 18: {
-            analogStatusGGIO_.AddEntriesFrom(input, _repeated_analogStatusGGIO_codec);
+            analogEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_analogEventAndStatusGGIO_codec);
             break;
           }
           case 26: {
-            booleanStatusGGIO_.AddEntriesFrom(input, _repeated_booleanStatusGGIO_codec);
+            booleanEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_booleanEventAndStatusGGIO_codec);
             break;
           }
           case 34: {
-            integerStatusGGIO_.AddEntriesFrom(input, _repeated_integerStatusGGIO_codec);
+            integerEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_integerEventAndStatusGGIO_codec);
             break;
           }
           case 42: {
-            stringStatusGGIO_.AddEntriesFrom(input, _repeated_stringStatusGGIO_codec);
+            stringEventAndStatusGGIO_.AddEntriesFrom(input, _repeated_stringEventAndStatusGGIO_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (identifiedObject_ == null) {
+              IdentifiedObject = new global::openfmb.commonmodule.IdentifiedObject();
+            }
+            input.ReadMessage(IdentifiedObject);
+            break;
+          }
+          case 18: {
+            analogEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_analogEventAndStatusGGIO_codec);
+            break;
+          }
+          case 26: {
+            booleanEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_booleanEventAndStatusGGIO_codec);
+            break;
+          }
+          case 34: {
+            integerEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_integerEventAndStatusGGIO_codec);
+            break;
+          }
+          case 42: {
+            stringEventAndStatusGGIO_.AddEntriesFrom(ref input, _repeated_stringEventAndStatusGGIO_codec);
             break;
           }
         }
       }
     }
+    #endif
 
   }
 
   /// <summary>
   /// Resource status module
   /// </summary>
-  public sealed partial class ResourceStatusProfile : pb::IMessage<ResourceStatusProfile> {
+  public sealed partial class ResourceStatusProfile : pb::IMessage<ResourceStatusProfile>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
     private static readonly pb::MessageParser<ResourceStatusProfile> _parser = new pb::MessageParser<ResourceStatusProfile>(() => new ResourceStatusProfile());
     private pb::UnknownFieldSet _unknownFields;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -817,7 +3396,7 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[3]; }
+      get { return global::openfmb.resourcemodule.ResourcemoduleReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -836,7 +3415,6 @@ namespace openfmb.resourcemodule {
     public ResourceStatusProfile(ResourceStatusProfile other) : this() {
       statusMessageInfo_ = other.statusMessageInfo_ != null ? other.statusMessageInfo_.Clone() : null;
       conductingEquipment_ = other.conductingEquipment_ != null ? other.conductingEquipment_.Clone() : null;
-      ied_ = other.ied_ != null ? other.ied_.Clone() : null;
       resourceStatus_ = other.resourceStatus_ != null ? other.resourceStatus_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -874,22 +3452,8 @@ namespace openfmb.resourcemodule {
       }
     }
 
-    /// <summary>Field number for the "ied" field.</summary>
-    public const int IedFieldNumber = 3;
-    private global::openfmb.commonmodule.IED ied_;
-    /// <summary>
-    /// MISSING DOCUMENTATION!!!
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    public global::openfmb.commonmodule.IED Ied {
-      get { return ied_; }
-      set {
-        ied_ = value;
-      }
-    }
-
     /// <summary>Field number for the "resourceStatus" field.</summary>
-    public const int ResourceStatusFieldNumber = 4;
+    public const int ResourceStatusFieldNumber = 3;
     private global::openfmb.resourcemodule.ResourceStatus resourceStatus_;
     /// <summary>
     /// MISSING DOCUMENTATION!!!
@@ -917,7 +3481,6 @@ namespace openfmb.resourcemodule {
       }
       if (!object.Equals(StatusMessageInfo, other.StatusMessageInfo)) return false;
       if (!object.Equals(ConductingEquipment, other.ConductingEquipment)) return false;
-      if (!object.Equals(Ied, other.Ied)) return false;
       if (!object.Equals(ResourceStatus, other.ResourceStatus)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -927,7 +3490,6 @@ namespace openfmb.resourcemodule {
       int hash = 1;
       if (statusMessageInfo_ != null) hash ^= StatusMessageInfo.GetHashCode();
       if (conductingEquipment_ != null) hash ^= ConductingEquipment.GetHashCode();
-      if (ied_ != null) hash ^= Ied.GetHashCode();
       if (resourceStatus_ != null) hash ^= ResourceStatus.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -942,6 +3504,9 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
       if (statusMessageInfo_ != null) {
         output.WriteRawTag(10);
         output.WriteMessage(StatusMessageInfo);
@@ -950,18 +3515,36 @@ namespace openfmb.resourcemodule {
         output.WriteRawTag(18);
         output.WriteMessage(ConductingEquipment);
       }
-      if (ied_ != null) {
-        output.WriteRawTag(26);
-        output.WriteMessage(Ied);
-      }
       if (resourceStatus_ != null) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(26);
         output.WriteMessage(ResourceStatus);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
+    #endif
     }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (statusMessageInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StatusMessageInfo);
+      }
+      if (conductingEquipment_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConductingEquipment);
+      }
+      if (resourceStatus_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ResourceStatus);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public int CalculateSize() {
@@ -971,9 +3554,6 @@ namespace openfmb.resourcemodule {
       }
       if (conductingEquipment_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConductingEquipment);
-      }
-      if (ied_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Ied);
       }
       if (resourceStatus_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ResourceStatus);
@@ -1001,12 +3581,6 @@ namespace openfmb.resourcemodule {
         }
         ConductingEquipment.MergeFrom(other.ConductingEquipment);
       }
-      if (other.ied_ != null) {
-        if (ied_ == null) {
-          Ied = new global::openfmb.commonmodule.IED();
-        }
-        Ied.MergeFrom(other.Ied);
-      }
       if (other.resourceStatus_ != null) {
         if (resourceStatus_ == null) {
           ResourceStatus = new global::openfmb.resourcemodule.ResourceStatus();
@@ -1018,6 +3592,9 @@ namespace openfmb.resourcemodule {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
         switch(tag) {
@@ -1039,13 +3616,41 @@ namespace openfmb.resourcemodule {
             break;
           }
           case 26: {
-            if (ied_ == null) {
-              Ied = new global::openfmb.commonmodule.IED();
+            if (resourceStatus_ == null) {
+              ResourceStatus = new global::openfmb.resourcemodule.ResourceStatus();
             }
-            input.ReadMessage(Ied);
+            input.ReadMessage(ResourceStatus);
             break;
           }
-          case 34: {
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (statusMessageInfo_ == null) {
+              StatusMessageInfo = new global::openfmb.commonmodule.StatusMessageInfo();
+            }
+            input.ReadMessage(StatusMessageInfo);
+            break;
+          }
+          case 18: {
+            if (conductingEquipment_ == null) {
+              ConductingEquipment = new global::openfmb.commonmodule.ConductingEquipment();
+            }
+            input.ReadMessage(ConductingEquipment);
+            break;
+          }
+          case 26: {
             if (resourceStatus_ == null) {
               ResourceStatus = new global::openfmb.resourcemodule.ResourceStatus();
             }
@@ -1055,6 +3660,7 @@ namespace openfmb.resourcemodule {
         }
       }
     }
+    #endif
 
   }
 
