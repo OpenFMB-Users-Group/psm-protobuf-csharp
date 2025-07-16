@@ -59,194 +59,149 @@ namespace openfmb.essmodule {
             "ASABKAsyIy5jb21tb25tb2R1bGUuQ2FwYWJpbGl0eU1lc3NhZ2VJbmZvQgSA",
             "tRgBEigKA2VzcxgCIAEoCzIRLmNvbW1vbm1vZHVsZS5FU1NCCIi1GAGQtRgB",
             "EjkKDWVzc0NhcGFiaWxpdHkYAyABKAsyGC5lc3Ntb2R1bGUuRVNTQ2FwYWJp",
-            "bGl0eUIIiLUYAZC1GAE6BMDzGAEi+gMKE0ZyZXF1ZW5jeVJlZ3VsYXRpb24S",
-            "OwoWZnJlcXVlbmN5RGVhZEJhbmRNaW51cxgBIAEoCzIbLmdvb2dsZS5wcm90",
-            "b2J1Zi5GbG9hdFZhbHVlEjoKFWZyZXF1ZW5jeURlYWRCYW5kUGx1cxgCIAEo",
-            "CzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEjoKFmZyZXF1ZW5jeVJl",
-            "Z3VsYXRpb25DdGwYAyABKAsyGi5nb29nbGUucHJvdG9idWYuQm9vbFZhbHVl",
-            "EjYKEWZyZXF1ZW5jeVNldFBvaW50GAQgASgLMhsuZ29vZ2xlLnByb3RvYnVm",
-            "LkZsb2F0VmFsdWUSQQocZ3JpZEZyZXF1ZW5jeVN0YWJsZUJhbmRNaW51cxgF",
-            "IAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEkAKG2dyaWRGcmVx",
-            "dWVuY3lTdGFibGVCYW5kUGx1cxgGIAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5G",
-            "bG9hdFZhbHVlEjcKEm92ZXJGcmVxdWVuY3lEcm9vcBgHIAEoCzIbLmdvb2ds",
-            "ZS5wcm90b2J1Zi5GbG9hdFZhbHVlEjgKE3VuZGVyRnJlcXVlbmN5RHJvb3AY",
-            "CCABKAsyGy5nb29nbGUucHJvdG9idWYuRmxvYXRWYWx1ZSK2AgoLUGVha1No",
-            "YXZpbmcSNQoQYmFzZVNoYXZpbmdMaW1pdBgBIAEoCzIbLmdvb2dsZS5wcm90",
-            "b2J1Zi5GbG9hdFZhbHVlEjIKDnBlYWtTaGF2aW5nQ3RsGAIgASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLkJvb2xWYWx1ZRI1ChBwZWFrU2hhdmluZ0xpbWl0GAMg",
-            "ASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSQgodc29jTWFuYWdl",
-            "bWVudEFsbG93ZWRIaWdoTGltaXQYBCABKAsyGy5nb29nbGUucHJvdG9idWYu",
-            "RmxvYXRWYWx1ZRJBChxzb2NNYW5hZ2VtZW50QWxsb3dlZExvd0xpbWl0GAUg",
-            "ASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUimQIKCFNvY0xpbWl0",
-            "EjEKDHNvY0hpZ2hMaW1pdBgBIAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9h",
-            "dFZhbHVlEjsKFnNvY0hpZ2hMaW1pdEh5c3RlcmVzaXMYAiABKAsyGy5nb29n",
-            "bGUucHJvdG9idWYuRmxvYXRWYWx1ZRIvCgtzb2NMaW1pdEN0bBgDIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5Cb29sVmFsdWUSMAoLc29jTG93TGltaXQYBCAB",
-            "KAsyGy5nb29nbGUucHJvdG9idWYuRmxvYXRWYWx1ZRI6ChVzb2NMb3dMaW1p",
-            "dEh5c3RlcmVzaXMYBSABKAsyGy5nb29nbGUucHJvdG9idWYuRmxvYXRWYWx1",
-            "ZSKbAgoNU09DTWFuYWdlbWVudBI1ChBzb2NEZWFkQmFuZE1pbnVzGAEgASgL",
-            "MhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSNAoPc29jRGVhZEJhbmRQ",
-            "bHVzGAIgASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSNAoQc29j",
-            "TWFuYWdlbWVudEN0bBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5Cb29sVmFs",
-            "dWUSNQoQc29jUG93ZXJTZXRQb2ludBgEIAEoCzIbLmdvb2dsZS5wcm90b2J1",
-            "Zi5GbG9hdFZhbHVlEjAKC3NvY1NldFBvaW50GAUgASgLMhsuZ29vZ2xlLnBy",
-            "b3RvYnVmLkZsb2F0VmFsdWUirQIKEVZvbHRhZ2VSZWd1bGF0aW9uEjUKEG92",
-            "ZXJWb2x0YWdlRHJvb3AYASABKAsyGy5nb29nbGUucHJvdG9idWYuRmxvYXRW",
-            "YWx1ZRI2ChF1bmRlclZvbHRhZ2VEcm9vcBgCIAEoCzIbLmdvb2dsZS5wcm90",
-            "b2J1Zi5GbG9hdFZhbHVlEjkKFHZvbHRhZ2VEZWFkQmFuZE1pbnVzGAMgASgL",
-            "MhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSOAoTdm9sdGFnZURlYWRC",
-            "YW5kUGx1cxgEIAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEjQK",
-            "D3ZvbHRhZ2VTZXRQb2ludBgFIAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9h",
-            "dFZhbHVlInwKDFZvbHRhZ2VEcm9vcBIzCg92b2x0YWdlRHJvb3BDdGwYASAB",
-            "KAsyGi5nb29nbGUucHJvdG9idWYuQm9vbFZhbHVlEjcKEXZvbHRhZ2VSZWd1",
-            "bGF0aW9uGAIgASgLMhwuZXNzbW9kdWxlLlZvbHRhZ2VSZWd1bGF0aW9uInYK",
-            "CVZvbHRhZ2VQSRIwCgx2b2x0YWdlUElDdGwYASABKAsyGi5nb29nbGUucHJv",
-            "dG9idWYuQm9vbFZhbHVlEjcKEXZvbHRhZ2VSZWd1bGF0aW9uGAIgASgLMhwu",
-            "ZXNzbW9kdWxlLlZvbHRhZ2VSZWd1bGF0aW9uIr0BCg9DYXBhY2l0eUZpcm1p",
-            "bmcSNgoSY2FwYWNpdHlGaXJtaW5nQ3RsGAEgASgLMhouZ29vZ2xlLnByb3Rv",
-            "YnVmLkJvb2xWYWx1ZRI4ChNsaW1pdE5lZ2F0aXZlX2RwX2R0GAIgASgLMhsu",
-            "Z29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSOAoTbGltaXRQb3NpdGl2ZV9k",
-            "cF9kdBgDIAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlItwCCgtF",
-            "U1NGdW5jdGlvbhIzCg9jYXBhY2l0eUZpcm1pbmcYASABKAsyGi5lc3Ntb2R1",
-            "bGUuQ2FwYWNpdHlGaXJtaW5nEjsKE2ZyZXF1ZW5jeVJlZ3VsYXRpb24YAiAB",
-            "KAsyHi5lc3Ntb2R1bGUuRnJlcXVlbmN5UmVndWxhdGlvbhIrCgtwZWFrU2hh",
-            "dmluZxgDIAEoCzIWLmVzc21vZHVsZS5QZWFrU2hhdmluZxIlCghzb2NMaW1p",
-            "dBgEIAEoCzITLmVzc21vZHVsZS5Tb2NMaW1pdBIvCg1zb2NNYW5hZ2VtZW50",
-            "GAUgASgLMhguZXNzbW9kdWxlLlNPQ01hbmFnZW1lbnQSLQoMdm9sdGFnZURy",
-            "b29wGAYgASgLMhcuZXNzbW9kdWxlLlZvbHRhZ2VEcm9vcBInCgl2b2x0YWdl",
-            "UEkYByABKAsyFC5lc3Ntb2R1bGUuVm9sdGFnZVBJIqgHCghFU1NQb2ludBIz",
-            "ChFibGFja1N0YXJ0RW5hYmxlZBgBIAEoCzIYLmNvbW1vbm1vZHVsZS5Db250",
-            "cm9sU1BDEigKCGZ1bmN0aW9uGAMgASgLMhYuZXNzbW9kdWxlLkVTU0Z1bmN0",
-            "aW9uEjMKBG1vZGUYBCABKAsyJS5jb21tb25tb2R1bGUuRU5HX0dyaWRDb25u",
-            "ZWN0TW9kZUtpbmQSKQoJcmFtcFJhdGVzGAcgASgLMhYuY29tbW9ubW9kdWxl",
-            "LlJhbXBSYXRlEicKBXJlc2V0GAogASgLMhguY29tbW9ubW9kdWxlLkNvbnRy",
-            "b2xTUEMSLwoFc3RhdGUYCyABKAsyIC5jb21tb25tb2R1bGUuT3B0aW9uYWxf",
-            "U3RhdGVLaW5kEj8KHXRyYW5zVG9Jc2xuZE9uR3JpZExvc3NFbmFibGVkGA0g",
-            "ASgLMhguY29tbW9ubW9kdWxlLkNvbnRyb2xTUEMSPAoVZW50ZXJTZXJ2aWNl",
-            "T3BlcmF0aW9uGBAgASgLMh0uY29tbW9ubW9kdWxlLkVudGVyU2VydmljZUFQ",
-            "QxIqCgxoeldPcGVyYXRpb24YESABKAsyFC5jb21tb25tb2R1bGUuSHpXQVBD",
-            "EjAKD2xpbWl0V09wZXJhdGlvbhgSIAEoCzIXLmNvbW1vbm1vZHVsZS5MaW1p",
-            "dFdBUEMSKAoLcEZPcGVyYXRpb24YEyABKAsyEy5jb21tb25tb2R1bGUuUEZT",
-            "UEMSMAoRdG1IelRyaXBPcGVyYXRpb24YFCABKAsyFS5jb21tb25tb2R1bGUu",
-            "VG1IekNTRxI0ChN0bVZvbHRUcmlwT3BlcmF0aW9uGBUgASgLMhcuY29tbW9u",
-            "bW9kdWxlLlRtVm9sdENTRxIqCgx2QXJPcGVyYXRpb24YFiABKAsyFC5jb21t",
-            "b25tb2R1bGUuVmFyU1BDEjIKEHZvbHRWYXJPcGVyYXRpb24YFyABKAsyGC5j",
-            "b21tb25tb2R1bGUuVm9sdFZhckNTRxIuCg52b2x0V09wZXJhdGlvbhgYIAEo",
-            "CzIWLmNvbW1vbm1vZHVsZS5Wb2x0V0NTRxIsCg13VmFyT3BlcmF0aW9uGBkg",
-            "ASgLMhUuY29tbW9ubW9kdWxlLldWYXJDU0cSJgoKd09wZXJhdGlvbhgaIAEo",
-            "CzISLmNvbW1vbm1vZHVsZS5XU1BDSgQIAhADSgQIBRAGSgQIBhAHSgQICBAJ",
-            "SgQICRAKSgQIDBANSgQIDhAPSgQIDxAQInwKDUVTU0N1cnZlUG9pbnQSLgoH",
-            "Y29udHJvbBgBIAEoCzITLmVzc21vZHVsZS5FU1NQb2ludEIIiLUYAZC1GAES",
-            "OwoJc3RhcnRUaW1lGAIgASgLMh4uY29tbW9ubW9kdWxlLkNvbnRyb2xUaW1l",
-            "c3RhbXBCCIi1GAGQtRgBIjwKBkVTU0NTRxIyCgZjcnZQdHMYASADKAsyGC5l",
-            "c3Ntb2R1bGUuRVNTQ3VydmVQb2ludEIIiLUYAZC1GAEiRgoWRVNTQ29udHJv",
-            "bFNjaGVkdWxlRlNDSBIsCgdWYWxEQ1NHGAEgASgLMhEuZXNzbW9kdWxlLkVT",
-            "U0NTR0IIiLUYAZC1GAEiiQEKDkVzc0NvbnRyb2xGU0NDEjQKC2NvbnRyb2xG",
-            "U0NDGAEgASgLMhkuY29tbW9ubW9kdWxlLkNvbnRyb2xGU0NDQgSAtRgBEkEK",
-            "FmVzc0NvbnRyb2xTY2hlZHVsZUZTQ0gYAiABKAsyIS5lc3Ntb2R1bGUuRVNT",
-            "Q29udHJvbFNjaGVkdWxlRlNDSCKlAQoKRVNTQ29udHJvbBI2Cgxjb250cm9s",
-            "VmFsdWUYASABKAsyGi5jb21tb25tb2R1bGUuQ29udHJvbFZhbHVlQgSAtRgB",
-            "EiwKBWNoZWNrGAIgASgLMh0uY29tbW9ubW9kdWxlLkNoZWNrQ29uZGl0aW9u",
-            "cxIxCg5lc3NDb250cm9sRlNDQxgDIAEoCzIZLmVzc21vZHVsZS5Fc3NDb250",
-            "cm9sRlNDQyK8AQoRRVNTQ29udHJvbFByb2ZpbGUSQgoSY29udHJvbE1lc3Nh",
-            "Z2VJbmZvGAEgASgLMiAuY29tbW9ubW9kdWxlLkNvbnRyb2xNZXNzYWdlSW5m",
-            "b0IEgLUYARIoCgNlc3MYAiABKAsyES5jb21tb25tb2R1bGUuRVNTQgiItRgB",
-            "kLUYARIzCgplc3NDb250cm9sGAMgASgLMhUuZXNzbW9kdWxlLkVTU0NvbnRy",
-            "b2xCCIi1GAGQtRgBOgTA8xgBIogBChZFU1NEaXNjcmV0ZUNvbnRyb2xEQkFU",
-            "EkgKFWxvZ2ljYWxOb2RlRm9yQ29udHJvbBgBIAEoCzIjLmNvbW1vbm1vZHVs",
-            "ZS5Mb2dpY2FsTm9kZUZvckNvbnRyb2xCBIC1GAESJAoHY29udHJvbBgCIAEo",
-            "CzITLmVzc21vZHVsZS5FU1NQb2ludCK9AQoSRVNTRGlzY3JldGVDb250cm9s",
-            "EjYKDGNvbnRyb2xWYWx1ZRgBIAEoCzIaLmNvbW1vbm1vZHVsZS5Db250cm9s",
-            "VmFsdWVCBIC1GAESLAoFY2hlY2sYAiABKAsyHS5jb21tb25tb2R1bGUuQ2hl",
-            "Y2tDb25kaXRpb25zEkEKFmVzc0Rpc2NyZXRlQ29udHJvbERCQVQYAyABKAsy",
-            "IS5lc3Ntb2R1bGUuRVNTRGlzY3JldGVDb250cm9sREJBVCLUAQoZRVNTRGlz",
-            "Y3JldGVDb250cm9sUHJvZmlsZRJCChJjb250cm9sTWVzc2FnZUluZm8YASAB",
-            "KAsyIC5jb21tb25tb2R1bGUuQ29udHJvbE1lc3NhZ2VJbmZvQgSAtRgBEigK",
-            "A2VzcxgCIAEoCzIRLmNvbW1vbm1vZHVsZS5FU1NCCIi1GAGQtRgBEkMKEmVz",
-            "c0Rpc2NyZXRlQ29udHJvbBgDIAEoCzIdLmVzc21vZHVsZS5FU1NEaXNjcmV0",
-            "ZUNvbnRyb2xCCIi1GAGQtRgBOgTA8xgBIucCCgxFc3NFdmVudFpCQVQSVgoc",
-            "bG9naWNhbE5vZGVGb3JFdmVudEFuZFN0YXR1cxgBIAEoCzIqLmNvbW1vbm1v",
-            "ZHVsZS5Mb2dpY2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzQgSAtRgBEiYKBUJh",
-            "dEhpGAIgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxImCgVCYXRMbxgD",
-            "IAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSJgoFQmF0U3QYBCABKAsy",
-            "Fy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEh0KA1NvYxgFIAEoCzIQLmNvbW1v",
-            "bm1vZHVsZS5NVhImCgVTdGRieRgGIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0",
-            "dXNTUFMSHQoDU29IGAcgASgLMhAuY29tbW9ubW9kdWxlLk1WEiEKB1dIQXZh",
-            "aWwYCCABKAsyEC5jb21tb25tb2R1bGUuTVYipwkKDkVTU1BvaW50U3RhdHVz",
-            "EjIKEWJsYWNrU3RhcnRFbmFibGVkGAEgASgLMhcuY29tbW9ubW9kdWxlLlN0",
-            "YXR1c1NQUxI5ChhmcmVxdWVuY3lTZXRQb2ludEVuYWJsZWQYAiABKAsyFy5j",
-            "b21tb25tb2R1bGUuU3RhdHVzU1BTEigKCGZ1bmN0aW9uGAMgASgLMhYuZXNz",
-            "bW9kdWxlLkVTU0Z1bmN0aW9uEjMKBG1vZGUYBCABKAsyJS5jb21tb25tb2R1",
-            "bGUuRU5HX0dyaWRDb25uZWN0TW9kZUtpbmQSLwoKcGN0SHpEcm9vcBgFIAEo",
-            "CzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEi4KCXBjdFZEcm9vcBgG",
-            "IAEoCzIbLmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEikKCXJhbXBSYXRl",
-            "cxgHIAEoCzIWLmNvbW1vbm1vZHVsZS5SYW1wUmF0ZRI7ChpyZWFjdGl2ZVB3",
-            "clNldFBvaW50RW5hYmxlZBgIIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNT",
-            "UFMSNwoWcmVhbFB3clNldFBvaW50RW5hYmxlZBgJIAEoCzIXLmNvbW1vbm1v",
-            "ZHVsZS5TdGF0dXNTUFMSLwoFc3RhdGUYCiABKAsyIC5jb21tb25tb2R1bGUu",
-            "T3B0aW9uYWxfU3RhdGVLaW5kEi8KDnN5bmNCYWNrVG9HcmlkGAsgASgLMhcu",
-            "Y29tbW9ubW9kdWxlLlN0YXR1c1NQUxI+Ch10cmFuc1RvSXNsbmRPbkdyaWRM",
-            "b3NzRW5hYmxlZBgMIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNwoW",
-            "dm9sdGFnZVNldFBvaW50RW5hYmxlZBgNIAEoCzIXLmNvbW1vbm1vZHVsZS5T",
-            "dGF0dXNTUFMSPAoVZW50ZXJTZXJ2aWNlT3BlcmF0aW9uGA4gASgLMh0uY29t",
-            "bW9ubW9kdWxlLkVudGVyU2VydmljZUFQQxIqCgxoeldPcGVyYXRpb24YDyAB",
-            "KAsyFC5jb21tb25tb2R1bGUuSHpXQVBDEjAKD2xpbWl0V09wZXJhdGlvbhgQ",
-            "IAEoCzIXLmNvbW1vbm1vZHVsZS5MaW1pdFdBUEMSKAoLcEZPcGVyYXRpb24Y",
-            "ESABKAsyEy5jb21tb25tb2R1bGUuUEZTUEMSMAoRdG1IelRyaXBPcGVyYXRp",
-            "b24YEiABKAsyFS5jb21tb25tb2R1bGUuVG1IekNTRxI0ChN0bVZvbHRUcmlw",
-            "T3BlcmF0aW9uGBMgASgLMhcuY29tbW9ubW9kdWxlLlRtVm9sdENTRxIqCgx2",
-            "QXJPcGVyYXRpb24YFCABKAsyFC5jb21tb25tb2R1bGUuVmFyU1BDEjIKEHZv",
-            "bHRWYXJPcGVyYXRpb24YFSABKAsyGC5jb21tb25tb2R1bGUuVm9sdFZhckNT",
-            "RxIuCg52b2x0V09wZXJhdGlvbhgWIAEoCzIWLmNvbW1vbm1vZHVsZS5Wb2x0",
-            "V0NTRxIsCg13VmFyT3BlcmF0aW9uGBcgASgLMhUuY29tbW9ubW9kdWxlLldW",
-            "YXJDU0ci1gIKFUVTU0V2ZW50QW5kU3RhdHVzWkdFThJWChxsb2dpY2FsTm9k",
-            "ZUZvckV2ZW50QW5kU3RhdHVzGAEgASgLMiouY29tbW9ubW9kdWxlLkxvZ2lj",
-            "YWxOb2RlRm9yRXZlbnRBbmRTdGF0dXNCBIC1GAESKQoIQXV4UHdyU3QYAiAB",
-            "KAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEjYKC0R5bmFtaWNUZXN0GAMg",
-            "ASgLMiEuY29tbW9ubW9kdWxlLkVOU19EeW5hbWljVGVzdEtpbmQSKAoHRW1n",
-            "U3RvcBgEIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSKAoHR25TeW5T",
-            "dBgFIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSLgoLUG9pbnRTdGF0",
-            "dXMYBiABKAsyGS5lc3Ntb2R1bGUuRVNTUG9pbnRTdGF0dXMiVQoMRVNTRXZl",
-            "bnRaR0VOEkUKFWVTU0V2ZW50QW5kU3RhdHVzWkdFThgBIAEoCzIgLmVzc21v",
-            "ZHVsZS5FU1NFdmVudEFuZFN0YXR1c1pHRU5CBIC1GAEinAEKCEVTU0V2ZW50",
-            "EjIKCmV2ZW50VmFsdWUYASABKAsyGC5jb21tb25tb2R1bGUuRXZlbnRWYWx1",
-            "ZUIEgLUYARItCgxlc3NFdmVudFpCQVQYAiABKAsyFy5lc3Ntb2R1bGUuRXNz",
-            "RXZlbnRaQkFUEi0KDGVzc0V2ZW50WkdFThgDIAEoCzIXLmVzc21vZHVsZS5F",
-            "U1NFdmVudFpHRU4isgEKD0VTU0V2ZW50UHJvZmlsZRI+ChBldmVudE1lc3Nh",
-            "Z2VJbmZvGAEgASgLMh4uY29tbW9ubW9kdWxlLkV2ZW50TWVzc2FnZUluZm9C",
-            "BIC1GAESKAoDZXNzGAIgASgLMhEuY29tbW9ubW9kdWxlLkVTU0IIiLUYAZC1",
-            "GAESLwoIZXNzRXZlbnQYAyABKAsyEy5lc3Ntb2R1bGUuRVNTRXZlbnRCCIi1",
-            "GAGQtRgBOgTA8xgBIvwBCgpFU1NSZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVp",
-            "cG1lbnRUZXJtaW5hbFJlYWRpbmcYASABKAsyMC5jb21tb25tb2R1bGUuQ29u",
-            "ZHVjdGluZ0VxdWlwbWVudFRlcm1pbmFsUmVhZGluZ0IEgLUYARIqCglwaGFz",
-            "ZU1NVE4YAiABKAsyFy5jb21tb25tb2R1bGUuUGhhc2VNTVROEi4KC3JlYWRp",
-            "bmdNTVRSGAMgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVRSEi4KC3Jl",
-            "YWRpbmdNTVhVGAQgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVIrwB",
-            "ChFFU1NSZWFkaW5nUHJvZmlsZRJCChJyZWFkaW5nTWVzc2FnZUluZm8YASAB",
-            "KAsyIC5jb21tb25tb2R1bGUuUmVhZGluZ01lc3NhZ2VJbmZvQgSAtRgBEigK",
-            "A2VzcxgCIAEoCzIRLmNvbW1vbm1vZHVsZS5FU1NCCIi1GAGQtRgBEjMKCmVz",
-            "c1JlYWRpbmcYAyABKAsyFS5lc3Ntb2R1bGUuRVNTUmVhZGluZ0IIiLUYAZC1",
-            "GAE6BMDzGAEizwIKDUVzc1N0YXR1c1pCQVQSVgocbG9naWNhbE5vZGVGb3JF",
-            "dmVudEFuZFN0YXR1cxgBIAEoCzIqLmNvbW1vbm1vZHVsZS5Mb2dpY2FsTm9k",
-            "ZUZvckV2ZW50QW5kU3RhdHVzQgSAtRgBEiYKBUJhdFN0GAIgASgLMhcuY29t",
-            "bW9ubW9kdWxlLlN0YXR1c1NQUxI1CgZHcmlNb2QYAyABKAsyJS5jb21tb25t",
-            "b2R1bGUuRU5HX0dyaWRDb25uZWN0TW9kZUtpbmQSHQoDU29jGAQgASgLMhAu",
-            "Y29tbW9ubW9kdWxlLk1WEiYKBVN0ZGJ5GAUgASgLMhcuY29tbW9ubW9kdWxl",
-            "LlN0YXR1c1NQUxIdCgNTb0gYBiABKAsyEC5jb21tb25tb2R1bGUuTVYSIQoH",
-            "V0hBdmFpbBgHIAEoCzIQLmNvbW1vbm1vZHVsZS5NViJWCg1FU1NTdGF0dXNa",
-            "R0VOEkUKFWVTU0V2ZW50QW5kU3RhdHVzWkdFThgBIAEoCzIgLmVzc21vZHVs",
-            "ZS5FU1NFdmVudEFuZFN0YXR1c1pHRU5CBIC1GAEiowEKCUVTU1N0YXR1cxI0",
-            "CgtzdGF0dXNWYWx1ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5TdGF0dXNWYWx1",
-            "ZUIEgLUYARIvCg1lc3NTdGF0dXNaQkFUGAIgASgLMhguZXNzbW9kdWxlLkVz",
-            "c1N0YXR1c1pCQVQSLwoNZXNzU3RhdHVzWkdFThgDIAEoCzIYLmVzc21vZHVs",
-            "ZS5FU1NTdGF0dXNaR0VOIrcBChBFU1NTdGF0dXNQcm9maWxlEkAKEXN0YXR1",
-            "c01lc3NhZ2VJbmZvGAEgASgLMh8uY29tbW9ubW9kdWxlLlN0YXR1c01lc3Nh",
-            "Z2VJbmZvQgSAtRgBEigKA2VzcxgCIAEoCzIRLmNvbW1vbm1vZHVsZS5FU1NC",
-            "CIi1GAGQtRgBEjEKCWVzc1N0YXR1cxgDIAEoCzIULmVzc21vZHVsZS5FU1NT",
-            "dGF0dXNCCIi1GAGQtRgBOgTA8xgBQnsKEW9wZW5mbWIuZXNzbW9kdWxlUAFa",
-            "UGdpdGxhYi5jb20vb3BlbmZtYi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5m",
-            "bWItb3BzLXByb3RvYnVmL3YyL29wZW5mbWIvZXNzbW9kdWxlqgIRb3BlbmZt",
-            "Yi5lc3Ntb2R1bGViBnByb3RvMw=="));
+            "bGl0eUIIiLUYAZC1GAE6BMDzGAEi8QIKC0VTU0Z1bmN0aW9uEjYKD2NhcGFj",
+            "aXR5RmlybWluZxgBIAEoCzIdLmNvbW1vbm1vZHVsZS5DYXBhY2l0eUZpcm1p",
+            "bmcSPgoTZnJlcXVlbmN5UmVndWxhdGlvbhgCIAEoCzIhLmNvbW1vbm1vZHVs",
+            "ZS5GcmVxdWVuY3lSZWd1bGF0aW9uEi4KC3BlYWtTaGF2aW5nGAMgASgLMhku",
+            "Y29tbW9ubW9kdWxlLlBlYWtTaGF2aW5nEigKCHNvY0xpbWl0GAQgASgLMhYu",
+            "Y29tbW9ubW9kdWxlLlNvY0xpbWl0EjIKDXNvY01hbmFnZW1lbnQYBSABKAsy",
+            "Gy5jb21tb25tb2R1bGUuU09DTWFuYWdlbWVudBIwCgx2b2x0YWdlRHJvb3AY",
+            "BiABKAsyGi5jb21tb25tb2R1bGUuVm9sdGFnZURyb29wEioKCXZvbHRhZ2VQ",
+            "SRgHIAEoCzIXLmNvbW1vbm1vZHVsZS5Wb2x0YWdlUEkiqAcKCEVTU1BvaW50",
+            "EjMKEWJsYWNrU3RhcnRFbmFibGVkGAEgASgLMhguY29tbW9ubW9kdWxlLkNv",
+            "bnRyb2xTUEMSKAoIZnVuY3Rpb24YAyABKAsyFi5lc3Ntb2R1bGUuRVNTRnVu",
+            "Y3Rpb24SMwoEbW9kZRgEIAEoCzIlLmNvbW1vbm1vZHVsZS5FTkdfR3JpZENv",
+            "bm5lY3RNb2RlS2luZBIpCglyYW1wUmF0ZXMYByABKAsyFi5jb21tb25tb2R1",
+            "bGUuUmFtcFJhdGUSJwoFcmVzZXQYCiABKAsyGC5jb21tb25tb2R1bGUuQ29u",
+            "dHJvbFNQQxIvCgVzdGF0ZRgLIAEoCzIgLmNvbW1vbm1vZHVsZS5PcHRpb25h",
+            "bF9TdGF0ZUtpbmQSPwoddHJhbnNUb0lzbG5kT25HcmlkTG9zc0VuYWJsZWQY",
+            "DSABKAsyGC5jb21tb25tb2R1bGUuQ29udHJvbFNQQxI8ChVlbnRlclNlcnZp",
+            "Y2VPcGVyYXRpb24YECABKAsyHS5jb21tb25tb2R1bGUuRW50ZXJTZXJ2aWNl",
+            "QVBDEioKDGh6V09wZXJhdGlvbhgRIAEoCzIULmNvbW1vbm1vZHVsZS5IeldB",
+            "UEMSMAoPbGltaXRXT3BlcmF0aW9uGBIgASgLMhcuY29tbW9ubW9kdWxlLkxp",
+            "bWl0V0FQQxIoCgtwRk9wZXJhdGlvbhgTIAEoCzITLmNvbW1vbm1vZHVsZS5Q",
+            "RlNQQxIwChF0bUh6VHJpcE9wZXJhdGlvbhgUIAEoCzIVLmNvbW1vbm1vZHVs",
+            "ZS5UbUh6Q1NHEjQKE3RtVm9sdFRyaXBPcGVyYXRpb24YFSABKAsyFy5jb21t",
+            "b25tb2R1bGUuVG1Wb2x0Q1NHEioKDHZBck9wZXJhdGlvbhgWIAEoCzIULmNv",
+            "bW1vbm1vZHVsZS5WYXJTUEMSMgoQdm9sdFZhck9wZXJhdGlvbhgXIAEoCzIY",
+            "LmNvbW1vbm1vZHVsZS5Wb2x0VmFyQ1NHEi4KDnZvbHRXT3BlcmF0aW9uGBgg",
+            "ASgLMhYuY29tbW9ubW9kdWxlLlZvbHRXQ1NHEiwKDXdWYXJPcGVyYXRpb24Y",
+            "GSABKAsyFS5jb21tb25tb2R1bGUuV1ZhckNTRxImCgp3T3BlcmF0aW9uGBog",
+            "ASgLMhIuY29tbW9ubW9kdWxlLldTUENKBAgCEANKBAgFEAZKBAgGEAdKBAgI",
+            "EAlKBAgJEApKBAgMEA1KBAgOEA9KBAgPEBAifAoNRVNTQ3VydmVQb2ludBIu",
+            "Cgdjb250cm9sGAEgASgLMhMuZXNzbW9kdWxlLkVTU1BvaW50QgiItRgBkLUY",
+            "ARI7CglzdGFydFRpbWUYAiABKAsyHi5jb21tb25tb2R1bGUuQ29udHJvbFRp",
+            "bWVzdGFtcEIIiLUYAZC1GAEiPAoGRVNTQ1NHEjIKBmNydlB0cxgBIAMoCzIY",
+            "LmVzc21vZHVsZS5FU1NDdXJ2ZVBvaW50QgiItRgBkLUYASJGChZFU1NDb250",
+            "cm9sU2NoZWR1bGVGU0NIEiwKB1ZhbERDU0cYASABKAsyES5lc3Ntb2R1bGUu",
+            "RVNTQ1NHQgiItRgBkLUYASKJAQoORXNzQ29udHJvbEZTQ0MSNAoLY29udHJv",
+            "bEZTQ0MYASABKAsyGS5jb21tb25tb2R1bGUuQ29udHJvbEZTQ0NCBIC1GAES",
+            "QQoWZXNzQ29udHJvbFNjaGVkdWxlRlNDSBgCIAEoCzIhLmVzc21vZHVsZS5F",
+            "U1NDb250cm9sU2NoZWR1bGVGU0NIIqUBCgpFU1NDb250cm9sEjYKDGNvbnRy",
+            "b2xWYWx1ZRgBIAEoCzIaLmNvbW1vbm1vZHVsZS5Db250cm9sVmFsdWVCBIC1",
+            "GAESLAoFY2hlY2sYAiABKAsyHS5jb21tb25tb2R1bGUuQ2hlY2tDb25kaXRp",
+            "b25zEjEKDmVzc0NvbnRyb2xGU0NDGAMgASgLMhkuZXNzbW9kdWxlLkVzc0Nv",
+            "bnRyb2xGU0NDIrwBChFFU1NDb250cm9sUHJvZmlsZRJCChJjb250cm9sTWVz",
+            "c2FnZUluZm8YASABKAsyIC5jb21tb25tb2R1bGUuQ29udHJvbE1lc3NhZ2VJ",
+            "bmZvQgSAtRgBEigKA2VzcxgCIAEoCzIRLmNvbW1vbm1vZHVsZS5FU1NCCIi1",
+            "GAGQtRgBEjMKCmVzc0NvbnRyb2wYAyABKAsyFS5lc3Ntb2R1bGUuRVNTQ29u",
+            "dHJvbEIIiLUYAZC1GAE6BMDzGAEiiAEKFkVTU0Rpc2NyZXRlQ29udHJvbERC",
+            "QVQSSAoVbG9naWNhbE5vZGVGb3JDb250cm9sGAEgASgLMiMuY29tbW9ubW9k",
+            "dWxlLkxvZ2ljYWxOb2RlRm9yQ29udHJvbEIEgLUYARIkCgdjb250cm9sGAIg",
+            "ASgLMhMuZXNzbW9kdWxlLkVTU1BvaW50Ir0BChJFU1NEaXNjcmV0ZUNvbnRy",
+            "b2wSNgoMY29udHJvbFZhbHVlGAEgASgLMhouY29tbW9ubW9kdWxlLkNvbnRy",
+            "b2xWYWx1ZUIEgLUYARIsCgVjaGVjaxgCIAEoCzIdLmNvbW1vbm1vZHVsZS5D",
+            "aGVja0NvbmRpdGlvbnMSQQoWZXNzRGlzY3JldGVDb250cm9sREJBVBgDIAEo",
+            "CzIhLmVzc21vZHVsZS5FU1NEaXNjcmV0ZUNvbnRyb2xEQkFUItQBChlFU1NE",
+            "aXNjcmV0ZUNvbnRyb2xQcm9maWxlEkIKEmNvbnRyb2xNZXNzYWdlSW5mbxgB",
+            "IAEoCzIgLmNvbW1vbm1vZHVsZS5Db250cm9sTWVzc2FnZUluZm9CBIC1GAES",
+            "KAoDZXNzGAIgASgLMhEuY29tbW9ubW9kdWxlLkVTU0IIiLUYAZC1GAESQwoS",
+            "ZXNzRGlzY3JldGVDb250cm9sGAMgASgLMh0uZXNzbW9kdWxlLkVTU0Rpc2Ny",
+            "ZXRlQ29udHJvbEIIiLUYAZC1GAE6BMDzGAEi5wIKDEVzc0V2ZW50WkJBVBJW",
+            "Chxsb2dpY2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzGAEgASgLMiouY29tbW9u",
+            "bW9kdWxlLkxvZ2ljYWxOb2RlRm9yRXZlbnRBbmRTdGF0dXNCBIC1GAESJgoF",
+            "QmF0SGkYAiABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEiYKBUJhdExv",
+            "GAMgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxImCgVCYXRTdBgEIAEo",
+            "CzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSHQoDU29jGAUgASgLMhAuY29t",
+            "bW9ubW9kdWxlLk1WEiYKBVN0ZGJ5GAYgASgLMhcuY29tbW9ubW9kdWxlLlN0",
+            "YXR1c1NQUxIdCgNTb0gYByABKAsyEC5jb21tb25tb2R1bGUuTVYSIQoHV0hB",
+            "dmFpbBgIIAEoCzIQLmNvbW1vbm1vZHVsZS5NViKnCQoORVNTUG9pbnRTdGF0",
+            "dXMSMgoRYmxhY2tTdGFydEVuYWJsZWQYASABKAsyFy5jb21tb25tb2R1bGUu",
+            "U3RhdHVzU1BTEjkKGGZyZXF1ZW5jeVNldFBvaW50RW5hYmxlZBgCIAEoCzIX",
+            "LmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSKAoIZnVuY3Rpb24YAyABKAsyFi5l",
+            "c3Ntb2R1bGUuRVNTRnVuY3Rpb24SMwoEbW9kZRgEIAEoCzIlLmNvbW1vbm1v",
+            "ZHVsZS5FTkdfR3JpZENvbm5lY3RNb2RlS2luZBIvCgpwY3RIekRyb29wGAUg",
+            "ASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSLgoJcGN0VkRyb29w",
+            "GAYgASgLMhsuZ29vZ2xlLnByb3RvYnVmLkZsb2F0VmFsdWUSKQoJcmFtcFJh",
+            "dGVzGAcgASgLMhYuY29tbW9ubW9kdWxlLlJhbXBSYXRlEjsKGnJlYWN0aXZl",
+            "UHdyU2V0UG9pbnRFbmFibGVkGAggASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1",
+            "c1NQUxI3ChZyZWFsUHdyU2V0UG9pbnRFbmFibGVkGAkgASgLMhcuY29tbW9u",
+            "bW9kdWxlLlN0YXR1c1NQUxIvCgVzdGF0ZRgKIAEoCzIgLmNvbW1vbm1vZHVs",
+            "ZS5PcHRpb25hbF9TdGF0ZUtpbmQSLwoOc3luY0JhY2tUb0dyaWQYCyABKAsy",
+            "Fy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEj4KHXRyYW5zVG9Jc2xuZE9uR3Jp",
+            "ZExvc3NFbmFibGVkGAwgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxI3",
+            "ChZ2b2x0YWdlU2V0UG9pbnRFbmFibGVkGA0gASgLMhcuY29tbW9ubW9kdWxl",
+            "LlN0YXR1c1NQUxI8ChVlbnRlclNlcnZpY2VPcGVyYXRpb24YDiABKAsyHS5j",
+            "b21tb25tb2R1bGUuRW50ZXJTZXJ2aWNlQVBDEioKDGh6V09wZXJhdGlvbhgP",
+            "IAEoCzIULmNvbW1vbm1vZHVsZS5IeldBUEMSMAoPbGltaXRXT3BlcmF0aW9u",
+            "GBAgASgLMhcuY29tbW9ubW9kdWxlLkxpbWl0V0FQQxIoCgtwRk9wZXJhdGlv",
+            "bhgRIAEoCzITLmNvbW1vbm1vZHVsZS5QRlNQQxIwChF0bUh6VHJpcE9wZXJh",
+            "dGlvbhgSIAEoCzIVLmNvbW1vbm1vZHVsZS5UbUh6Q1NHEjQKE3RtVm9sdFRy",
+            "aXBPcGVyYXRpb24YEyABKAsyFy5jb21tb25tb2R1bGUuVG1Wb2x0Q1NHEioK",
+            "DHZBck9wZXJhdGlvbhgUIAEoCzIULmNvbW1vbm1vZHVsZS5WYXJTUEMSMgoQ",
+            "dm9sdFZhck9wZXJhdGlvbhgVIAEoCzIYLmNvbW1vbm1vZHVsZS5Wb2x0VmFy",
+            "Q1NHEi4KDnZvbHRXT3BlcmF0aW9uGBYgASgLMhYuY29tbW9ubW9kdWxlLlZv",
+            "bHRXQ1NHEiwKDXdWYXJPcGVyYXRpb24YFyABKAsyFS5jb21tb25tb2R1bGUu",
+            "V1ZhckNTRyKFAwoVRVNTRXZlbnRBbmRTdGF0dXNaR0VOElYKHGxvZ2ljYWxO",
+            "b2RlRm9yRXZlbnRBbmRTdGF0dXMYASABKAsyKi5jb21tb25tb2R1bGUuTG9n",
+            "aWNhbE5vZGVGb3JFdmVudEFuZFN0YXR1c0IEgLUYARIpCghBdXhQd3JTdBgC",
+            "IAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNgoLRHluYW1pY1Rlc3QY",
+            "AyABKAsyIS5jb21tb25tb2R1bGUuRU5TX0R5bmFtaWNUZXN0S2luZBIoCgdF",
+            "bWdTdG9wGAQgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxIoCgdHblN5",
+            "blN0GAUgASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxItCgRBbHJtGAYg",
+            "ASgLMh8uY29tbW9ubW9kdWxlLk9wdGlvbmFsX0Fscm1LaW5kEi4KC1BvaW50",
+            "U3RhdHVzGAcgASgLMhkuZXNzbW9kdWxlLkVTU1BvaW50U3RhdHVzIlUKDEVT",
+            "U0V2ZW50WkdFThJFChVlU1NFdmVudEFuZFN0YXR1c1pHRU4YASABKAsyIC5l",
+            "c3Ntb2R1bGUuRVNTRXZlbnRBbmRTdGF0dXNaR0VOQgSAtRgBIpwBCghFU1NF",
+            "dmVudBIyCgpldmVudFZhbHVlGAEgASgLMhguY29tbW9ubW9kdWxlLkV2ZW50",
+            "VmFsdWVCBIC1GAESLQoMZXNzRXZlbnRaQkFUGAIgASgLMhcuZXNzbW9kdWxl",
+            "LkVzc0V2ZW50WkJBVBItCgxlc3NFdmVudFpHRU4YAyABKAsyFy5lc3Ntb2R1",
+            "bGUuRVNTRXZlbnRaR0VOIrIBCg9FU1NFdmVudFByb2ZpbGUSPgoQZXZlbnRN",
+            "ZXNzYWdlSW5mbxgBIAEoCzIeLmNvbW1vbm1vZHVsZS5FdmVudE1lc3NhZ2VJ",
+            "bmZvQgSAtRgBEigKA2VzcxgCIAEoCzIRLmNvbW1vbm1vZHVsZS5FU1NCCIi1",
+            "GAGQtRgBEi8KCGVzc0V2ZW50GAMgASgLMhMuZXNzbW9kdWxlLkVTU0V2ZW50",
+            "QgiItRgBkLUYAToEwPMYASKsAgoKRVNTUmVhZGluZxJiCiJjb25kdWN0aW5n",
+            "RXF1aXBtZW50VGVybWluYWxSZWFkaW5nGAEgASgLMjAuY29tbW9ubW9kdWxl",
+            "LkNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRpbmdCBIC1GAESKgoJ",
+            "cGhhc2VNTVROGAIgASgLMhcuY29tbW9ubW9kdWxlLlBoYXNlTU1UThIuCgty",
+            "ZWFkaW5nTU1UUhgDIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1UUhIu",
+            "CgtyZWFkaW5nTU1YVRgEIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1Y",
+            "VRIuCgtyZWFkaW5nTU1EQxgFIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5n",
+            "TU1EQyK8AQoRRVNTUmVhZGluZ1Byb2ZpbGUSQgoScmVhZGluZ01lc3NhZ2VJ",
+            "bmZvGAEgASgLMiAuY29tbW9ubW9kdWxlLlJlYWRpbmdNZXNzYWdlSW5mb0IE",
+            "gLUYARIoCgNlc3MYAiABKAsyES5jb21tb25tb2R1bGUuRVNTQgiItRgBkLUY",
+            "ARIzCgplc3NSZWFkaW5nGAMgASgLMhUuZXNzbW9kdWxlLkVTU1JlYWRpbmdC",
+            "CIi1GAGQtRgBOgTA8xgBIs8CCg1Fc3NTdGF0dXNaQkFUElYKHGxvZ2ljYWxO",
+            "b2RlRm9yRXZlbnRBbmRTdGF0dXMYASABKAsyKi5jb21tb25tb2R1bGUuTG9n",
+            "aWNhbE5vZGVGb3JFdmVudEFuZFN0YXR1c0IEgLUYARImCgVCYXRTdBgCIAEo",
+            "CzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNQoGR3JpTW9kGAMgASgLMiUu",
+            "Y29tbW9ubW9kdWxlLkVOR19HcmlkQ29ubmVjdE1vZGVLaW5kEh0KA1NvYxgE",
+            "IAEoCzIQLmNvbW1vbm1vZHVsZS5NVhImCgVTdGRieRgFIAEoCzIXLmNvbW1v",
+            "bm1vZHVsZS5TdGF0dXNTUFMSHQoDU29IGAYgASgLMhAuY29tbW9ubW9kdWxl",
+            "Lk1WEiEKB1dIQXZhaWwYByABKAsyEC5jb21tb25tb2R1bGUuTVYiVgoNRVNT",
+            "U3RhdHVzWkdFThJFChVlU1NFdmVudEFuZFN0YXR1c1pHRU4YASABKAsyIC5l",
+            "c3Ntb2R1bGUuRVNTRXZlbnRBbmRTdGF0dXNaR0VOQgSAtRgBIqMBCglFU1NT",
+            "dGF0dXMSNAoLc3RhdHVzVmFsdWUYASABKAsyGS5jb21tb25tb2R1bGUuU3Rh",
+            "dHVzVmFsdWVCBIC1GAESLwoNZXNzU3RhdHVzWkJBVBgCIAEoCzIYLmVzc21v",
+            "ZHVsZS5Fc3NTdGF0dXNaQkFUEi8KDWVzc1N0YXR1c1pHRU4YAyABKAsyGC5l",
+            "c3Ntb2R1bGUuRVNTU3RhdHVzWkdFTiK3AQoQRVNTU3RhdHVzUHJvZmlsZRJA",
+            "ChFzdGF0dXNNZXNzYWdlSW5mbxgBIAEoCzIfLmNvbW1vbm1vZHVsZS5TdGF0",
+            "dXNNZXNzYWdlSW5mb0IEgLUYARIoCgNlc3MYAiABKAsyES5jb21tb25tb2R1",
+            "bGUuRVNTQgiItRgBkLUYARIxCgllc3NTdGF0dXMYAyABKAsyFC5lc3Ntb2R1",
+            "bGUuRVNTU3RhdHVzQgiItRgBkLUYAToEwPMYAUJ7ChFvcGVuZm1iLmVzc21v",
+            "ZHVsZVABWlBnaXRsYWIuY29tL29wZW5mbWIvcHNtL29wcy9wcm90b2J1Zi9n",
+            "by1vcGVuZm1iLW9wcy1wcm90b2J1Zi92Mi9vcGVuZm1iL2Vzc21vZHVsZaoC",
+            "EW9wZW5mbWIuZXNzbW9kdWxlYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -256,14 +211,6 @@ namespace openfmb.essmodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSCapabilityRatings), global::openfmb.essmodule.ESSCapabilityRatings.Parser, new[]{ "SourceCapabilityRatings", "VAChaRteMaxRtg", "VADisChaRteMaxRtg", "WChaRteMaxRtg", "WDisChaRteMaxRtg", "WHRtg" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSCapability), global::openfmb.essmodule.ESSCapability.Parser, new[]{ "NameplateValue", "EssCapabilityRatings", "EssCapabilityConfiguration" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSCapabilityProfile), global::openfmb.essmodule.ESSCapabilityProfile.Parser, new[]{ "CapabilityMessageInfo", "Ess", "EssCapability" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.FrequencyRegulation), global::openfmb.essmodule.FrequencyRegulation.Parser, new[]{ "FrequencyDeadBandMinus", "FrequencyDeadBandPlus", "FrequencyRegulationCtl", "FrequencySetPoint", "GridFrequencyStableBandMinus", "GridFrequencyStableBandPlus", "OverFrequencyDroop", "UnderFrequencyDroop" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.PeakShaving), global::openfmb.essmodule.PeakShaving.Parser, new[]{ "BaseShavingLimit", "PeakShavingCtl", "PeakShavingLimit", "SocManagementAllowedHighLimit", "SocManagementAllowedLowLimit" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.SocLimit), global::openfmb.essmodule.SocLimit.Parser, new[]{ "SocHighLimit", "SocHighLimitHysteresis", "SocLimitCtl", "SocLowLimit", "SocLowLimitHysteresis" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.SOCManagement), global::openfmb.essmodule.SOCManagement.Parser, new[]{ "SocDeadBandMinus", "SocDeadBandPlus", "SocManagementCtl", "SocPowerSetPoint", "SocSetPoint" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.VoltageRegulation), global::openfmb.essmodule.VoltageRegulation.Parser, new[]{ "OverVoltageDroop", "UnderVoltageDroop", "VoltageDeadBandMinus", "VoltageDeadBandPlus", "VoltageSetPoint" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.VoltageDroop), global::openfmb.essmodule.VoltageDroop.Parser, new[]{ "VoltageDroopCtl", "VoltageRegulation" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.VoltagePI), global::openfmb.essmodule.VoltagePI.Parser, new[]{ "VoltagePICtl", "VoltageRegulation" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.CapacityFirming), global::openfmb.essmodule.CapacityFirming.Parser, new[]{ "CapacityFirmingCtl", "LimitNegativeDpDt", "LimitPositiveDpDt" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSFunction), global::openfmb.essmodule.ESSFunction.Parser, new[]{ "CapacityFirming", "FrequencyRegulation", "PeakShaving", "SocLimit", "SocManagement", "VoltageDroop", "VoltagePI" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSPoint), global::openfmb.essmodule.ESSPoint.Parser, new[]{ "BlackStartEnabled", "Function", "Mode", "RampRates", "Reset", "State", "TransToIslndOnGridLossEnabled", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation", "WOperation" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSCurvePoint), global::openfmb.essmodule.ESSCurvePoint.Parser, new[]{ "Control", "StartTime" }, null, null, null, null),
@@ -277,11 +224,11 @@ namespace openfmb.essmodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSDiscreteControlProfile), global::openfmb.essmodule.ESSDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "Ess", "EssDiscreteControl" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.EssEventZBAT), global::openfmb.essmodule.EssEventZBAT.Parser, new[]{ "LogicalNodeForEventAndStatus", "BatHi", "BatLo", "BatSt", "Soc", "Stdby", "SoH", "WHAvail" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSPointStatus), global::openfmb.essmodule.ESSPointStatus.Parser, new[]{ "BlackStartEnabled", "FrequencySetPointEnabled", "Function", "Mode", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "SyncBackToGrid", "TransToIslndOnGridLossEnabled", "VoltageSetPointEnabled", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSEventAndStatusZGEN), global::openfmb.essmodule.ESSEventAndStatusZGEN.Parser, new[]{ "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "GnSynSt", "PointStatus" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSEventAndStatusZGEN), global::openfmb.essmodule.ESSEventAndStatusZGEN.Parser, new[]{ "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "GnSynSt", "Alrm", "PointStatus" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSEventZGEN), global::openfmb.essmodule.ESSEventZGEN.Parser, new[]{ "ESSEventAndStatusZGEN" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSEvent), global::openfmb.essmodule.ESSEvent.Parser, new[]{ "EventValue", "EssEventZBAT", "EssEventZGEN" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSEventProfile), global::openfmb.essmodule.ESSEventProfile.Parser, new[]{ "EventMessageInfo", "Ess", "EssEvent" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSReading), global::openfmb.essmodule.ESSReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSReading), global::openfmb.essmodule.ESSReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSReadingProfile), global::openfmb.essmodule.ESSReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Ess", "EssReading" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.EssStatusZBAT), global::openfmb.essmodule.EssStatusZBAT.Parser, new[]{ "LogicalNodeForEventAndStatus", "BatSt", "GriMod", "Soc", "Stdby", "SoH", "WHAvail" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.essmodule.ESSStatusZGEN), global::openfmb.essmodule.ESSStatusZGEN.Parser, new[]{ "ESSEventAndStatusZGEN" }, null, null, null, null),
@@ -296,6 +243,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCapabilityConfiguration : pb::IMessage<ESSCapabilityConfiguration>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -597,7 +545,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -647,7 +599,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -696,6 +652,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Generation capability
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCapabilityOverride : pb::IMessage<ESSCapabilityOverride>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -892,7 +849,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -921,7 +882,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -949,6 +914,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCapabilityOverrideProfile : pb::IMessage<ESSCapabilityOverrideProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1180,7 +1146,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1216,7 +1186,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1251,6 +1225,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCapabilityRatings : pb::IMessage<ESSCapabilityRatings>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1587,7 +1562,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1644,7 +1623,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1700,6 +1683,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Generation capability
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCapability : pb::IMessage<ESSCapability>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1931,7 +1915,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1967,7 +1955,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2002,6 +1994,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCapabilityProfile : pb::IMessage<ESSCapabilityProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2233,7 +2226,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2269,7 +2266,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2292,2973 +2293,6 @@ namespace openfmb.essmodule {
               EssCapability = new global::openfmb.essmodule.ESSCapability();
             }
             input.ReadMessage(EssCapability);
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to maintain frequency within dead bands.
-  /// </summary>
-  public sealed partial class FrequencyRegulation : pb::IMessage<FrequencyRegulation>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<FrequencyRegulation> _parser = new pb::MessageParser<FrequencyRegulation>(() => new FrequencyRegulation());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<FrequencyRegulation> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[6]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public FrequencyRegulation() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public FrequencyRegulation(FrequencyRegulation other) : this() {
-      FrequencyDeadBandMinus = other.FrequencyDeadBandMinus;
-      FrequencyDeadBandPlus = other.FrequencyDeadBandPlus;
-      FrequencyRegulationCtl = other.FrequencyRegulationCtl;
-      FrequencySetPoint = other.FrequencySetPoint;
-      GridFrequencyStableBandMinus = other.GridFrequencyStableBandMinus;
-      GridFrequencyStableBandPlus = other.GridFrequencyStableBandPlus;
-      OverFrequencyDroop = other.OverFrequencyDroop;
-      UnderFrequencyDroop = other.UnderFrequencyDroop;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public FrequencyRegulation Clone() {
-      return new FrequencyRegulation(this);
-    }
-
-    /// <summary>Field number for the "frequencyDeadBandMinus" field.</summary>
-    public const int FrequencyDeadBandMinusFieldNumber = 1;
-    private static readonly pb::FieldCodec<float?> _single_frequencyDeadBandMinus_codec = pb::FieldCodec.ForStructWrapper<float>(10);
-    private float? frequencyDeadBandMinus_;
-    /// <summary>
-    /// uint/0.01Hz  Frequency regulation is performed when the grid frequency goes beyond the dead
-    /// bands. The dead bands are defined as follows: Upper DB = frequency set point + dead band plus Lower
-    /// DB = frequency set point – dead band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? FrequencyDeadBandMinus {
-      get { return frequencyDeadBandMinus_; }
-      set {
-        frequencyDeadBandMinus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "frequencyDeadBandPlus" field.</summary>
-    public const int FrequencyDeadBandPlusFieldNumber = 2;
-    private static readonly pb::FieldCodec<float?> _single_frequencyDeadBandPlus_codec = pb::FieldCodec.ForStructWrapper<float>(18);
-    private float? frequencyDeadBandPlus_;
-    /// <summary>
-    /// uint/0.01Hz  Frequency regulation is performed when the grid frequency goes beyond the dead
-    /// bands. The dead bands are defined as follows: Upper DB = frequency set point + dead band plus Lower
-    /// DB = frequency set point – dead band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? FrequencyDeadBandPlus {
-      get { return frequencyDeadBandPlus_; }
-      set {
-        frequencyDeadBandPlus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "frequencyRegulationCtl" field.</summary>
-    public const int FrequencyRegulationCtlFieldNumber = 3;
-    private static readonly pb::FieldCodec<bool?> _single_frequencyRegulationCtl_codec = pb::FieldCodec.ForStructWrapper<bool>(26);
-    private bool? frequencyRegulationCtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? FrequencyRegulationCtl {
-      get { return frequencyRegulationCtl_; }
-      set {
-        frequencyRegulationCtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "frequencySetPoint" field.</summary>
-    public const int FrequencySetPointFieldNumber = 4;
-    private static readonly pb::FieldCodec<float?> _single_frequencySetPoint_codec = pb::FieldCodec.ForStructWrapper<float>(34);
-    private float? frequencySetPoint_;
-    /// <summary>
-    /// uint/0.01Hz  Target frequency
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? FrequencySetPoint {
-      get { return frequencySetPoint_; }
-      set {
-        frequencySetPoint_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "gridFrequencyStableBandMinus" field.</summary>
-    public const int GridFrequencyStableBandMinusFieldNumber = 5;
-    private static readonly pb::FieldCodec<float?> _single_gridFrequencyStableBandMinus_codec = pb::FieldCodec.ForStructWrapper<float>(42);
-    private float? gridFrequencyStableBandMinus_;
-    /// <summary>
-    /// uint/0.01Hz  Other modes of operation, such as peak shaving, smoothing or SOC management may
-    /// operate if the grid frequency is within the stable band. Upper stable band = frequency set point +
-    /// band plus Lower stable band = frequency set point – band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? GridFrequencyStableBandMinus {
-      get { return gridFrequencyStableBandMinus_; }
-      set {
-        gridFrequencyStableBandMinus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "gridFrequencyStableBandPlus" field.</summary>
-    public const int GridFrequencyStableBandPlusFieldNumber = 6;
-    private static readonly pb::FieldCodec<float?> _single_gridFrequencyStableBandPlus_codec = pb::FieldCodec.ForStructWrapper<float>(50);
-    private float? gridFrequencyStableBandPlus_;
-    /// <summary>
-    /// uint/0.01Hz  Other modes of operation, such as peak shaving, smoothing or SOC management may
-    /// operate if the grid frequency is within the stable band. Upper stable band = frequency set point +
-    /// band plus Lower stable band = frequency set point – band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? GridFrequencyStableBandPlus {
-      get { return gridFrequencyStableBandPlus_; }
-      set {
-        gridFrequencyStableBandPlus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "overFrequencyDroop" field.</summary>
-    public const int OverFrequencyDroopFieldNumber = 7;
-    private static readonly pb::FieldCodec<float?> _single_overFrequencyDroop_codec = pb::FieldCodec.ForStructWrapper<float>(58);
-    private float? overFrequencyDroop_;
-    /// <summary>
-    /// uint/0.1%  The droops define the reaction of the PCS to under/over frequency events. A droop of
-    /// 1% means that the PCS will output 100% power if the frequency is 1% of the nominal frequency away
-    /// from the upper or lower dead band. The minimum droop value possible is 0.8%.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? OverFrequencyDroop {
-      get { return overFrequencyDroop_; }
-      set {
-        overFrequencyDroop_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "underFrequencyDroop" field.</summary>
-    public const int UnderFrequencyDroopFieldNumber = 8;
-    private static readonly pb::FieldCodec<float?> _single_underFrequencyDroop_codec = pb::FieldCodec.ForStructWrapper<float>(66);
-    private float? underFrequencyDroop_;
-    /// <summary>
-    /// uint/0.1%  The droops define the reaction of the PCS to under/over voltage events. A droop of 1%
-    /// means that the PCS will output 100% power if the voltage is 1% of the nominal voltage away from the
-    /// upper or lower dead band. The minimum droop value possible is 0.8%.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? UnderFrequencyDroop {
-      get { return underFrequencyDroop_; }
-      set {
-        underFrequencyDroop_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as FrequencyRegulation);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(FrequencyRegulation other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(FrequencyDeadBandMinus, other.FrequencyDeadBandMinus)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(FrequencyDeadBandPlus, other.FrequencyDeadBandPlus)) return false;
-      if (FrequencyRegulationCtl != other.FrequencyRegulationCtl) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(FrequencySetPoint, other.FrequencySetPoint)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(GridFrequencyStableBandMinus, other.GridFrequencyStableBandMinus)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(GridFrequencyStableBandPlus, other.GridFrequencyStableBandPlus)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(OverFrequencyDroop, other.OverFrequencyDroop)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(UnderFrequencyDroop, other.UnderFrequencyDroop)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (frequencyDeadBandMinus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(FrequencyDeadBandMinus);
-      if (frequencyDeadBandPlus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(FrequencyDeadBandPlus);
-      if (frequencyRegulationCtl_ != null) hash ^= FrequencyRegulationCtl.GetHashCode();
-      if (frequencySetPoint_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(FrequencySetPoint);
-      if (gridFrequencyStableBandMinus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(GridFrequencyStableBandMinus);
-      if (gridFrequencyStableBandPlus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(GridFrequencyStableBandPlus);
-      if (overFrequencyDroop_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(OverFrequencyDroop);
-      if (underFrequencyDroop_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(UnderFrequencyDroop);
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (frequencyDeadBandMinus_ != null) {
-        _single_frequencyDeadBandMinus_codec.WriteTagAndValue(output, FrequencyDeadBandMinus);
-      }
-      if (frequencyDeadBandPlus_ != null) {
-        _single_frequencyDeadBandPlus_codec.WriteTagAndValue(output, FrequencyDeadBandPlus);
-      }
-      if (frequencyRegulationCtl_ != null) {
-        _single_frequencyRegulationCtl_codec.WriteTagAndValue(output, FrequencyRegulationCtl);
-      }
-      if (frequencySetPoint_ != null) {
-        _single_frequencySetPoint_codec.WriteTagAndValue(output, FrequencySetPoint);
-      }
-      if (gridFrequencyStableBandMinus_ != null) {
-        _single_gridFrequencyStableBandMinus_codec.WriteTagAndValue(output, GridFrequencyStableBandMinus);
-      }
-      if (gridFrequencyStableBandPlus_ != null) {
-        _single_gridFrequencyStableBandPlus_codec.WriteTagAndValue(output, GridFrequencyStableBandPlus);
-      }
-      if (overFrequencyDroop_ != null) {
-        _single_overFrequencyDroop_codec.WriteTagAndValue(output, OverFrequencyDroop);
-      }
-      if (underFrequencyDroop_ != null) {
-        _single_underFrequencyDroop_codec.WriteTagAndValue(output, UnderFrequencyDroop);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (frequencyDeadBandMinus_ != null) {
-        _single_frequencyDeadBandMinus_codec.WriteTagAndValue(ref output, FrequencyDeadBandMinus);
-      }
-      if (frequencyDeadBandPlus_ != null) {
-        _single_frequencyDeadBandPlus_codec.WriteTagAndValue(ref output, FrequencyDeadBandPlus);
-      }
-      if (frequencyRegulationCtl_ != null) {
-        _single_frequencyRegulationCtl_codec.WriteTagAndValue(ref output, FrequencyRegulationCtl);
-      }
-      if (frequencySetPoint_ != null) {
-        _single_frequencySetPoint_codec.WriteTagAndValue(ref output, FrequencySetPoint);
-      }
-      if (gridFrequencyStableBandMinus_ != null) {
-        _single_gridFrequencyStableBandMinus_codec.WriteTagAndValue(ref output, GridFrequencyStableBandMinus);
-      }
-      if (gridFrequencyStableBandPlus_ != null) {
-        _single_gridFrequencyStableBandPlus_codec.WriteTagAndValue(ref output, GridFrequencyStableBandPlus);
-      }
-      if (overFrequencyDroop_ != null) {
-        _single_overFrequencyDroop_codec.WriteTagAndValue(ref output, OverFrequencyDroop);
-      }
-      if (underFrequencyDroop_ != null) {
-        _single_underFrequencyDroop_codec.WriteTagAndValue(ref output, UnderFrequencyDroop);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (frequencyDeadBandMinus_ != null) {
-        size += _single_frequencyDeadBandMinus_codec.CalculateSizeWithTag(FrequencyDeadBandMinus);
-      }
-      if (frequencyDeadBandPlus_ != null) {
-        size += _single_frequencyDeadBandPlus_codec.CalculateSizeWithTag(FrequencyDeadBandPlus);
-      }
-      if (frequencyRegulationCtl_ != null) {
-        size += _single_frequencyRegulationCtl_codec.CalculateSizeWithTag(FrequencyRegulationCtl);
-      }
-      if (frequencySetPoint_ != null) {
-        size += _single_frequencySetPoint_codec.CalculateSizeWithTag(FrequencySetPoint);
-      }
-      if (gridFrequencyStableBandMinus_ != null) {
-        size += _single_gridFrequencyStableBandMinus_codec.CalculateSizeWithTag(GridFrequencyStableBandMinus);
-      }
-      if (gridFrequencyStableBandPlus_ != null) {
-        size += _single_gridFrequencyStableBandPlus_codec.CalculateSizeWithTag(GridFrequencyStableBandPlus);
-      }
-      if (overFrequencyDroop_ != null) {
-        size += _single_overFrequencyDroop_codec.CalculateSizeWithTag(OverFrequencyDroop);
-      }
-      if (underFrequencyDroop_ != null) {
-        size += _single_underFrequencyDroop_codec.CalculateSizeWithTag(UnderFrequencyDroop);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(FrequencyRegulation other) {
-      if (other == null) {
-        return;
-      }
-      if (other.frequencyDeadBandMinus_ != null) {
-        if (frequencyDeadBandMinus_ == null || other.FrequencyDeadBandMinus != 0F) {
-          FrequencyDeadBandMinus = other.FrequencyDeadBandMinus;
-        }
-      }
-      if (other.frequencyDeadBandPlus_ != null) {
-        if (frequencyDeadBandPlus_ == null || other.FrequencyDeadBandPlus != 0F) {
-          FrequencyDeadBandPlus = other.FrequencyDeadBandPlus;
-        }
-      }
-      if (other.frequencyRegulationCtl_ != null) {
-        if (frequencyRegulationCtl_ == null || other.FrequencyRegulationCtl != false) {
-          FrequencyRegulationCtl = other.FrequencyRegulationCtl;
-        }
-      }
-      if (other.frequencySetPoint_ != null) {
-        if (frequencySetPoint_ == null || other.FrequencySetPoint != 0F) {
-          FrequencySetPoint = other.FrequencySetPoint;
-        }
-      }
-      if (other.gridFrequencyStableBandMinus_ != null) {
-        if (gridFrequencyStableBandMinus_ == null || other.GridFrequencyStableBandMinus != 0F) {
-          GridFrequencyStableBandMinus = other.GridFrequencyStableBandMinus;
-        }
-      }
-      if (other.gridFrequencyStableBandPlus_ != null) {
-        if (gridFrequencyStableBandPlus_ == null || other.GridFrequencyStableBandPlus != 0F) {
-          GridFrequencyStableBandPlus = other.GridFrequencyStableBandPlus;
-        }
-      }
-      if (other.overFrequencyDroop_ != null) {
-        if (overFrequencyDroop_ == null || other.OverFrequencyDroop != 0F) {
-          OverFrequencyDroop = other.OverFrequencyDroop;
-        }
-      }
-      if (other.underFrequencyDroop_ != null) {
-        if (underFrequencyDroop_ == null || other.UnderFrequencyDroop != 0F) {
-          UnderFrequencyDroop = other.UnderFrequencyDroop;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            float? value = _single_frequencyDeadBandMinus_codec.Read(input);
-            if (frequencyDeadBandMinus_ == null || value != 0F) {
-              FrequencyDeadBandMinus = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_frequencyDeadBandPlus_codec.Read(input);
-            if (frequencyDeadBandPlus_ == null || value != 0F) {
-              FrequencyDeadBandPlus = value;
-            }
-            break;
-          }
-          case 26: {
-            bool? value = _single_frequencyRegulationCtl_codec.Read(input);
-            if (frequencyRegulationCtl_ == null || value != false) {
-              FrequencyRegulationCtl = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_frequencySetPoint_codec.Read(input);
-            if (frequencySetPoint_ == null || value != 0F) {
-              FrequencySetPoint = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_gridFrequencyStableBandMinus_codec.Read(input);
-            if (gridFrequencyStableBandMinus_ == null || value != 0F) {
-              GridFrequencyStableBandMinus = value;
-            }
-            break;
-          }
-          case 50: {
-            float? value = _single_gridFrequencyStableBandPlus_codec.Read(input);
-            if (gridFrequencyStableBandPlus_ == null || value != 0F) {
-              GridFrequencyStableBandPlus = value;
-            }
-            break;
-          }
-          case 58: {
-            float? value = _single_overFrequencyDroop_codec.Read(input);
-            if (overFrequencyDroop_ == null || value != 0F) {
-              OverFrequencyDroop = value;
-            }
-            break;
-          }
-          case 66: {
-            float? value = _single_underFrequencyDroop_codec.Read(input);
-            if (underFrequencyDroop_ == null || value != 0F) {
-              UnderFrequencyDroop = value;
-            }
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            float? value = _single_frequencyDeadBandMinus_codec.Read(ref input);
-            if (frequencyDeadBandMinus_ == null || value != 0F) {
-              FrequencyDeadBandMinus = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_frequencyDeadBandPlus_codec.Read(ref input);
-            if (frequencyDeadBandPlus_ == null || value != 0F) {
-              FrequencyDeadBandPlus = value;
-            }
-            break;
-          }
-          case 26: {
-            bool? value = _single_frequencyRegulationCtl_codec.Read(ref input);
-            if (frequencyRegulationCtl_ == null || value != false) {
-              FrequencyRegulationCtl = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_frequencySetPoint_codec.Read(ref input);
-            if (frequencySetPoint_ == null || value != 0F) {
-              FrequencySetPoint = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_gridFrequencyStableBandMinus_codec.Read(ref input);
-            if (gridFrequencyStableBandMinus_ == null || value != 0F) {
-              GridFrequencyStableBandMinus = value;
-            }
-            break;
-          }
-          case 50: {
-            float? value = _single_gridFrequencyStableBandPlus_codec.Read(ref input);
-            if (gridFrequencyStableBandPlus_ == null || value != 0F) {
-              GridFrequencyStableBandPlus = value;
-            }
-            break;
-          }
-          case 58: {
-            float? value = _single_overFrequencyDroop_codec.Read(ref input);
-            if (overFrequencyDroop_ == null || value != 0F) {
-              OverFrequencyDroop = value;
-            }
-            break;
-          }
-          case 66: {
-            float? value = _single_underFrequencyDroop_codec.Read(ref input);
-            if (underFrequencyDroop_ == null || value != 0F) {
-              UnderFrequencyDroop = value;
-            }
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to maintain power level by charging or discharging
-  /// </summary>
-  public sealed partial class PeakShaving : pb::IMessage<PeakShaving>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<PeakShaving> _parser = new pb::MessageParser<PeakShaving>(() => new PeakShaving());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<PeakShaving> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[7]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public PeakShaving() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public PeakShaving(PeakShaving other) : this() {
-      BaseShavingLimit = other.BaseShavingLimit;
-      PeakShavingCtl = other.PeakShavingCtl;
-      PeakShavingLimit = other.PeakShavingLimit;
-      SocManagementAllowedHighLimit = other.SocManagementAllowedHighLimit;
-      SocManagementAllowedLowLimit = other.SocManagementAllowedLowLimit;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public PeakShaving Clone() {
-      return new PeakShaving(this);
-    }
-
-    /// <summary>Field number for the "baseShavingLimit" field.</summary>
-    public const int BaseShavingLimitFieldNumber = 1;
-    private static readonly pb::FieldCodec<float?> _single_baseShavingLimit_codec = pb::FieldCodec.ForStructWrapper<float>(10);
-    private float? baseShavingLimit_;
-    /// <summary>
-    /// uint/1kW  If the supervised power goes below this limit, the ESS will charge to maintain this limit.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? BaseShavingLimit {
-      get { return baseShavingLimit_; }
-      set {
-        baseShavingLimit_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "peakShavingCtl" field.</summary>
-    public const int PeakShavingCtlFieldNumber = 2;
-    private static readonly pb::FieldCodec<bool?> _single_peakShavingCtl_codec = pb::FieldCodec.ForStructWrapper<bool>(18);
-    private bool? peakShavingCtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? PeakShavingCtl {
-      get { return peakShavingCtl_; }
-      set {
-        peakShavingCtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "peakShavingLimit" field.</summary>
-    public const int PeakShavingLimitFieldNumber = 3;
-    private static readonly pb::FieldCodec<float?> _single_peakShavingLimit_codec = pb::FieldCodec.ForStructWrapper<float>(26);
-    private float? peakShavingLimit_;
-    /// <summary>
-    /// uint/1kW  If the supervised power goes above this limit, the ESS will discharge to maintain this
-    /// limit.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? PeakShavingLimit {
-      get { return peakShavingLimit_; }
-      set {
-        peakShavingLimit_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socManagementAllowedHighLimit" field.</summary>
-    public const int SocManagementAllowedHighLimitFieldNumber = 4;
-    private static readonly pb::FieldCodec<float?> _single_socManagementAllowedHighLimit_codec = pb::FieldCodec.ForStructWrapper<float>(34);
-    private float? socManagementAllowedHighLimit_;
-    /// <summary>
-    /// uint/1kW  If the supervised power is between the band defined by these two limits then SOC
-    /// management is allowed.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocManagementAllowedHighLimit {
-      get { return socManagementAllowedHighLimit_; }
-      set {
-        socManagementAllowedHighLimit_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socManagementAllowedLowLimit" field.</summary>
-    public const int SocManagementAllowedLowLimitFieldNumber = 5;
-    private static readonly pb::FieldCodec<float?> _single_socManagementAllowedLowLimit_codec = pb::FieldCodec.ForStructWrapper<float>(42);
-    private float? socManagementAllowedLowLimit_;
-    /// <summary>
-    /// uint/1kW  If the supervised power is between the band defined by these two limits then SOC
-    /// management is allowed.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocManagementAllowedLowLimit {
-      get { return socManagementAllowedLowLimit_; }
-      set {
-        socManagementAllowedLowLimit_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as PeakShaving);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(PeakShaving other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(BaseShavingLimit, other.BaseShavingLimit)) return false;
-      if (PeakShavingCtl != other.PeakShavingCtl) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(PeakShavingLimit, other.PeakShavingLimit)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocManagementAllowedHighLimit, other.SocManagementAllowedHighLimit)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocManagementAllowedLowLimit, other.SocManagementAllowedLowLimit)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (baseShavingLimit_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(BaseShavingLimit);
-      if (peakShavingCtl_ != null) hash ^= PeakShavingCtl.GetHashCode();
-      if (peakShavingLimit_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(PeakShavingLimit);
-      if (socManagementAllowedHighLimit_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocManagementAllowedHighLimit);
-      if (socManagementAllowedLowLimit_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocManagementAllowedLowLimit);
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (baseShavingLimit_ != null) {
-        _single_baseShavingLimit_codec.WriteTagAndValue(output, BaseShavingLimit);
-      }
-      if (peakShavingCtl_ != null) {
-        _single_peakShavingCtl_codec.WriteTagAndValue(output, PeakShavingCtl);
-      }
-      if (peakShavingLimit_ != null) {
-        _single_peakShavingLimit_codec.WriteTagAndValue(output, PeakShavingLimit);
-      }
-      if (socManagementAllowedHighLimit_ != null) {
-        _single_socManagementAllowedHighLimit_codec.WriteTagAndValue(output, SocManagementAllowedHighLimit);
-      }
-      if (socManagementAllowedLowLimit_ != null) {
-        _single_socManagementAllowedLowLimit_codec.WriteTagAndValue(output, SocManagementAllowedLowLimit);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (baseShavingLimit_ != null) {
-        _single_baseShavingLimit_codec.WriteTagAndValue(ref output, BaseShavingLimit);
-      }
-      if (peakShavingCtl_ != null) {
-        _single_peakShavingCtl_codec.WriteTagAndValue(ref output, PeakShavingCtl);
-      }
-      if (peakShavingLimit_ != null) {
-        _single_peakShavingLimit_codec.WriteTagAndValue(ref output, PeakShavingLimit);
-      }
-      if (socManagementAllowedHighLimit_ != null) {
-        _single_socManagementAllowedHighLimit_codec.WriteTagAndValue(ref output, SocManagementAllowedHighLimit);
-      }
-      if (socManagementAllowedLowLimit_ != null) {
-        _single_socManagementAllowedLowLimit_codec.WriteTagAndValue(ref output, SocManagementAllowedLowLimit);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (baseShavingLimit_ != null) {
-        size += _single_baseShavingLimit_codec.CalculateSizeWithTag(BaseShavingLimit);
-      }
-      if (peakShavingCtl_ != null) {
-        size += _single_peakShavingCtl_codec.CalculateSizeWithTag(PeakShavingCtl);
-      }
-      if (peakShavingLimit_ != null) {
-        size += _single_peakShavingLimit_codec.CalculateSizeWithTag(PeakShavingLimit);
-      }
-      if (socManagementAllowedHighLimit_ != null) {
-        size += _single_socManagementAllowedHighLimit_codec.CalculateSizeWithTag(SocManagementAllowedHighLimit);
-      }
-      if (socManagementAllowedLowLimit_ != null) {
-        size += _single_socManagementAllowedLowLimit_codec.CalculateSizeWithTag(SocManagementAllowedLowLimit);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(PeakShaving other) {
-      if (other == null) {
-        return;
-      }
-      if (other.baseShavingLimit_ != null) {
-        if (baseShavingLimit_ == null || other.BaseShavingLimit != 0F) {
-          BaseShavingLimit = other.BaseShavingLimit;
-        }
-      }
-      if (other.peakShavingCtl_ != null) {
-        if (peakShavingCtl_ == null || other.PeakShavingCtl != false) {
-          PeakShavingCtl = other.PeakShavingCtl;
-        }
-      }
-      if (other.peakShavingLimit_ != null) {
-        if (peakShavingLimit_ == null || other.PeakShavingLimit != 0F) {
-          PeakShavingLimit = other.PeakShavingLimit;
-        }
-      }
-      if (other.socManagementAllowedHighLimit_ != null) {
-        if (socManagementAllowedHighLimit_ == null || other.SocManagementAllowedHighLimit != 0F) {
-          SocManagementAllowedHighLimit = other.SocManagementAllowedHighLimit;
-        }
-      }
-      if (other.socManagementAllowedLowLimit_ != null) {
-        if (socManagementAllowedLowLimit_ == null || other.SocManagementAllowedLowLimit != 0F) {
-          SocManagementAllowedLowLimit = other.SocManagementAllowedLowLimit;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            float? value = _single_baseShavingLimit_codec.Read(input);
-            if (baseShavingLimit_ == null || value != 0F) {
-              BaseShavingLimit = value;
-            }
-            break;
-          }
-          case 18: {
-            bool? value = _single_peakShavingCtl_codec.Read(input);
-            if (peakShavingCtl_ == null || value != false) {
-              PeakShavingCtl = value;
-            }
-            break;
-          }
-          case 26: {
-            float? value = _single_peakShavingLimit_codec.Read(input);
-            if (peakShavingLimit_ == null || value != 0F) {
-              PeakShavingLimit = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_socManagementAllowedHighLimit_codec.Read(input);
-            if (socManagementAllowedHighLimit_ == null || value != 0F) {
-              SocManagementAllowedHighLimit = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_socManagementAllowedLowLimit_codec.Read(input);
-            if (socManagementAllowedLowLimit_ == null || value != 0F) {
-              SocManagementAllowedLowLimit = value;
-            }
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            float? value = _single_baseShavingLimit_codec.Read(ref input);
-            if (baseShavingLimit_ == null || value != 0F) {
-              BaseShavingLimit = value;
-            }
-            break;
-          }
-          case 18: {
-            bool? value = _single_peakShavingCtl_codec.Read(ref input);
-            if (peakShavingCtl_ == null || value != false) {
-              PeakShavingCtl = value;
-            }
-            break;
-          }
-          case 26: {
-            float? value = _single_peakShavingLimit_codec.Read(ref input);
-            if (peakShavingLimit_ == null || value != 0F) {
-              PeakShavingLimit = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_socManagementAllowedHighLimit_codec.Read(ref input);
-            if (socManagementAllowedHighLimit_ == null || value != 0F) {
-              SocManagementAllowedHighLimit = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_socManagementAllowedLowLimit_codec.Read(ref input);
-            if (socManagementAllowedLowLimit_ == null || value != 0F) {
-              SocManagementAllowedLowLimit = value;
-            }
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to shut down ESS if SOC exceeds high or low limits.
-  /// </summary>
-  public sealed partial class SocLimit : pb::IMessage<SocLimit>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<SocLimit> _parser = new pb::MessageParser<SocLimit>(() => new SocLimit());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<SocLimit> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[8]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public SocLimit() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public SocLimit(SocLimit other) : this() {
-      SocHighLimit = other.SocHighLimit;
-      SocHighLimitHysteresis = other.SocHighLimitHysteresis;
-      SocLimitCtl = other.SocLimitCtl;
-      SocLowLimit = other.SocLowLimit;
-      SocLowLimitHysteresis = other.SocLowLimitHysteresis;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public SocLimit Clone() {
-      return new SocLimit(this);
-    }
-
-    /// <summary>Field number for the "socHighLimit" field.</summary>
-    public const int SocHighLimitFieldNumber = 1;
-    private static readonly pb::FieldCodec<float?> _single_socHighLimit_codec = pb::FieldCodec.ForStructWrapper<float>(10);
-    private float? socHighLimit_;
-    /// <summary>
-    /// uint/1%  These limits define the operational range of the battery. If a lineup reaches the SOC
-    /// high limit, the inverter’s output is reduced to 0. Charging is then blocked until the hysteresis is
-    /// overcome. The same logic applies to the SOC low limit, except that after the ramp down is complete,
-    /// discharging is blocked until the hysteresis is overcome.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocHighLimit {
-      get { return socHighLimit_; }
-      set {
-        socHighLimit_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socHighLimitHysteresis" field.</summary>
-    public const int SocHighLimitHysteresisFieldNumber = 2;
-    private static readonly pb::FieldCodec<float?> _single_socHighLimitHysteresis_codec = pb::FieldCodec.ForStructWrapper<float>(18);
-    private float? socHighLimitHysteresis_;
-    /// <summary>
-    /// uint/1%  These limits define the operational range of the battery. If a lineup reaches the SOC
-    /// high limit, the inverter’s output is reduced to 0. Charging is then blocked until the hysteresis is
-    /// overcome. The same logic applies to the SOC low limit, except that after the ramp down is complete,
-    /// discharging is blocked until the hysteresis is overcome.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocHighLimitHysteresis {
-      get { return socHighLimitHysteresis_; }
-      set {
-        socHighLimitHysteresis_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socLimitCtl" field.</summary>
-    public const int SocLimitCtlFieldNumber = 3;
-    private static readonly pb::FieldCodec<bool?> _single_socLimitCtl_codec = pb::FieldCodec.ForStructWrapper<bool>(26);
-    private bool? socLimitCtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? SocLimitCtl {
-      get { return socLimitCtl_; }
-      set {
-        socLimitCtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socLowLimit" field.</summary>
-    public const int SocLowLimitFieldNumber = 4;
-    private static readonly pb::FieldCodec<float?> _single_socLowLimit_codec = pb::FieldCodec.ForStructWrapper<float>(34);
-    private float? socLowLimit_;
-    /// <summary>
-    /// uint/1%  These limits define the operational range of the battery. If a lineup reaches the SOC
-    /// high limit, the inverter’s output is reduced to 0. Charging is then blocked until the hysteresis is
-    /// overcome. The same logic applies to the SOC low limit, except that after the ramp down is complete,
-    /// discharging is blocked until the hysteresis is overcome.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocLowLimit {
-      get { return socLowLimit_; }
-      set {
-        socLowLimit_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socLowLimitHysteresis" field.</summary>
-    public const int SocLowLimitHysteresisFieldNumber = 5;
-    private static readonly pb::FieldCodec<float?> _single_socLowLimitHysteresis_codec = pb::FieldCodec.ForStructWrapper<float>(42);
-    private float? socLowLimitHysteresis_;
-    /// <summary>
-    /// uint/1%  These hysteresis define the release conditions for the block charge or discharge
-    /// initiated by the SOC limits.For example, assume a SOC low limit of 10% and a SOC low limit
-    /// hysteresis of 2% and that discharging is blocked because the batteries SOC reached the SOC low
-    /// limit, discharging will only be allowed again after the battery’s SOC reaches 13%.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocLowLimitHysteresis {
-      get { return socLowLimitHysteresis_; }
-      set {
-        socLowLimitHysteresis_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as SocLimit);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(SocLimit other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocHighLimit, other.SocHighLimit)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocHighLimitHysteresis, other.SocHighLimitHysteresis)) return false;
-      if (SocLimitCtl != other.SocLimitCtl) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocLowLimit, other.SocLowLimit)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocLowLimitHysteresis, other.SocLowLimitHysteresis)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (socHighLimit_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocHighLimit);
-      if (socHighLimitHysteresis_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocHighLimitHysteresis);
-      if (socLimitCtl_ != null) hash ^= SocLimitCtl.GetHashCode();
-      if (socLowLimit_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocLowLimit);
-      if (socLowLimitHysteresis_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocLowLimitHysteresis);
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (socHighLimit_ != null) {
-        _single_socHighLimit_codec.WriteTagAndValue(output, SocHighLimit);
-      }
-      if (socHighLimitHysteresis_ != null) {
-        _single_socHighLimitHysteresis_codec.WriteTagAndValue(output, SocHighLimitHysteresis);
-      }
-      if (socLimitCtl_ != null) {
-        _single_socLimitCtl_codec.WriteTagAndValue(output, SocLimitCtl);
-      }
-      if (socLowLimit_ != null) {
-        _single_socLowLimit_codec.WriteTagAndValue(output, SocLowLimit);
-      }
-      if (socLowLimitHysteresis_ != null) {
-        _single_socLowLimitHysteresis_codec.WriteTagAndValue(output, SocLowLimitHysteresis);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (socHighLimit_ != null) {
-        _single_socHighLimit_codec.WriteTagAndValue(ref output, SocHighLimit);
-      }
-      if (socHighLimitHysteresis_ != null) {
-        _single_socHighLimitHysteresis_codec.WriteTagAndValue(ref output, SocHighLimitHysteresis);
-      }
-      if (socLimitCtl_ != null) {
-        _single_socLimitCtl_codec.WriteTagAndValue(ref output, SocLimitCtl);
-      }
-      if (socLowLimit_ != null) {
-        _single_socLowLimit_codec.WriteTagAndValue(ref output, SocLowLimit);
-      }
-      if (socLowLimitHysteresis_ != null) {
-        _single_socLowLimitHysteresis_codec.WriteTagAndValue(ref output, SocLowLimitHysteresis);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (socHighLimit_ != null) {
-        size += _single_socHighLimit_codec.CalculateSizeWithTag(SocHighLimit);
-      }
-      if (socHighLimitHysteresis_ != null) {
-        size += _single_socHighLimitHysteresis_codec.CalculateSizeWithTag(SocHighLimitHysteresis);
-      }
-      if (socLimitCtl_ != null) {
-        size += _single_socLimitCtl_codec.CalculateSizeWithTag(SocLimitCtl);
-      }
-      if (socLowLimit_ != null) {
-        size += _single_socLowLimit_codec.CalculateSizeWithTag(SocLowLimit);
-      }
-      if (socLowLimitHysteresis_ != null) {
-        size += _single_socLowLimitHysteresis_codec.CalculateSizeWithTag(SocLowLimitHysteresis);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(SocLimit other) {
-      if (other == null) {
-        return;
-      }
-      if (other.socHighLimit_ != null) {
-        if (socHighLimit_ == null || other.SocHighLimit != 0F) {
-          SocHighLimit = other.SocHighLimit;
-        }
-      }
-      if (other.socHighLimitHysteresis_ != null) {
-        if (socHighLimitHysteresis_ == null || other.SocHighLimitHysteresis != 0F) {
-          SocHighLimitHysteresis = other.SocHighLimitHysteresis;
-        }
-      }
-      if (other.socLimitCtl_ != null) {
-        if (socLimitCtl_ == null || other.SocLimitCtl != false) {
-          SocLimitCtl = other.SocLimitCtl;
-        }
-      }
-      if (other.socLowLimit_ != null) {
-        if (socLowLimit_ == null || other.SocLowLimit != 0F) {
-          SocLowLimit = other.SocLowLimit;
-        }
-      }
-      if (other.socLowLimitHysteresis_ != null) {
-        if (socLowLimitHysteresis_ == null || other.SocLowLimitHysteresis != 0F) {
-          SocLowLimitHysteresis = other.SocLowLimitHysteresis;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            float? value = _single_socHighLimit_codec.Read(input);
-            if (socHighLimit_ == null || value != 0F) {
-              SocHighLimit = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_socHighLimitHysteresis_codec.Read(input);
-            if (socHighLimitHysteresis_ == null || value != 0F) {
-              SocHighLimitHysteresis = value;
-            }
-            break;
-          }
-          case 26: {
-            bool? value = _single_socLimitCtl_codec.Read(input);
-            if (socLimitCtl_ == null || value != false) {
-              SocLimitCtl = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_socLowLimit_codec.Read(input);
-            if (socLowLimit_ == null || value != 0F) {
-              SocLowLimit = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_socLowLimitHysteresis_codec.Read(input);
-            if (socLowLimitHysteresis_ == null || value != 0F) {
-              SocLowLimitHysteresis = value;
-            }
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            float? value = _single_socHighLimit_codec.Read(ref input);
-            if (socHighLimit_ == null || value != 0F) {
-              SocHighLimit = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_socHighLimitHysteresis_codec.Read(ref input);
-            if (socHighLimitHysteresis_ == null || value != 0F) {
-              SocHighLimitHysteresis = value;
-            }
-            break;
-          }
-          case 26: {
-            bool? value = _single_socLimitCtl_codec.Read(ref input);
-            if (socLimitCtl_ == null || value != false) {
-              SocLimitCtl = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_socLowLimit_codec.Read(ref input);
-            if (socLowLimit_ == null || value != 0F) {
-              SocLowLimit = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_socLowLimitHysteresis_codec.Read(ref input);
-            if (socLowLimitHysteresis_ == null || value != 0F) {
-              SocLowLimitHysteresis = value;
-            }
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to maintain SOC within dead bands
-  /// </summary>
-  public sealed partial class SOCManagement : pb::IMessage<SOCManagement>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<SOCManagement> _parser = new pb::MessageParser<SOCManagement>(() => new SOCManagement());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<SOCManagement> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[9]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public SOCManagement() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public SOCManagement(SOCManagement other) : this() {
-      SocDeadBandMinus = other.SocDeadBandMinus;
-      SocDeadBandPlus = other.SocDeadBandPlus;
-      SocManagementCtl = other.SocManagementCtl;
-      SocPowerSetPoint = other.SocPowerSetPoint;
-      SocSetPoint = other.SocSetPoint;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public SOCManagement Clone() {
-      return new SOCManagement(this);
-    }
-
-    /// <summary>Field number for the "socDeadBandMinus" field.</summary>
-    public const int SocDeadBandMinusFieldNumber = 1;
-    private static readonly pb::FieldCodec<float?> _single_socDeadBandMinus_codec = pb::FieldCodec.ForStructWrapper<float>(10);
-    private float? socDeadBandMinus_;
-    /// <summary>
-    /// uint/1%  Define a dead band (DB) around the SOC set point. When the battery SOC goes outside the
-    /// dead band, the SOC management executes and bring the SOC back to the set point. Upper DB = set point
-    /// + dead band plus Lower DB = set point – dead band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocDeadBandMinus {
-      get { return socDeadBandMinus_; }
-      set {
-        socDeadBandMinus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socDeadBandPlus" field.</summary>
-    public const int SocDeadBandPlusFieldNumber = 2;
-    private static readonly pb::FieldCodec<float?> _single_socDeadBandPlus_codec = pb::FieldCodec.ForStructWrapper<float>(18);
-    private float? socDeadBandPlus_;
-    /// <summary>
-    /// uint/1%  Define a dead band (DB) around the SOC set point. When the battery SOC goes outside the
-    /// dead band, the SOC management executes and bring the SOC back to the set point. Upper DB = set point
-    /// + dead band plus Lower DB = set point – dead band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocDeadBandPlus {
-      get { return socDeadBandPlus_; }
-      set {
-        socDeadBandPlus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socManagementCtl" field.</summary>
-    public const int SocManagementCtlFieldNumber = 3;
-    private static readonly pb::FieldCodec<bool?> _single_socManagementCtl_codec = pb::FieldCodec.ForStructWrapper<bool>(26);
-    private bool? socManagementCtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? SocManagementCtl {
-      get { return socManagementCtl_; }
-      set {
-        socManagementCtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socPowerSetPoint" field.</summary>
-    public const int SocPowerSetPointFieldNumber = 4;
-    private static readonly pb::FieldCodec<float?> _single_socPowerSetPoint_codec = pb::FieldCodec.ForStructWrapper<float>(34);
-    private float? socPowerSetPoint_;
-    /// <summary>
-    /// uint/1kW  Set point used for SOC maintenance
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocPowerSetPoint {
-      get { return socPowerSetPoint_; }
-      set {
-        socPowerSetPoint_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "socSetPoint" field.</summary>
-    public const int SocSetPointFieldNumber = 5;
-    private static readonly pb::FieldCodec<float?> _single_socSetPoint_codec = pb::FieldCodec.ForStructWrapper<float>(42);
-    private float? socSetPoint_;
-    /// <summary>
-    /// uint/1%  SOC Target in percentage (%).
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? SocSetPoint {
-      get { return socSetPoint_; }
-      set {
-        socSetPoint_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as SOCManagement);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(SOCManagement other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocDeadBandMinus, other.SocDeadBandMinus)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocDeadBandPlus, other.SocDeadBandPlus)) return false;
-      if (SocManagementCtl != other.SocManagementCtl) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocPowerSetPoint, other.SocPowerSetPoint)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(SocSetPoint, other.SocSetPoint)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (socDeadBandMinus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocDeadBandMinus);
-      if (socDeadBandPlus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocDeadBandPlus);
-      if (socManagementCtl_ != null) hash ^= SocManagementCtl.GetHashCode();
-      if (socPowerSetPoint_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocPowerSetPoint);
-      if (socSetPoint_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(SocSetPoint);
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (socDeadBandMinus_ != null) {
-        _single_socDeadBandMinus_codec.WriteTagAndValue(output, SocDeadBandMinus);
-      }
-      if (socDeadBandPlus_ != null) {
-        _single_socDeadBandPlus_codec.WriteTagAndValue(output, SocDeadBandPlus);
-      }
-      if (socManagementCtl_ != null) {
-        _single_socManagementCtl_codec.WriteTagAndValue(output, SocManagementCtl);
-      }
-      if (socPowerSetPoint_ != null) {
-        _single_socPowerSetPoint_codec.WriteTagAndValue(output, SocPowerSetPoint);
-      }
-      if (socSetPoint_ != null) {
-        _single_socSetPoint_codec.WriteTagAndValue(output, SocSetPoint);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (socDeadBandMinus_ != null) {
-        _single_socDeadBandMinus_codec.WriteTagAndValue(ref output, SocDeadBandMinus);
-      }
-      if (socDeadBandPlus_ != null) {
-        _single_socDeadBandPlus_codec.WriteTagAndValue(ref output, SocDeadBandPlus);
-      }
-      if (socManagementCtl_ != null) {
-        _single_socManagementCtl_codec.WriteTagAndValue(ref output, SocManagementCtl);
-      }
-      if (socPowerSetPoint_ != null) {
-        _single_socPowerSetPoint_codec.WriteTagAndValue(ref output, SocPowerSetPoint);
-      }
-      if (socSetPoint_ != null) {
-        _single_socSetPoint_codec.WriteTagAndValue(ref output, SocSetPoint);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (socDeadBandMinus_ != null) {
-        size += _single_socDeadBandMinus_codec.CalculateSizeWithTag(SocDeadBandMinus);
-      }
-      if (socDeadBandPlus_ != null) {
-        size += _single_socDeadBandPlus_codec.CalculateSizeWithTag(SocDeadBandPlus);
-      }
-      if (socManagementCtl_ != null) {
-        size += _single_socManagementCtl_codec.CalculateSizeWithTag(SocManagementCtl);
-      }
-      if (socPowerSetPoint_ != null) {
-        size += _single_socPowerSetPoint_codec.CalculateSizeWithTag(SocPowerSetPoint);
-      }
-      if (socSetPoint_ != null) {
-        size += _single_socSetPoint_codec.CalculateSizeWithTag(SocSetPoint);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(SOCManagement other) {
-      if (other == null) {
-        return;
-      }
-      if (other.socDeadBandMinus_ != null) {
-        if (socDeadBandMinus_ == null || other.SocDeadBandMinus != 0F) {
-          SocDeadBandMinus = other.SocDeadBandMinus;
-        }
-      }
-      if (other.socDeadBandPlus_ != null) {
-        if (socDeadBandPlus_ == null || other.SocDeadBandPlus != 0F) {
-          SocDeadBandPlus = other.SocDeadBandPlus;
-        }
-      }
-      if (other.socManagementCtl_ != null) {
-        if (socManagementCtl_ == null || other.SocManagementCtl != false) {
-          SocManagementCtl = other.SocManagementCtl;
-        }
-      }
-      if (other.socPowerSetPoint_ != null) {
-        if (socPowerSetPoint_ == null || other.SocPowerSetPoint != 0F) {
-          SocPowerSetPoint = other.SocPowerSetPoint;
-        }
-      }
-      if (other.socSetPoint_ != null) {
-        if (socSetPoint_ == null || other.SocSetPoint != 0F) {
-          SocSetPoint = other.SocSetPoint;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            float? value = _single_socDeadBandMinus_codec.Read(input);
-            if (socDeadBandMinus_ == null || value != 0F) {
-              SocDeadBandMinus = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_socDeadBandPlus_codec.Read(input);
-            if (socDeadBandPlus_ == null || value != 0F) {
-              SocDeadBandPlus = value;
-            }
-            break;
-          }
-          case 26: {
-            bool? value = _single_socManagementCtl_codec.Read(input);
-            if (socManagementCtl_ == null || value != false) {
-              SocManagementCtl = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_socPowerSetPoint_codec.Read(input);
-            if (socPowerSetPoint_ == null || value != 0F) {
-              SocPowerSetPoint = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_socSetPoint_codec.Read(input);
-            if (socSetPoint_ == null || value != 0F) {
-              SocSetPoint = value;
-            }
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            float? value = _single_socDeadBandMinus_codec.Read(ref input);
-            if (socDeadBandMinus_ == null || value != 0F) {
-              SocDeadBandMinus = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_socDeadBandPlus_codec.Read(ref input);
-            if (socDeadBandPlus_ == null || value != 0F) {
-              SocDeadBandPlus = value;
-            }
-            break;
-          }
-          case 26: {
-            bool? value = _single_socManagementCtl_codec.Read(ref input);
-            if (socManagementCtl_ == null || value != false) {
-              SocManagementCtl = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_socPowerSetPoint_codec.Read(ref input);
-            if (socPowerSetPoint_ == null || value != 0F) {
-              SocPowerSetPoint = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_socSetPoint_codec.Read(ref input);
-            if (socSetPoint_ == null || value != 0F) {
-              SocSetPoint = value;
-            }
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// Voltage regulation function
-  /// </summary>
-  public sealed partial class VoltageRegulation : pb::IMessage<VoltageRegulation>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<VoltageRegulation> _parser = new pb::MessageParser<VoltageRegulation>(() => new VoltageRegulation());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<VoltageRegulation> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[10]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltageRegulation() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltageRegulation(VoltageRegulation other) : this() {
-      OverVoltageDroop = other.OverVoltageDroop;
-      UnderVoltageDroop = other.UnderVoltageDroop;
-      VoltageDeadBandMinus = other.VoltageDeadBandMinus;
-      VoltageDeadBandPlus = other.VoltageDeadBandPlus;
-      VoltageSetPoint = other.VoltageSetPoint;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltageRegulation Clone() {
-      return new VoltageRegulation(this);
-    }
-
-    /// <summary>Field number for the "overVoltageDroop" field.</summary>
-    public const int OverVoltageDroopFieldNumber = 1;
-    private static readonly pb::FieldCodec<float?> _single_overVoltageDroop_codec = pb::FieldCodec.ForStructWrapper<float>(10);
-    private float? overVoltageDroop_;
-    /// <summary>
-    /// uint/0.1%  The droops define the reaction of the PCS to under/over voltage events. A droop of 1%
-    /// means that the PCS will output 100% power if the voltage is 1% of the nominal voltage away from the
-    /// upper or lower dead band. The minimum droop value possible is 0.8%.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? OverVoltageDroop {
-      get { return overVoltageDroop_; }
-      set {
-        overVoltageDroop_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "underVoltageDroop" field.</summary>
-    public const int UnderVoltageDroopFieldNumber = 2;
-    private static readonly pb::FieldCodec<float?> _single_underVoltageDroop_codec = pb::FieldCodec.ForStructWrapper<float>(18);
-    private float? underVoltageDroop_;
-    /// <summary>
-    /// uint/0.1%  The droops define the reaction of the PCS to under/over voltage events. A droop of 1%
-    /// means that the PCS will output 100% power if the voltage is 1% of the nominal voltage away from the
-    /// upper or lower dead band. The minimum droop value possible is 0.8%.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? UnderVoltageDroop {
-      get { return underVoltageDroop_; }
-      set {
-        underVoltageDroop_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "voltageDeadBandMinus" field.</summary>
-    public const int VoltageDeadBandMinusFieldNumber = 3;
-    private static readonly pb::FieldCodec<float?> _single_voltageDeadBandMinus_codec = pb::FieldCodec.ForStructWrapper<float>(26);
-    private float? voltageDeadBandMinus_;
-    /// <summary>
-    /// uint/0.1V  Voltage regulation is performed when the grid voltage goes beyond the dead bands. The
-    /// dead bands are defined as follows: Upper DB = voltage set point + dead band plus Lower DB = voltage
-    /// set point – dead band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? VoltageDeadBandMinus {
-      get { return voltageDeadBandMinus_; }
-      set {
-        voltageDeadBandMinus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "voltageDeadBandPlus" field.</summary>
-    public const int VoltageDeadBandPlusFieldNumber = 4;
-    private static readonly pb::FieldCodec<float?> _single_voltageDeadBandPlus_codec = pb::FieldCodec.ForStructWrapper<float>(34);
-    private float? voltageDeadBandPlus_;
-    /// <summary>
-    /// uint/0.1V  Voltage regulation is performed when the grid voltage goes beyond the dead bands. The
-    /// dead bands are defined as follows: Upper DB = voltage set point + dead band plus Lower DB = voltage
-    /// set point – dead band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? VoltageDeadBandPlus {
-      get { return voltageDeadBandPlus_; }
-      set {
-        voltageDeadBandPlus_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "voltageSetPoint" field.</summary>
-    public const int VoltageSetPointFieldNumber = 5;
-    private static readonly pb::FieldCodec<float?> _single_voltageSetPoint_codec = pb::FieldCodec.ForStructWrapper<float>(42);
-    private float? voltageSetPoint_;
-    /// <summary>
-    /// uint/0.1V  Other modes of operation, such as peak shaving, smoothing or SOC management may
-    /// operate if the grid frequency is within the stable band. Upper stable band = frequency set point +
-    /// band plus Lower stable band = frequency set point – band minus
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? VoltageSetPoint {
-      get { return voltageSetPoint_; }
-      set {
-        voltageSetPoint_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as VoltageRegulation);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(VoltageRegulation other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(OverVoltageDroop, other.OverVoltageDroop)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(UnderVoltageDroop, other.UnderVoltageDroop)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(VoltageDeadBandMinus, other.VoltageDeadBandMinus)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(VoltageDeadBandPlus, other.VoltageDeadBandPlus)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(VoltageSetPoint, other.VoltageSetPoint)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (overVoltageDroop_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(OverVoltageDroop);
-      if (underVoltageDroop_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(UnderVoltageDroop);
-      if (voltageDeadBandMinus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(VoltageDeadBandMinus);
-      if (voltageDeadBandPlus_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(VoltageDeadBandPlus);
-      if (voltageSetPoint_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(VoltageSetPoint);
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (overVoltageDroop_ != null) {
-        _single_overVoltageDroop_codec.WriteTagAndValue(output, OverVoltageDroop);
-      }
-      if (underVoltageDroop_ != null) {
-        _single_underVoltageDroop_codec.WriteTagAndValue(output, UnderVoltageDroop);
-      }
-      if (voltageDeadBandMinus_ != null) {
-        _single_voltageDeadBandMinus_codec.WriteTagAndValue(output, VoltageDeadBandMinus);
-      }
-      if (voltageDeadBandPlus_ != null) {
-        _single_voltageDeadBandPlus_codec.WriteTagAndValue(output, VoltageDeadBandPlus);
-      }
-      if (voltageSetPoint_ != null) {
-        _single_voltageSetPoint_codec.WriteTagAndValue(output, VoltageSetPoint);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (overVoltageDroop_ != null) {
-        _single_overVoltageDroop_codec.WriteTagAndValue(ref output, OverVoltageDroop);
-      }
-      if (underVoltageDroop_ != null) {
-        _single_underVoltageDroop_codec.WriteTagAndValue(ref output, UnderVoltageDroop);
-      }
-      if (voltageDeadBandMinus_ != null) {
-        _single_voltageDeadBandMinus_codec.WriteTagAndValue(ref output, VoltageDeadBandMinus);
-      }
-      if (voltageDeadBandPlus_ != null) {
-        _single_voltageDeadBandPlus_codec.WriteTagAndValue(ref output, VoltageDeadBandPlus);
-      }
-      if (voltageSetPoint_ != null) {
-        _single_voltageSetPoint_codec.WriteTagAndValue(ref output, VoltageSetPoint);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (overVoltageDroop_ != null) {
-        size += _single_overVoltageDroop_codec.CalculateSizeWithTag(OverVoltageDroop);
-      }
-      if (underVoltageDroop_ != null) {
-        size += _single_underVoltageDroop_codec.CalculateSizeWithTag(UnderVoltageDroop);
-      }
-      if (voltageDeadBandMinus_ != null) {
-        size += _single_voltageDeadBandMinus_codec.CalculateSizeWithTag(VoltageDeadBandMinus);
-      }
-      if (voltageDeadBandPlus_ != null) {
-        size += _single_voltageDeadBandPlus_codec.CalculateSizeWithTag(VoltageDeadBandPlus);
-      }
-      if (voltageSetPoint_ != null) {
-        size += _single_voltageSetPoint_codec.CalculateSizeWithTag(VoltageSetPoint);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(VoltageRegulation other) {
-      if (other == null) {
-        return;
-      }
-      if (other.overVoltageDroop_ != null) {
-        if (overVoltageDroop_ == null || other.OverVoltageDroop != 0F) {
-          OverVoltageDroop = other.OverVoltageDroop;
-        }
-      }
-      if (other.underVoltageDroop_ != null) {
-        if (underVoltageDroop_ == null || other.UnderVoltageDroop != 0F) {
-          UnderVoltageDroop = other.UnderVoltageDroop;
-        }
-      }
-      if (other.voltageDeadBandMinus_ != null) {
-        if (voltageDeadBandMinus_ == null || other.VoltageDeadBandMinus != 0F) {
-          VoltageDeadBandMinus = other.VoltageDeadBandMinus;
-        }
-      }
-      if (other.voltageDeadBandPlus_ != null) {
-        if (voltageDeadBandPlus_ == null || other.VoltageDeadBandPlus != 0F) {
-          VoltageDeadBandPlus = other.VoltageDeadBandPlus;
-        }
-      }
-      if (other.voltageSetPoint_ != null) {
-        if (voltageSetPoint_ == null || other.VoltageSetPoint != 0F) {
-          VoltageSetPoint = other.VoltageSetPoint;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            float? value = _single_overVoltageDroop_codec.Read(input);
-            if (overVoltageDroop_ == null || value != 0F) {
-              OverVoltageDroop = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_underVoltageDroop_codec.Read(input);
-            if (underVoltageDroop_ == null || value != 0F) {
-              UnderVoltageDroop = value;
-            }
-            break;
-          }
-          case 26: {
-            float? value = _single_voltageDeadBandMinus_codec.Read(input);
-            if (voltageDeadBandMinus_ == null || value != 0F) {
-              VoltageDeadBandMinus = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_voltageDeadBandPlus_codec.Read(input);
-            if (voltageDeadBandPlus_ == null || value != 0F) {
-              VoltageDeadBandPlus = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_voltageSetPoint_codec.Read(input);
-            if (voltageSetPoint_ == null || value != 0F) {
-              VoltageSetPoint = value;
-            }
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            float? value = _single_overVoltageDroop_codec.Read(ref input);
-            if (overVoltageDroop_ == null || value != 0F) {
-              OverVoltageDroop = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_underVoltageDroop_codec.Read(ref input);
-            if (underVoltageDroop_ == null || value != 0F) {
-              UnderVoltageDroop = value;
-            }
-            break;
-          }
-          case 26: {
-            float? value = _single_voltageDeadBandMinus_codec.Read(ref input);
-            if (voltageDeadBandMinus_ == null || value != 0F) {
-              VoltageDeadBandMinus = value;
-            }
-            break;
-          }
-          case 34: {
-            float? value = _single_voltageDeadBandPlus_codec.Read(ref input);
-            if (voltageDeadBandPlus_ == null || value != 0F) {
-              VoltageDeadBandPlus = value;
-            }
-            break;
-          }
-          case 42: {
-            float? value = _single_voltageSetPoint_codec.Read(ref input);
-            if (voltageSetPoint_ == null || value != 0F) {
-              VoltageSetPoint = value;
-            }
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to maintain voltage within droop dead bands.
-  /// </summary>
-  public sealed partial class VoltageDroop : pb::IMessage<VoltageDroop>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<VoltageDroop> _parser = new pb::MessageParser<VoltageDroop>(() => new VoltageDroop());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<VoltageDroop> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[11]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltageDroop() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltageDroop(VoltageDroop other) : this() {
-      VoltageDroopCtl = other.VoltageDroopCtl;
-      voltageRegulation_ = other.voltageRegulation_ != null ? other.voltageRegulation_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltageDroop Clone() {
-      return new VoltageDroop(this);
-    }
-
-    /// <summary>Field number for the "voltageDroopCtl" field.</summary>
-    public const int VoltageDroopCtlFieldNumber = 1;
-    private static readonly pb::FieldCodec<bool?> _single_voltageDroopCtl_codec = pb::FieldCodec.ForStructWrapper<bool>(10);
-    private bool? voltageDroopCtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? VoltageDroopCtl {
-      get { return voltageDroopCtl_; }
-      set {
-        voltageDroopCtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "voltageRegulation" field.</summary>
-    public const int VoltageRegulationFieldNumber = 2;
-    private global::openfmb.essmodule.VoltageRegulation voltageRegulation_;
-    /// <summary>
-    /// Voltage regulation
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.VoltageRegulation VoltageRegulation {
-      get { return voltageRegulation_; }
-      set {
-        voltageRegulation_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as VoltageDroop);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(VoltageDroop other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (VoltageDroopCtl != other.VoltageDroopCtl) return false;
-      if (!object.Equals(VoltageRegulation, other.VoltageRegulation)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (voltageDroopCtl_ != null) hash ^= VoltageDroopCtl.GetHashCode();
-      if (voltageRegulation_ != null) hash ^= VoltageRegulation.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (voltageDroopCtl_ != null) {
-        _single_voltageDroopCtl_codec.WriteTagAndValue(output, VoltageDroopCtl);
-      }
-      if (voltageRegulation_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(VoltageRegulation);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (voltageDroopCtl_ != null) {
-        _single_voltageDroopCtl_codec.WriteTagAndValue(ref output, VoltageDroopCtl);
-      }
-      if (voltageRegulation_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(VoltageRegulation);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (voltageDroopCtl_ != null) {
-        size += _single_voltageDroopCtl_codec.CalculateSizeWithTag(VoltageDroopCtl);
-      }
-      if (voltageRegulation_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(VoltageRegulation);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(VoltageDroop other) {
-      if (other == null) {
-        return;
-      }
-      if (other.voltageDroopCtl_ != null) {
-        if (voltageDroopCtl_ == null || other.VoltageDroopCtl != false) {
-          VoltageDroopCtl = other.VoltageDroopCtl;
-        }
-      }
-      if (other.voltageRegulation_ != null) {
-        if (voltageRegulation_ == null) {
-          VoltageRegulation = new global::openfmb.essmodule.VoltageRegulation();
-        }
-        VoltageRegulation.MergeFrom(other.VoltageRegulation);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            bool? value = _single_voltageDroopCtl_codec.Read(input);
-            if (voltageDroopCtl_ == null || value != false) {
-              VoltageDroopCtl = value;
-            }
-            break;
-          }
-          case 18: {
-            if (voltageRegulation_ == null) {
-              VoltageRegulation = new global::openfmb.essmodule.VoltageRegulation();
-            }
-            input.ReadMessage(VoltageRegulation);
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            bool? value = _single_voltageDroopCtl_codec.Read(ref input);
-            if (voltageDroopCtl_ == null || value != false) {
-              VoltageDroopCtl = value;
-            }
-            break;
-          }
-          case 18: {
-            if (voltageRegulation_ == null) {
-              VoltageRegulation = new global::openfmb.essmodule.VoltageRegulation();
-            }
-            input.ReadMessage(VoltageRegulation);
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to maintain voltage within dead bands.
-  /// </summary>
-  public sealed partial class VoltagePI : pb::IMessage<VoltagePI>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<VoltagePI> _parser = new pb::MessageParser<VoltagePI>(() => new VoltagePI());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<VoltagePI> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[12]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltagePI() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltagePI(VoltagePI other) : this() {
-      VoltagePICtl = other.VoltagePICtl;
-      voltageRegulation_ = other.voltageRegulation_ != null ? other.voltageRegulation_.Clone() : null;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public VoltagePI Clone() {
-      return new VoltagePI(this);
-    }
-
-    /// <summary>Field number for the "voltagePICtl" field.</summary>
-    public const int VoltagePICtlFieldNumber = 1;
-    private static readonly pb::FieldCodec<bool?> _single_voltagePICtl_codec = pb::FieldCodec.ForStructWrapper<bool>(10);
-    private bool? voltagePICtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? VoltagePICtl {
-      get { return voltagePICtl_; }
-      set {
-        voltagePICtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "voltageRegulation" field.</summary>
-    public const int VoltageRegulationFieldNumber = 2;
-    private global::openfmb.essmodule.VoltageRegulation voltageRegulation_;
-    /// <summary>
-    /// Voltage regulation
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.VoltageRegulation VoltageRegulation {
-      get { return voltageRegulation_; }
-      set {
-        voltageRegulation_ = value;
-      }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as VoltagePI);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(VoltagePI other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (VoltagePICtl != other.VoltagePICtl) return false;
-      if (!object.Equals(VoltageRegulation, other.VoltageRegulation)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (voltagePICtl_ != null) hash ^= VoltagePICtl.GetHashCode();
-      if (voltageRegulation_ != null) hash ^= VoltageRegulation.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (voltagePICtl_ != null) {
-        _single_voltagePICtl_codec.WriteTagAndValue(output, VoltagePICtl);
-      }
-      if (voltageRegulation_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(VoltageRegulation);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (voltagePICtl_ != null) {
-        _single_voltagePICtl_codec.WriteTagAndValue(ref output, VoltagePICtl);
-      }
-      if (voltageRegulation_ != null) {
-        output.WriteRawTag(18);
-        output.WriteMessage(VoltageRegulation);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (voltagePICtl_ != null) {
-        size += _single_voltagePICtl_codec.CalculateSizeWithTag(VoltagePICtl);
-      }
-      if (voltageRegulation_ != null) {
-        size += 1 + pb::CodedOutputStream.ComputeMessageSize(VoltageRegulation);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(VoltagePI other) {
-      if (other == null) {
-        return;
-      }
-      if (other.voltagePICtl_ != null) {
-        if (voltagePICtl_ == null || other.VoltagePICtl != false) {
-          VoltagePICtl = other.VoltagePICtl;
-        }
-      }
-      if (other.voltageRegulation_ != null) {
-        if (voltageRegulation_ == null) {
-          VoltageRegulation = new global::openfmb.essmodule.VoltageRegulation();
-        }
-        VoltageRegulation.MergeFrom(other.VoltageRegulation);
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            bool? value = _single_voltagePICtl_codec.Read(input);
-            if (voltagePICtl_ == null || value != false) {
-              VoltagePICtl = value;
-            }
-            break;
-          }
-          case 18: {
-            if (voltageRegulation_ == null) {
-              VoltageRegulation = new global::openfmb.essmodule.VoltageRegulation();
-            }
-            input.ReadMessage(VoltageRegulation);
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            bool? value = _single_voltagePICtl_codec.Read(ref input);
-            if (voltagePICtl_ == null || value != false) {
-              VoltagePICtl = value;
-            }
-            break;
-          }
-          case 18: {
-            if (voltageRegulation_ == null) {
-              VoltageRegulation = new global::openfmb.essmodule.VoltageRegulation();
-            }
-            input.ReadMessage(VoltageRegulation);
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// ESS inverter high level function to reduce (smooth) charging or discharging rate of change.
-  /// </summary>
-  public sealed partial class CapacityFirming : pb::IMessage<CapacityFirming>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<CapacityFirming> _parser = new pb::MessageParser<CapacityFirming>(() => new CapacityFirming());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<CapacityFirming> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[13]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public CapacityFirming() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public CapacityFirming(CapacityFirming other) : this() {
-      CapacityFirmingCtl = other.CapacityFirmingCtl;
-      LimitNegativeDpDt = other.LimitNegativeDpDt;
-      LimitPositiveDpDt = other.LimitPositiveDpDt;
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public CapacityFirming Clone() {
-      return new CapacityFirming(this);
-    }
-
-    /// <summary>Field number for the "capacityFirmingCtl" field.</summary>
-    public const int CapacityFirmingCtlFieldNumber = 1;
-    private static readonly pb::FieldCodec<bool?> _single_capacityFirmingCtl_codec = pb::FieldCodec.ForStructWrapper<bool>(10);
-    private bool? capacityFirmingCtl_;
-    /// <summary>
-    /// Control value (TRUE or FALSE)
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool? CapacityFirmingCtl {
-      get { return capacityFirmingCtl_; }
-      set {
-        capacityFirmingCtl_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "limitNegative_dp_dt" field.</summary>
-    public const int LimitNegativeDpDtFieldNumber = 2;
-    private static readonly pb::FieldCodec<float?> _single_limitNegativeDpDt_codec = pb::FieldCodec.ForStructWrapper<float>(18);
-    private float? limitNegativeDpDt_;
-    /// <summary>
-    /// uint/1kW/min  If the supervised power increases at a rate higher that the rate defined by these
-    /// limits, the ESS will discharge/charge at an opposite dp/dt to reduce (smooth) the rate of change at
-    /// the PCC
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? LimitNegativeDpDt {
-      get { return limitNegativeDpDt_; }
-      set {
-        limitNegativeDpDt_ = value;
-      }
-    }
-
-
-    /// <summary>Field number for the "limitPositive_dp_dt" field.</summary>
-    public const int LimitPositiveDpDtFieldNumber = 3;
-    private static readonly pb::FieldCodec<float?> _single_limitPositiveDpDt_codec = pb::FieldCodec.ForStructWrapper<float>(26);
-    private float? limitPositiveDpDt_;
-    /// <summary>
-    /// uint/1kW/min  If the supervised power increases at a rate higher that the rate defined by these
-    /// limits, the ESS will discharge/charge at an opposite dp/dt to reduce (smooth) the rate of change at
-    /// the PCC
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float? LimitPositiveDpDt {
-      get { return limitPositiveDpDt_; }
-      set {
-        limitPositiveDpDt_ = value;
-      }
-    }
-
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as CapacityFirming);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(CapacityFirming other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (CapacityFirmingCtl != other.CapacityFirmingCtl) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(LimitNegativeDpDt, other.LimitNegativeDpDt)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.Equals(LimitPositiveDpDt, other.LimitPositiveDpDt)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (capacityFirmingCtl_ != null) hash ^= CapacityFirmingCtl.GetHashCode();
-      if (limitNegativeDpDt_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(LimitNegativeDpDt);
-      if (limitPositiveDpDt_ != null) hash ^= pbc::ProtobufEqualityComparers.BitwiseNullableSingleEqualityComparer.GetHashCode(LimitPositiveDpDt);
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (capacityFirmingCtl_ != null) {
-        _single_capacityFirmingCtl_codec.WriteTagAndValue(output, CapacityFirmingCtl);
-      }
-      if (limitNegativeDpDt_ != null) {
-        _single_limitNegativeDpDt_codec.WriteTagAndValue(output, LimitNegativeDpDt);
-      }
-      if (limitPositiveDpDt_ != null) {
-        _single_limitPositiveDpDt_codec.WriteTagAndValue(output, LimitPositiveDpDt);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (capacityFirmingCtl_ != null) {
-        _single_capacityFirmingCtl_codec.WriteTagAndValue(ref output, CapacityFirmingCtl);
-      }
-      if (limitNegativeDpDt_ != null) {
-        _single_limitNegativeDpDt_codec.WriteTagAndValue(ref output, LimitNegativeDpDt);
-      }
-      if (limitPositiveDpDt_ != null) {
-        _single_limitPositiveDpDt_codec.WriteTagAndValue(ref output, LimitPositiveDpDt);
-      }
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (capacityFirmingCtl_ != null) {
-        size += _single_capacityFirmingCtl_codec.CalculateSizeWithTag(CapacityFirmingCtl);
-      }
-      if (limitNegativeDpDt_ != null) {
-        size += _single_limitNegativeDpDt_codec.CalculateSizeWithTag(LimitNegativeDpDt);
-      }
-      if (limitPositiveDpDt_ != null) {
-        size += _single_limitPositiveDpDt_codec.CalculateSizeWithTag(LimitPositiveDpDt);
-      }
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(CapacityFirming other) {
-      if (other == null) {
-        return;
-      }
-      if (other.capacityFirmingCtl_ != null) {
-        if (capacityFirmingCtl_ == null || other.CapacityFirmingCtl != false) {
-          CapacityFirmingCtl = other.CapacityFirmingCtl;
-        }
-      }
-      if (other.limitNegativeDpDt_ != null) {
-        if (limitNegativeDpDt_ == null || other.LimitNegativeDpDt != 0F) {
-          LimitNegativeDpDt = other.LimitNegativeDpDt;
-        }
-      }
-      if (other.limitPositiveDpDt_ != null) {
-        if (limitPositiveDpDt_ == null || other.LimitPositiveDpDt != 0F) {
-          LimitPositiveDpDt = other.LimitPositiveDpDt;
-        }
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            bool? value = _single_capacityFirmingCtl_codec.Read(input);
-            if (capacityFirmingCtl_ == null || value != false) {
-              CapacityFirmingCtl = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_limitNegativeDpDt_codec.Read(input);
-            if (limitNegativeDpDt_ == null || value != 0F) {
-              LimitNegativeDpDt = value;
-            }
-            break;
-          }
-          case 26: {
-            float? value = _single_limitPositiveDpDt_codec.Read(input);
-            if (limitPositiveDpDt_ == null || value != 0F) {
-              LimitPositiveDpDt = value;
-            }
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            bool? value = _single_capacityFirmingCtl_codec.Read(ref input);
-            if (capacityFirmingCtl_ == null || value != false) {
-              CapacityFirmingCtl = value;
-            }
-            break;
-          }
-          case 18: {
-            float? value = _single_limitNegativeDpDt_codec.Read(ref input);
-            if (limitNegativeDpDt_ == null || value != 0F) {
-              LimitNegativeDpDt = value;
-            }
-            break;
-          }
-          case 26: {
-            float? value = _single_limitPositiveDpDt_codec.Read(ref input);
-            if (limitPositiveDpDt_ == null || value != 0F) {
-              LimitPositiveDpDt = value;
-            }
             break;
           }
         }
@@ -5271,6 +2305,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS inverter high level functions.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSFunction : pb::IMessage<ESSFunction>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5285,7 +2320,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[14]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[6]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5323,13 +2358,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "capacityFirming" field.</summary>
     public const int CapacityFirmingFieldNumber = 1;
-    private global::openfmb.essmodule.CapacityFirming capacityFirming_;
+    private global::openfmb.commonmodule.CapacityFirming capacityFirming_;
     /// <summary>
     /// ESS inverter high level function to reduce (smooth) charging or discharging rate of change.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.CapacityFirming CapacityFirming {
+    public global::openfmb.commonmodule.CapacityFirming CapacityFirming {
       get { return capacityFirming_; }
       set {
         capacityFirming_ = value;
@@ -5338,13 +2373,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "frequencyRegulation" field.</summary>
     public const int FrequencyRegulationFieldNumber = 2;
-    private global::openfmb.essmodule.FrequencyRegulation frequencyRegulation_;
+    private global::openfmb.commonmodule.FrequencyRegulation frequencyRegulation_;
     /// <summary>
     /// ESS inverter high level function to maintain frequency within dead bands.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.FrequencyRegulation FrequencyRegulation {
+    public global::openfmb.commonmodule.FrequencyRegulation FrequencyRegulation {
       get { return frequencyRegulation_; }
       set {
         frequencyRegulation_ = value;
@@ -5353,13 +2388,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "peakShaving" field.</summary>
     public const int PeakShavingFieldNumber = 3;
-    private global::openfmb.essmodule.PeakShaving peakShaving_;
+    private global::openfmb.commonmodule.PeakShaving peakShaving_;
     /// <summary>
     /// ESS inverter high level function to maintain power level by charging or discharging
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.PeakShaving PeakShaving {
+    public global::openfmb.commonmodule.PeakShaving PeakShaving {
       get { return peakShaving_; }
       set {
         peakShaving_ = value;
@@ -5368,13 +2403,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "socLimit" field.</summary>
     public const int SocLimitFieldNumber = 4;
-    private global::openfmb.essmodule.SocLimit socLimit_;
+    private global::openfmb.commonmodule.SocLimit socLimit_;
     /// <summary>
     /// ESS inverter high level function to shut down ESS if SOC exceeds high or low limits.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.SocLimit SocLimit {
+    public global::openfmb.commonmodule.SocLimit SocLimit {
       get { return socLimit_; }
       set {
         socLimit_ = value;
@@ -5383,13 +2418,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "socManagement" field.</summary>
     public const int SocManagementFieldNumber = 5;
-    private global::openfmb.essmodule.SOCManagement socManagement_;
+    private global::openfmb.commonmodule.SOCManagement socManagement_;
     /// <summary>
     /// ESS inverter high level function to maintain SOC within dead bands
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.SOCManagement SocManagement {
+    public global::openfmb.commonmodule.SOCManagement SocManagement {
       get { return socManagement_; }
       set {
         socManagement_ = value;
@@ -5398,13 +2433,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "voltageDroop" field.</summary>
     public const int VoltageDroopFieldNumber = 6;
-    private global::openfmb.essmodule.VoltageDroop voltageDroop_;
+    private global::openfmb.commonmodule.VoltageDroop voltageDroop_;
     /// <summary>
     /// ESS inverter high level function to maintain voltage within droop dead bands.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.VoltageDroop VoltageDroop {
+    public global::openfmb.commonmodule.VoltageDroop VoltageDroop {
       get { return voltageDroop_; }
       set {
         voltageDroop_ = value;
@@ -5413,13 +2448,13 @@ namespace openfmb.essmodule {
 
     /// <summary>Field number for the "voltagePI" field.</summary>
     public const int VoltagePIFieldNumber = 7;
-    private global::openfmb.essmodule.VoltagePI voltagePI_;
+    private global::openfmb.commonmodule.VoltagePI voltagePI_;
     /// <summary>
     /// ESS inverter high level function to maintain voltage within dead bands.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::openfmb.essmodule.VoltagePI VoltagePI {
+    public global::openfmb.commonmodule.VoltagePI VoltagePI {
       get { return voltagePI_; }
       set {
         voltagePI_ = value;
@@ -5591,43 +2626,43 @@ namespace openfmb.essmodule {
       }
       if (other.capacityFirming_ != null) {
         if (capacityFirming_ == null) {
-          CapacityFirming = new global::openfmb.essmodule.CapacityFirming();
+          CapacityFirming = new global::openfmb.commonmodule.CapacityFirming();
         }
         CapacityFirming.MergeFrom(other.CapacityFirming);
       }
       if (other.frequencyRegulation_ != null) {
         if (frequencyRegulation_ == null) {
-          FrequencyRegulation = new global::openfmb.essmodule.FrequencyRegulation();
+          FrequencyRegulation = new global::openfmb.commonmodule.FrequencyRegulation();
         }
         FrequencyRegulation.MergeFrom(other.FrequencyRegulation);
       }
       if (other.peakShaving_ != null) {
         if (peakShaving_ == null) {
-          PeakShaving = new global::openfmb.essmodule.PeakShaving();
+          PeakShaving = new global::openfmb.commonmodule.PeakShaving();
         }
         PeakShaving.MergeFrom(other.PeakShaving);
       }
       if (other.socLimit_ != null) {
         if (socLimit_ == null) {
-          SocLimit = new global::openfmb.essmodule.SocLimit();
+          SocLimit = new global::openfmb.commonmodule.SocLimit();
         }
         SocLimit.MergeFrom(other.SocLimit);
       }
       if (other.socManagement_ != null) {
         if (socManagement_ == null) {
-          SocManagement = new global::openfmb.essmodule.SOCManagement();
+          SocManagement = new global::openfmb.commonmodule.SOCManagement();
         }
         SocManagement.MergeFrom(other.SocManagement);
       }
       if (other.voltageDroop_ != null) {
         if (voltageDroop_ == null) {
-          VoltageDroop = new global::openfmb.essmodule.VoltageDroop();
+          VoltageDroop = new global::openfmb.commonmodule.VoltageDroop();
         }
         VoltageDroop.MergeFrom(other.VoltageDroop);
       }
       if (other.voltagePI_ != null) {
         if (voltagePI_ == null) {
-          VoltagePI = new global::openfmb.essmodule.VoltagePI();
+          VoltagePI = new global::openfmb.commonmodule.VoltagePI();
         }
         VoltagePI.MergeFrom(other.VoltagePI);
       }
@@ -5642,55 +2677,59 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
           case 10: {
             if (capacityFirming_ == null) {
-              CapacityFirming = new global::openfmb.essmodule.CapacityFirming();
+              CapacityFirming = new global::openfmb.commonmodule.CapacityFirming();
             }
             input.ReadMessage(CapacityFirming);
             break;
           }
           case 18: {
             if (frequencyRegulation_ == null) {
-              FrequencyRegulation = new global::openfmb.essmodule.FrequencyRegulation();
+              FrequencyRegulation = new global::openfmb.commonmodule.FrequencyRegulation();
             }
             input.ReadMessage(FrequencyRegulation);
             break;
           }
           case 26: {
             if (peakShaving_ == null) {
-              PeakShaving = new global::openfmb.essmodule.PeakShaving();
+              PeakShaving = new global::openfmb.commonmodule.PeakShaving();
             }
             input.ReadMessage(PeakShaving);
             break;
           }
           case 34: {
             if (socLimit_ == null) {
-              SocLimit = new global::openfmb.essmodule.SocLimit();
+              SocLimit = new global::openfmb.commonmodule.SocLimit();
             }
             input.ReadMessage(SocLimit);
             break;
           }
           case 42: {
             if (socManagement_ == null) {
-              SocManagement = new global::openfmb.essmodule.SOCManagement();
+              SocManagement = new global::openfmb.commonmodule.SOCManagement();
             }
             input.ReadMessage(SocManagement);
             break;
           }
           case 50: {
             if (voltageDroop_ == null) {
-              VoltageDroop = new global::openfmb.essmodule.VoltageDroop();
+              VoltageDroop = new global::openfmb.commonmodule.VoltageDroop();
             }
             input.ReadMessage(VoltageDroop);
             break;
           }
           case 58: {
             if (voltagePI_ == null) {
-              VoltagePI = new global::openfmb.essmodule.VoltagePI();
+              VoltagePI = new global::openfmb.commonmodule.VoltagePI();
             }
             input.ReadMessage(VoltagePI);
             break;
@@ -5706,55 +2745,59 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
           case 10: {
             if (capacityFirming_ == null) {
-              CapacityFirming = new global::openfmb.essmodule.CapacityFirming();
+              CapacityFirming = new global::openfmb.commonmodule.CapacityFirming();
             }
             input.ReadMessage(CapacityFirming);
             break;
           }
           case 18: {
             if (frequencyRegulation_ == null) {
-              FrequencyRegulation = new global::openfmb.essmodule.FrequencyRegulation();
+              FrequencyRegulation = new global::openfmb.commonmodule.FrequencyRegulation();
             }
             input.ReadMessage(FrequencyRegulation);
             break;
           }
           case 26: {
             if (peakShaving_ == null) {
-              PeakShaving = new global::openfmb.essmodule.PeakShaving();
+              PeakShaving = new global::openfmb.commonmodule.PeakShaving();
             }
             input.ReadMessage(PeakShaving);
             break;
           }
           case 34: {
             if (socLimit_ == null) {
-              SocLimit = new global::openfmb.essmodule.SocLimit();
+              SocLimit = new global::openfmb.commonmodule.SocLimit();
             }
             input.ReadMessage(SocLimit);
             break;
           }
           case 42: {
             if (socManagement_ == null) {
-              SocManagement = new global::openfmb.essmodule.SOCManagement();
+              SocManagement = new global::openfmb.commonmodule.SOCManagement();
             }
             input.ReadMessage(SocManagement);
             break;
           }
           case 50: {
             if (voltageDroop_ == null) {
-              VoltageDroop = new global::openfmb.essmodule.VoltageDroop();
+              VoltageDroop = new global::openfmb.commonmodule.VoltageDroop();
             }
             input.ReadMessage(VoltageDroop);
             break;
           }
           case 58: {
             if (voltagePI_ == null) {
-              VoltagePI = new global::openfmb.essmodule.VoltagePI();
+              VoltagePI = new global::openfmb.commonmodule.VoltagePI();
             }
             input.ReadMessage(VoltagePI);
             break;
@@ -5769,6 +2812,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSPoint : pb::IMessage<ESSPoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5783,7 +2827,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[15]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6525,7 +3569,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -6666,7 +3714,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -6806,6 +3858,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCurvePoint : pb::IMessage<ESSCurvePoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6820,7 +3873,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[16]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[8]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7002,7 +4055,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7031,7 +4088,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7059,6 +4120,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSCSG : pb::IMessage<ESSCSG>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7073,7 +4135,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[17]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7206,7 +4268,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7225,7 +4291,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7243,6 +4313,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// OpenFMB specialization for control schedule using:  LN: Schedule   Name: FSCH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSControlScheduleFSCH : pb::IMessage<ESSControlScheduleFSCH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7257,7 +4328,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[18]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7404,7 +4475,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7426,7 +4501,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7447,6 +4526,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Specialized 61850 FSCC class.  LN: Schedule controller   Name: FSCC
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class EssControlFSCC : pb::IMessage<EssControlFSCC>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7461,7 +4541,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[19]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7643,7 +4723,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7672,7 +4756,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7700,6 +4788,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS control class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSControl : pb::IMessage<ESSControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7714,7 +4803,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[20]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7931,7 +5020,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7967,7 +5060,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8002,6 +5099,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSControlProfile : pb::IMessage<ESSControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8016,7 +5114,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[21]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8233,7 +5331,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8269,7 +5371,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8304,6 +5410,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// OpenFMB specialization for cap bank discrete control:
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSDiscreteControlDBAT : pb::IMessage<ESSDiscreteControlDBAT>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8318,7 +5425,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[22]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8500,7 +5607,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8529,7 +5640,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8557,6 +5672,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Cap bank discrete control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSDiscreteControl : pb::IMessage<ESSDiscreteControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8571,7 +5687,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[23]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8788,7 +5904,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8824,7 +5944,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8860,6 +5984,7 @@ namespace openfmb.essmodule {
   /// Cap bank discrete control profile.  Instructs an end device (or an end device group) to perform
   /// a specified action.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSDiscreteControlProfile : pb::IMessage<ESSDiscreteControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8874,7 +5999,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[24]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9091,7 +6216,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9127,7 +6256,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9162,6 +6295,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Specialized 61850 ZBAT class  LN: Battery   Name: ZBAT
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class EssEventZBAT : pb::IMessage<EssEventZBAT>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9176,7 +6310,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[25]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9568,7 +6702,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9639,7 +6777,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9709,6 +6851,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSPointStatus : pb::IMessage<ESSPointStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9723,7 +6866,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[26]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10638,7 +7781,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -10814,7 +7961,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -10989,6 +8140,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSEventAndStatusZGEN : pb::IMessage<ESSEventAndStatusZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -11003,7 +8155,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[27]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11028,6 +8180,7 @@ namespace openfmb.essmodule {
       dynamicTest_ = other.dynamicTest_ != null ? other.dynamicTest_.Clone() : null;
       emgStop_ = other.emgStop_ != null ? other.emgStop_.Clone() : null;
       gnSynSt_ = other.gnSynSt_ != null ? other.gnSynSt_.Clone() : null;
+      alrm_ = other.alrm_ != null ? other.alrm_.Clone() : null;
       pointStatus_ = other.pointStatus_ != null ? other.pointStatus_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -11113,8 +8266,23 @@ namespace openfmb.essmodule {
       }
     }
 
+    /// <summary>Field number for the "Alrm" field.</summary>
+    public const int AlrmFieldNumber = 6;
+    private global::openfmb.commonmodule.Optional_AlrmKind alrm_;
+    /// <summary>
+    /// DC Power On/Off Status; True = DC power on
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.Optional_AlrmKind Alrm {
+      get { return alrm_; }
+      set {
+        alrm_ = value;
+      }
+    }
+
     /// <summary>Field number for the "PointStatus" field.</summary>
-    public const int PointStatusFieldNumber = 6;
+    public const int PointStatusFieldNumber = 7;
     private global::openfmb.essmodule.ESSPointStatus pointStatus_;
     /// <summary>
     /// Point status
@@ -11148,6 +8316,7 @@ namespace openfmb.essmodule {
       if (!object.Equals(DynamicTest, other.DynamicTest)) return false;
       if (!object.Equals(EmgStop, other.EmgStop)) return false;
       if (!object.Equals(GnSynSt, other.GnSynSt)) return false;
+      if (!object.Equals(Alrm, other.Alrm)) return false;
       if (!object.Equals(PointStatus, other.PointStatus)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -11161,6 +8330,7 @@ namespace openfmb.essmodule {
       if (dynamicTest_ != null) hash ^= DynamicTest.GetHashCode();
       if (emgStop_ != null) hash ^= EmgStop.GetHashCode();
       if (gnSynSt_ != null) hash ^= GnSynSt.GetHashCode();
+      if (alrm_ != null) hash ^= Alrm.GetHashCode();
       if (pointStatus_ != null) hash ^= PointStatus.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -11200,8 +8370,12 @@ namespace openfmb.essmodule {
         output.WriteRawTag(42);
         output.WriteMessage(GnSynSt);
       }
-      if (pointStatus_ != null) {
+      if (alrm_ != null) {
         output.WriteRawTag(50);
+        output.WriteMessage(Alrm);
+      }
+      if (pointStatus_ != null) {
+        output.WriteRawTag(58);
         output.WriteMessage(PointStatus);
       }
       if (_unknownFields != null) {
@@ -11234,8 +8408,12 @@ namespace openfmb.essmodule {
         output.WriteRawTag(42);
         output.WriteMessage(GnSynSt);
       }
-      if (pointStatus_ != null) {
+      if (alrm_ != null) {
         output.WriteRawTag(50);
+        output.WriteMessage(Alrm);
+      }
+      if (pointStatus_ != null) {
+        output.WriteRawTag(58);
         output.WriteMessage(PointStatus);
       }
       if (_unknownFields != null) {
@@ -11262,6 +8440,9 @@ namespace openfmb.essmodule {
       }
       if (gnSynSt_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(GnSynSt);
+      }
+      if (alrm_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Alrm);
       }
       if (pointStatus_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(PointStatus);
@@ -11308,6 +8489,12 @@ namespace openfmb.essmodule {
         }
         GnSynSt.MergeFrom(other.GnSynSt);
       }
+      if (other.alrm_ != null) {
+        if (alrm_ == null) {
+          Alrm = new global::openfmb.commonmodule.Optional_AlrmKind();
+        }
+        Alrm.MergeFrom(other.Alrm);
+      }
       if (other.pointStatus_ != null) {
         if (pointStatus_ == null) {
           PointStatus = new global::openfmb.essmodule.ESSPointStatus();
@@ -11325,7 +8512,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -11365,6 +8556,13 @@ namespace openfmb.essmodule {
             break;
           }
           case 50: {
+            if (alrm_ == null) {
+              Alrm = new global::openfmb.commonmodule.Optional_AlrmKind();
+            }
+            input.ReadMessage(Alrm);
+            break;
+          }
+          case 58: {
             if (pointStatus_ == null) {
               PointStatus = new global::openfmb.essmodule.ESSPointStatus();
             }
@@ -11382,7 +8580,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -11422,6 +8624,13 @@ namespace openfmb.essmodule {
             break;
           }
           case 50: {
+            if (alrm_ == null) {
+              Alrm = new global::openfmb.commonmodule.Optional_AlrmKind();
+            }
+            input.ReadMessage(Alrm);
+            break;
+          }
+          case 58: {
             if (pointStatus_ == null) {
               PointStatus = new global::openfmb.essmodule.ESSPointStatus();
             }
@@ -11438,6 +8647,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class for ESS event profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSEventZGEN : pb::IMessage<ESSEventZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -11452,7 +8662,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[28]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11599,7 +8809,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -11621,7 +8835,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -11642,6 +8860,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS event
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSEvent : pb::IMessage<ESSEvent>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -11656,7 +8875,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[29]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11873,7 +9092,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -11909,7 +9132,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -11944,6 +9171,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS event profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSEventProfile : pb::IMessage<ESSEventProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -11958,7 +9186,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[30]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12175,7 +9403,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -12211,7 +9443,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -12246,6 +9482,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS reading value
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSReading : pb::IMessage<ESSReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -12260,7 +9497,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[31]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12284,6 +9521,7 @@ namespace openfmb.essmodule {
       phaseMMTN_ = other.phaseMMTN_ != null ? other.phaseMMTN_.Clone() : null;
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -12353,6 +9591,21 @@ namespace openfmb.essmodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 5;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -12372,6 +9625,7 @@ namespace openfmb.essmodule {
       if (!object.Equals(PhaseMMTN, other.PhaseMMTN)) return false;
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -12383,6 +9637,7 @@ namespace openfmb.essmodule {
       if (phaseMMTN_ != null) hash ^= PhaseMMTN.GetHashCode();
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -12417,6 +9672,10 @@ namespace openfmb.essmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -12443,6 +9702,10 @@ namespace openfmb.essmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -12464,6 +9727,9 @@ namespace openfmb.essmodule {
       }
       if (readingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -12501,6 +9767,12 @@ namespace openfmb.essmodule {
         }
         ReadingMMXU.MergeFrom(other.ReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -12512,7 +9784,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -12544,6 +9820,13 @@ namespace openfmb.essmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -12555,7 +9838,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -12587,6 +9874,13 @@ namespace openfmb.essmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -12597,6 +9891,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSReadingProfile : pb::IMessage<ESSReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -12611,7 +9906,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[32]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12828,7 +10123,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -12864,7 +10163,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -12899,6 +10202,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Specialized 61850 ZBAT
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class EssStatusZBAT : pb::IMessage<EssStatusZBAT>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -12913,7 +10217,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[33]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13270,7 +10574,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -13334,7 +10642,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -13397,6 +10709,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSStatusZGEN : pb::IMessage<ESSStatusZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -13411,7 +10724,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[34]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13558,7 +10871,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -13580,7 +10897,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -13601,6 +10922,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS status
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSStatus : pb::IMessage<ESSStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -13615,7 +10937,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[35]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13832,7 +11154,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -13868,7 +11194,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -13903,6 +11233,7 @@ namespace openfmb.essmodule {
   /// <summary>
   /// ESS status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ESSStatusProfile : pb::IMessage<ESSStatusProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -13917,7 +11248,7 @@ namespace openfmb.essmodule {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[36]; }
+      get { return global::openfmb.essmodule.EssmoduleReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14134,7 +11465,11 @@ namespace openfmb.essmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -14170,7 +11505,11 @@ namespace openfmb.essmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;

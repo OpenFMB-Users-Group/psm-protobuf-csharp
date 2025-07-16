@@ -95,31 +95,32 @@ namespace openfmb.capbankmodule {
             "KAsyHi5jb21tb25tb2R1bGUuRXZlbnRNZXNzYWdlSW5mb0IEgLUYARI7Cgxj",
             "YXBCYW5rRXZlbnQYAiABKAsyGy5jYXBiYW5rbW9kdWxlLkNhcEJhbmtFdmVu",
             "dEIIiLUYAZC1GAESPQoNY2FwQmFua1N5c3RlbRgDIAEoCzIcLmNhcGJhbmtt",
-            "b2R1bGUuQ2FwQmFua1N5c3RlbUIIiLUYAZC1GAE6BMDzGAEiuQIKDkNhcEJh",
+            "b2R1bGUuQ2FwQmFua1N5c3RlbUIIiLUYAZC1GAE6BMDzGAEi6QIKDkNhcEJh",
             "bmtSZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRp",
             "bmcYASABKAsyMC5jb21tb25tb2R1bGUuQ29uZHVjdGluZ0VxdWlwbWVudFRl",
             "cm1pbmFsUmVhZGluZ0IEgLUYARIqCglwaGFzZU1NVE4YAiABKAsyFy5jb21t",
             "b25tb2R1bGUuUGhhc2VNTVROEi4KC3JlYWRpbmdNTVRSGAMgASgLMhkuY29t",
             "bW9ubW9kdWxlLlJlYWRpbmdNTVRSEi4KC3JlYWRpbmdNTVhVGAQgASgLMhku",
             "Y29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVEjcKFHNlY29uZGFyeVJlYWRpbmdN",
-            "TVhVGAUgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVIuEBChVDYXBC",
-            "YW5rUmVhZGluZ1Byb2ZpbGUSQgoScmVhZGluZ01lc3NhZ2VJbmZvGAEgASgL",
-            "MiAuY29tbW9ubW9kdWxlLlJlYWRpbmdNZXNzYWdlSW5mb0IEgLUYARI/Cg5j",
-            "YXBCYW5rUmVhZGluZxgCIAEoCzIdLmNhcGJhbmttb2R1bGUuQ2FwQmFua1Jl",
-            "YWRpbmdCCIi1GAGQtRgBEj0KDWNhcEJhbmtTeXN0ZW0YAyABKAsyHC5jYXBi",
-            "YW5rbW9kdWxlLkNhcEJhbmtTeXN0ZW1CCIi1GAGQtRgBOgTA8xgBIpIBCg1D",
-            "YXBCYW5rU3RhdHVzEjQKC3N0YXR1c1ZhbHVlGAEgASgLMhkuY29tbW9ubW9k",
-            "dWxlLlN0YXR1c1ZhbHVlQgSAtRgBEksKGWNhcEJhbmtFdmVudEFuZFN0YXR1",
-            "c1lQU0gYAiABKAsyKC5jYXBiYW5rbW9kdWxlLkNhcEJhbmtFdmVudEFuZFN0",
-            "YXR1c1lQU0gi3AEKFENhcEJhbmtTdGF0dXNQcm9maWxlEkAKEXN0YXR1c01l",
-            "c3NhZ2VJbmZvGAEgASgLMh8uY29tbW9ubW9kdWxlLlN0YXR1c01lc3NhZ2VJ",
-            "bmZvQgSAtRgBEj0KDWNhcEJhbmtTdGF0dXMYAiABKAsyHC5jYXBiYW5rbW9k",
-            "dWxlLkNhcEJhbmtTdGF0dXNCCIi1GAGQtRgBEj0KDWNhcEJhbmtTeXN0ZW0Y",
-            "AyABKAsyHC5jYXBiYW5rbW9kdWxlLkNhcEJhbmtTeXN0ZW1CCIi1GAGQtRgB",
-            "OgTA8xgBQocBChVvcGVuZm1iLmNhcGJhbmttb2R1bGVQAVpUZ2l0bGFiLmNv",
-            "bS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMtcHJv",
-            "dG9idWYvdjIvb3BlbmZtYi9jYXBiYW5rbW9kdWxlqgIVb3BlbmZtYi5jYXBi",
-            "YW5rbW9kdWxlYgZwcm90bzM="));
+            "TVhVGAUgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVEi4KC3JlYWRp",
+            "bmdNTURDGAYgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTURDIuEBChVD",
+            "YXBCYW5rUmVhZGluZ1Byb2ZpbGUSQgoScmVhZGluZ01lc3NhZ2VJbmZvGAEg",
+            "ASgLMiAuY29tbW9ubW9kdWxlLlJlYWRpbmdNZXNzYWdlSW5mb0IEgLUYARI/",
+            "Cg5jYXBCYW5rUmVhZGluZxgCIAEoCzIdLmNhcGJhbmttb2R1bGUuQ2FwQmFu",
+            "a1JlYWRpbmdCCIi1GAGQtRgBEj0KDWNhcEJhbmtTeXN0ZW0YAyABKAsyHC5j",
+            "YXBiYW5rbW9kdWxlLkNhcEJhbmtTeXN0ZW1CCIi1GAGQtRgBOgTA8xgBIpIB",
+            "Cg1DYXBCYW5rU3RhdHVzEjQKC3N0YXR1c1ZhbHVlGAEgASgLMhkuY29tbW9u",
+            "bW9kdWxlLlN0YXR1c1ZhbHVlQgSAtRgBEksKGWNhcEJhbmtFdmVudEFuZFN0",
+            "YXR1c1lQU0gYAiABKAsyKC5jYXBiYW5rbW9kdWxlLkNhcEJhbmtFdmVudEFu",
+            "ZFN0YXR1c1lQU0gi3AEKFENhcEJhbmtTdGF0dXNQcm9maWxlEkAKEXN0YXR1",
+            "c01lc3NhZ2VJbmZvGAEgASgLMh8uY29tbW9ubW9kdWxlLlN0YXR1c01lc3Nh",
+            "Z2VJbmZvQgSAtRgBEj0KDWNhcEJhbmtTdGF0dXMYAiABKAsyHC5jYXBiYW5r",
+            "bW9kdWxlLkNhcEJhbmtTdGF0dXNCCIi1GAGQtRgBEj0KDWNhcEJhbmtTeXN0",
+            "ZW0YAyABKAsyHC5jYXBiYW5rbW9kdWxlLkNhcEJhbmtTeXN0ZW1CCIi1GAGQ",
+            "tRgBOgTA8xgBQocBChVvcGVuZm1iLmNhcGJhbmttb2R1bGVQAVpUZ2l0bGFi",
+            "LmNvbS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMt",
+            "cHJvdG9idWYvdjIvb3BlbmZtYi9jYXBiYW5rbW9kdWxlqgIVb3BlbmZtYi5j",
+            "YXBiYW5rbW9kdWxlYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -137,7 +138,7 @@ namespace openfmb.capbankmodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankEventAndStatusYPSH), global::openfmb.capbankmodule.CapBankEventAndStatusYPSH.Parser, new[]{ "LogicalNodeForEventAndStatus", "AmpLmt", "CtlMode", "DirRev", "DynamicTest", "Pos", "TempLmt", "VArLmt", "VolLmt" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankEvent), global::openfmb.capbankmodule.CapBankEvent.Parser, new[]{ "EventValue", "CapBankEventAndStatusYPSH" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankEventProfile), global::openfmb.capbankmodule.CapBankEventProfile.Parser, new[]{ "EventMessageInfo", "CapBankEvent", "CapBankSystem" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankReading), global::openfmb.capbankmodule.CapBankReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "SecondaryReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankReading), global::openfmb.capbankmodule.CapBankReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "SecondaryReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankReadingProfile), global::openfmb.capbankmodule.CapBankReadingProfile.Parser, new[]{ "ReadingMessageInfo", "CapBankReading", "CapBankSystem" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankStatus), global::openfmb.capbankmodule.CapBankStatus.Parser, new[]{ "StatusValue", "CapBankEventAndStatusYPSH" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.capbankmodule.CapBankStatusProfile), global::openfmb.capbankmodule.CapBankStatusProfile.Parser, new[]{ "StatusMessageInfo", "CapBankStatus", "CapBankSystem" }, null, null, null, null)
@@ -150,6 +151,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank compensator system
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankSystem : pb::IMessage<CapBankSystem>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -311,7 +313,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -333,7 +339,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -354,6 +364,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// LN: Power cap bank  Name: YPSH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankControlYPSH : pb::IMessage<CapBankControlYPSH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1075,7 +1086,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1209,7 +1224,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1342,6 +1361,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankPoint : pb::IMessage<CapBankPoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1538,7 +1558,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1567,7 +1591,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1595,6 +1623,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankCSG : pb::IMessage<CapBankCSG>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1742,7 +1771,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1761,7 +1794,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1779,6 +1816,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// OpenFMB specialization for control schedule using:  LN: Schedule   Name: FSCH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankControlScheduleFSCH : pb::IMessage<CapBankControlScheduleFSCH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1940,7 +1978,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1962,7 +2004,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1983,6 +2029,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Using 61850 FSCC for cap bank control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankControlFSCC : pb::IMessage<CapBankControlFSCC>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2179,7 +2226,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2208,7 +2259,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2236,6 +2291,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// CapBank control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankControl : pb::IMessage<CapBankControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2467,7 +2523,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2503,7 +2563,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2539,6 +2603,7 @@ namespace openfmb.capbankmodule {
   /// Cap bank control profile.  Instructs an end device (or an end device group) to perform a
   /// specified action.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankControlProfile : pb::IMessage<CapBankControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2770,7 +2835,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2806,7 +2875,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2841,6 +2914,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// OpenFMB specialization for cap bank discrete control:
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankDiscreteControlYPSH : pb::IMessage<CapBankDiscreteControlYPSH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3037,7 +3111,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3066,7 +3144,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3094,6 +3176,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank discrete control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankDiscreteControl : pb::IMessage<CapBankDiscreteControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3325,7 +3408,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3361,7 +3448,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3397,6 +3488,7 @@ namespace openfmb.capbankmodule {
   /// Cap bank discrete control profile.  Instructs an end device (or an end device group) to perform
   /// a specified action.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankDiscreteControlProfile : pb::IMessage<CapBankDiscreteControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3628,7 +3720,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3664,7 +3760,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3699,6 +3799,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// LN: Power cap bank  Name: YPSH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankEventAndStatusYPSH : pb::IMessage<CapBankEventAndStatusYPSH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4140,7 +4241,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4218,7 +4323,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4295,6 +4404,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank event
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankEvent : pb::IMessage<CapBankEvent>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4491,7 +4601,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4520,7 +4634,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4548,6 +4666,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankEventProfile : pb::IMessage<CapBankEventProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4779,7 +4898,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4815,7 +4938,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4850,6 +4977,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank reading value
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankReading : pb::IMessage<CapBankReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4889,6 +5017,7 @@ namespace openfmb.capbankmodule {
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
       secondaryReadingMMXU_ = other.secondaryReadingMMXU_ != null ? other.secondaryReadingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4973,6 +5102,21 @@ namespace openfmb.capbankmodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 6;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -4993,6 +5137,7 @@ namespace openfmb.capbankmodule {
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
       if (!object.Equals(SecondaryReadingMMXU, other.SecondaryReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -5005,6 +5150,7 @@ namespace openfmb.capbankmodule {
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
       if (secondaryReadingMMXU_ != null) hash ^= SecondaryReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -5043,6 +5189,10 @@ namespace openfmb.capbankmodule {
         output.WriteRawTag(42);
         output.WriteMessage(SecondaryReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -5073,6 +5223,10 @@ namespace openfmb.capbankmodule {
         output.WriteRawTag(42);
         output.WriteMessage(SecondaryReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -5097,6 +5251,9 @@ namespace openfmb.capbankmodule {
       }
       if (secondaryReadingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(SecondaryReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -5140,6 +5297,12 @@ namespace openfmb.capbankmodule {
         }
         SecondaryReadingMMXU.MergeFrom(other.SecondaryReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -5151,7 +5314,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5190,6 +5357,13 @@ namespace openfmb.capbankmodule {
             input.ReadMessage(SecondaryReadingMMXU);
             break;
           }
+          case 50: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -5201,7 +5375,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5240,6 +5418,13 @@ namespace openfmb.capbankmodule {
             input.ReadMessage(SecondaryReadingMMXU);
             break;
           }
+          case 50: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -5250,6 +5435,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankReadingProfile : pb::IMessage<CapBankReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5481,7 +5667,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5517,7 +5707,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5552,6 +5746,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank status
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankStatus : pb::IMessage<CapBankStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5748,7 +5943,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5777,7 +5976,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5805,6 +6008,7 @@ namespace openfmb.capbankmodule {
   /// <summary>
   /// Cap bank status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CapBankStatusProfile : pb::IMessage<CapBankStatusProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6036,7 +6240,11 @@ namespace openfmb.capbankmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -6072,7 +6280,11 @@ namespace openfmb.capbankmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;

@@ -25,25 +25,26 @@ namespace openfmb.metermodule {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ch1tZXRlcm1vZHVsZS9tZXRlcm1vZHVsZS5wcm90bxILbWV0ZXJtb2R1bGUa",
-            "CXVtbC5wcm90bxofY29tbW9ubW9kdWxlL2NvbW1vbm1vZHVsZS5wcm90byL+",
-            "AQoMTWV0ZXJSZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5h",
+            "CXVtbC5wcm90bxofY29tbW9ubW9kdWxlL2NvbW1vbm1vZHVsZS5wcm90byKu",
+            "AgoMTWV0ZXJSZWFkaW5nEmIKImNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5h",
             "bFJlYWRpbmcYASABKAsyMC5jb21tb25tb2R1bGUuQ29uZHVjdGluZ0VxdWlw",
             "bWVudFRlcm1pbmFsUmVhZGluZ0IEgLUYARIqCglwaGFzZU1NVE4YAiABKAsy",
             "Fy5jb21tb25tb2R1bGUuUGhhc2VNTVROEi4KC3JlYWRpbmdNTVRSGAMgASgL",
             "MhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVRSEi4KC3JlYWRpbmdNTVhVGAQg",
-            "ASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVIsgBChNNZXRlclJlYWRp",
-            "bmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdlSW5mbxgBIAEoCzIgLmNvbW1v",
-            "bm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1GAESLAoFbWV0ZXIYAiAB",
-            "KAsyEy5jb21tb25tb2R1bGUuTWV0ZXJCCIi1GAGQtRgBEjkKDG1ldGVyUmVh",
-            "ZGluZxgDIAEoCzIZLm1ldGVybW9kdWxlLk1ldGVyUmVhZGluZ0IIiLUYAZC1",
-            "GAE6BMDzGAFCgQEKE29wZW5mbWIubWV0ZXJtb2R1bGVQAVpSZ2l0bGFiLmNv",
-            "bS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMtcHJv",
-            "dG9idWYvdjIvb3BlbmZtYi9tZXRlcm1vZHVsZaoCE29wZW5mbWIubWV0ZXJt",
-            "b2R1bGViBnByb3RvMw=="));
+            "ASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTVhVEi4KC3JlYWRpbmdNTURD",
+            "GAUgASgLMhkuY29tbW9ubW9kdWxlLlJlYWRpbmdNTURDIsgBChNNZXRlclJl",
+            "YWRpbmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdlSW5mbxgBIAEoCzIgLmNv",
+            "bW1vbm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1GAESLAoFbWV0ZXIY",
+            "AiABKAsyEy5jb21tb25tb2R1bGUuTWV0ZXJCCIi1GAGQtRgBEjkKDG1ldGVy",
+            "UmVhZGluZxgDIAEoCzIZLm1ldGVybW9kdWxlLk1ldGVyUmVhZGluZ0IIiLUY",
+            "AZC1GAE6BMDzGAFCgQEKE29wZW5mbWIubWV0ZXJtb2R1bGVQAVpSZ2l0bGFi",
+            "LmNvbS9vcGVuZm1iL3BzbS9vcHMvcHJvdG9idWYvZ28tb3BlbmZtYi1vcHMt",
+            "cHJvdG9idWYvdjIvb3BlbmZtYi9tZXRlcm1vZHVsZaoCE29wZW5mbWIubWV0",
+            "ZXJtb2R1bGViBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReading), global::openfmb.metermodule.MeterReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReading), global::openfmb.metermodule.MeterReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.metermodule.MeterReadingProfile), global::openfmb.metermodule.MeterReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Meter", "MeterReading" }, null, null, null, null)
           }));
     }
@@ -54,6 +55,7 @@ namespace openfmb.metermodule {
   /// <summary>
   /// Resource reading value
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MeterReading : pb::IMessage<MeterReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -92,6 +94,7 @@ namespace openfmb.metermodule {
       phaseMMTN_ = other.phaseMMTN_ != null ? other.phaseMMTN_.Clone() : null;
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -161,6 +164,21 @@ namespace openfmb.metermodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 5;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -180,6 +198,7 @@ namespace openfmb.metermodule {
       if (!object.Equals(PhaseMMTN, other.PhaseMMTN)) return false;
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -191,6 +210,7 @@ namespace openfmb.metermodule {
       if (phaseMMTN_ != null) hash ^= PhaseMMTN.GetHashCode();
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -225,6 +245,10 @@ namespace openfmb.metermodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -251,6 +275,10 @@ namespace openfmb.metermodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -272,6 +300,9 @@ namespace openfmb.metermodule {
       }
       if (readingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -309,6 +340,12 @@ namespace openfmb.metermodule {
         }
         ReadingMMXU.MergeFrom(other.ReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -320,7 +357,11 @@ namespace openfmb.metermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -352,6 +393,13 @@ namespace openfmb.metermodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -363,7 +411,11 @@ namespace openfmb.metermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -395,6 +447,13 @@ namespace openfmb.metermodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -405,6 +464,7 @@ namespace openfmb.metermodule {
   /// <summary>
   /// Resource reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MeterReadingProfile : pb::IMessage<MeterReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -636,7 +696,11 @@ namespace openfmb.metermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -672,7 +736,11 @@ namespace openfmb.metermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;

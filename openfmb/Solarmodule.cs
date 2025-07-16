@@ -151,32 +151,33 @@ namespace openfmb.solarmodule {
             "CzIeLmNvbW1vbm1vZHVsZS5FdmVudE1lc3NhZ2VJbmZvQgSAtRgBEjUKCnNv",
             "bGFyRXZlbnQYAiABKAsyFy5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50QgiItRgB",
             "kLUYARI7Cg1zb2xhckludmVydGVyGAMgASgLMhouc29sYXJtb2R1bGUuU29s",
-            "YXJJbnZlcnRlckIIiLUYAZC1GAE6BMDzGAEi/gEKDFNvbGFyUmVhZGluZxJi",
+            "YXJJbnZlcnRlckIIiLUYAZC1GAE6BMDzGAEirgIKDFNvbGFyUmVhZGluZxJi",
             "CiJjb25kdWN0aW5nRXF1aXBtZW50VGVybWluYWxSZWFkaW5nGAEgASgLMjAu",
             "Y29tbW9ubW9kdWxlLkNvbmR1Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRp",
             "bmdCBIC1GAESKgoJcGhhc2VNTVROGAIgASgLMhcuY29tbW9ubW9kdWxlLlBo",
             "YXNlTU1UThIuCgtyZWFkaW5nTU1UUhgDIAEoCzIZLmNvbW1vbm1vZHVsZS5S",
             "ZWFkaW5nTU1UUhIuCgtyZWFkaW5nTU1YVRgEIAEoCzIZLmNvbW1vbm1vZHVs",
-            "ZS5SZWFkaW5nTU1YVSLXAQoTU29sYXJSZWFkaW5nUHJvZmlsZRJCChJyZWFk",
-            "aW5nTWVzc2FnZUluZm8YASABKAsyIC5jb21tb25tb2R1bGUuUmVhZGluZ01l",
-            "c3NhZ2VJbmZvQgSAtRgBEjsKDXNvbGFySW52ZXJ0ZXIYAiABKAsyGi5zb2xh",
-            "cm1vZHVsZS5Tb2xhckludmVydGVyQgiItRgBkLUYARI5Cgxzb2xhclJlYWRp",
-            "bmcYAyABKAsyGS5zb2xhcm1vZHVsZS5Tb2xhclJlYWRpbmdCCIi1GAGQtRgB",
-            "OgTA8xgBIpUBCg9Tb2xhclN0YXR1c1pHRU4SSwoXc29sYXJFdmVudEFuZFN0",
-            "YXR1c1pHRU4YASABKAsyJC5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50QW5kU3Rh",
-            "dHVzWkdFTkIEgLUYARI1CgZHcmlNb2QYAiABKAsyJS5jb21tb25tb2R1bGUu",
-            "RU5HX0dyaWRDb25uZWN0TW9kZUtpbmQiegoLU29sYXJTdGF0dXMSNAoLc3Rh",
-            "dHVzVmFsdWUYASABKAsyGS5jb21tb25tb2R1bGUuU3RhdHVzVmFsdWVCBIC1",
-            "GAESNQoPc29sYXJTdGF0dXNaR0VOGAIgASgLMhwuc29sYXJtb2R1bGUuU29s",
-            "YXJTdGF0dXNaR0VOItIBChJTb2xhclN0YXR1c1Byb2ZpbGUSQAoRc3RhdHVz",
-            "TWVzc2FnZUluZm8YASABKAsyHy5jb21tb25tb2R1bGUuU3RhdHVzTWVzc2Fn",
-            "ZUluZm9CBIC1GAESOwoNc29sYXJJbnZlcnRlchgCIAEoCzIaLnNvbGFybW9k",
-            "dWxlLlNvbGFySW52ZXJ0ZXJCCIi1GAGQtRgBEjcKC3NvbGFyU3RhdHVzGAMg",
-            "ASgLMhguc29sYXJtb2R1bGUuU29sYXJTdGF0dXNCCIi1GAGQtRgBOgTA8xgB",
-            "QoEBChNvcGVuZm1iLnNvbGFybW9kdWxlUAFaUmdpdGxhYi5jb20vb3BlbmZt",
-            "Yi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3RvYnVmL3Yy",
-            "L29wZW5mbWIvc29sYXJtb2R1bGWqAhNvcGVuZm1iLnNvbGFybW9kdWxlYgZw",
-            "cm90bzM="));
+            "ZS5SZWFkaW5nTU1YVRIuCgtyZWFkaW5nTU1EQxgFIAEoCzIZLmNvbW1vbm1v",
+            "ZHVsZS5SZWFkaW5nTU1EQyLXAQoTU29sYXJSZWFkaW5nUHJvZmlsZRJCChJy",
+            "ZWFkaW5nTWVzc2FnZUluZm8YASABKAsyIC5jb21tb25tb2R1bGUuUmVhZGlu",
+            "Z01lc3NhZ2VJbmZvQgSAtRgBEjsKDXNvbGFySW52ZXJ0ZXIYAiABKAsyGi5z",
+            "b2xhcm1vZHVsZS5Tb2xhckludmVydGVyQgiItRgBkLUYARI5Cgxzb2xhclJl",
+            "YWRpbmcYAyABKAsyGS5zb2xhcm1vZHVsZS5Tb2xhclJlYWRpbmdCCIi1GAGQ",
+            "tRgBOgTA8xgBIpUBCg9Tb2xhclN0YXR1c1pHRU4SSwoXc29sYXJFdmVudEFu",
+            "ZFN0YXR1c1pHRU4YASABKAsyJC5zb2xhcm1vZHVsZS5Tb2xhckV2ZW50QW5k",
+            "U3RhdHVzWkdFTkIEgLUYARI1CgZHcmlNb2QYAiABKAsyJS5jb21tb25tb2R1",
+            "bGUuRU5HX0dyaWRDb25uZWN0TW9kZUtpbmQiegoLU29sYXJTdGF0dXMSNAoL",
+            "c3RhdHVzVmFsdWUYASABKAsyGS5jb21tb25tb2R1bGUuU3RhdHVzVmFsdWVC",
+            "BIC1GAESNQoPc29sYXJTdGF0dXNaR0VOGAIgASgLMhwuc29sYXJtb2R1bGUu",
+            "U29sYXJTdGF0dXNaR0VOItIBChJTb2xhclN0YXR1c1Byb2ZpbGUSQAoRc3Rh",
+            "dHVzTWVzc2FnZUluZm8YASABKAsyHy5jb21tb25tb2R1bGUuU3RhdHVzTWVz",
+            "c2FnZUluZm9CBIC1GAESOwoNc29sYXJJbnZlcnRlchgCIAEoCzIaLnNvbGFy",
+            "bW9kdWxlLlNvbGFySW52ZXJ0ZXJCCIi1GAGQtRgBEjcKC3NvbGFyU3RhdHVz",
+            "GAMgASgLMhguc29sYXJtb2R1bGUuU29sYXJTdGF0dXNCCIi1GAGQtRgBOgTA",
+            "8xgBQoEBChNvcGVuZm1iLnNvbGFybW9kdWxlUAFaUmdpdGxhYi5jb20vb3Bl",
+            "bmZtYi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3RvYnVm",
+            "L3YyL29wZW5mbWIvc29sYXJtb2R1bGWqAhNvcGVuZm1iLnNvbGFybW9kdWxl",
+            "YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -202,7 +203,7 @@ namespace openfmb.solarmodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventZGEN), global::openfmb.solarmodule.SolarEventZGEN.Parser, new[]{ "SolarEventAndStatusZGEN", "GriMod" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEvent), global::openfmb.solarmodule.SolarEvent.Parser, new[]{ "EventValue", "SolarEventZGEN" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarEventProfile), global::openfmb.solarmodule.SolarEventProfile.Parser, new[]{ "EventMessageInfo", "SolarEvent", "SolarInverter" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReading), global::openfmb.solarmodule.SolarReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReading), global::openfmb.solarmodule.SolarReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarReadingProfile), global::openfmb.solarmodule.SolarReadingProfile.Parser, new[]{ "ReadingMessageInfo", "SolarInverter", "SolarReading" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatusZGEN), global::openfmb.solarmodule.SolarStatusZGEN.Parser, new[]{ "SolarEventAndStatusZGEN", "GriMod" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.solarmodule.SolarStatus), global::openfmb.solarmodule.SolarStatus.Parser, new[]{ "StatusValue", "SolarStatusZGEN" }, null, null, null, null),
@@ -216,6 +217,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarInverter : pb::IMessage<SolarInverter>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -377,7 +379,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -399,7 +405,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -420,6 +430,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCapabilityConfiguration : pb::IMessage<SolarCapabilityConfiguration>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -581,7 +592,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -603,7 +618,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -624,6 +643,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Generation capability
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCapabilityOverride : pb::IMessage<SolarCapabilityOverride>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -820,7 +840,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -849,7 +873,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -877,6 +905,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Generation capability profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCapabilityOverrideProfile : pb::IMessage<SolarCapabilityOverrideProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1108,7 +1137,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1144,7 +1177,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1179,6 +1216,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCapabilityRatings : pb::IMessage<SolarCapabilityRatings>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1340,7 +1378,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1362,7 +1404,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1383,6 +1429,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Generation capability
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCapability : pb::IMessage<SolarCapability>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1614,7 +1661,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1650,7 +1701,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1685,6 +1740,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Generation capability profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCapabilityProfile : pb::IMessage<SolarCapabilityProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1916,7 +1972,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1952,7 +2012,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1987,6 +2051,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarPoint : pb::IMessage<SolarPoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2673,7 +2738,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2800,7 +2869,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2926,6 +2999,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCurvePoint : pb::IMessage<SolarCurvePoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3122,7 +3196,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3151,7 +3229,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3179,6 +3261,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarCSG : pb::IMessage<SolarCSG>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3326,7 +3409,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3345,7 +3432,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3363,6 +3454,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// OpenFMB specialization for control schedule using:  LN: Schedule   Name: FSCH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarControlScheduleFSCH : pb::IMessage<SolarControlScheduleFSCH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3524,7 +3616,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3546,7 +3642,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3567,6 +3667,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Specialized 61850 FSCC class.  LN: Schedule controller   Name: FSCC
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarControlFSCC : pb::IMessage<SolarControlFSCC>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3763,7 +3864,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3792,7 +3897,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3820,6 +3929,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarControl : pb::IMessage<SolarControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4051,7 +4161,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4087,7 +4201,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4122,6 +4240,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarControlProfile : pb::IMessage<SolarControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4353,7 +4472,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4389,7 +4512,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4424,6 +4551,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// OpenFMB specialization for cap bank discrete control:
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarDiscreteControlPV : pb::IMessage<SolarDiscreteControlPV>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4620,7 +4748,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4649,7 +4781,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4677,6 +4813,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Cap bank discrete control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarDiscreteControl : pb::IMessage<SolarDiscreteControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4908,7 +5045,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4944,7 +5085,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4980,6 +5125,7 @@ namespace openfmb.solarmodule {
   /// Cap bank discrete control profile.  Instructs an end device (or an end device group) to perform
   /// a specified action.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarDiscreteControlProfile : pb::IMessage<SolarDiscreteControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5211,7 +5357,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5247,7 +5397,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5282,6 +5436,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarPointStatus : pb::IMessage<SolarPointStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6141,7 +6296,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -6303,7 +6462,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -6464,6 +6627,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarEventAndStatusZGEN : pb::IMessage<SolarEventAndStatusZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6939,7 +7103,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7024,7 +7192,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7108,6 +7280,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarEventZGEN : pb::IMessage<SolarEventZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7304,7 +7477,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7333,7 +7510,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7361,6 +7542,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar event
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarEvent : pb::IMessage<SolarEvent>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7557,7 +7739,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7586,7 +7772,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7614,6 +7804,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar event profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarEventProfile : pb::IMessage<SolarEventProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7845,7 +8036,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7881,7 +8076,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -7916,6 +8115,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar reading value
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarReading : pb::IMessage<SolarReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7954,6 +8154,7 @@ namespace openfmb.solarmodule {
       phaseMMTN_ = other.phaseMMTN_ != null ? other.phaseMMTN_.Clone() : null;
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -8023,6 +8224,21 @@ namespace openfmb.solarmodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 5;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -8042,6 +8258,7 @@ namespace openfmb.solarmodule {
       if (!object.Equals(PhaseMMTN, other.PhaseMMTN)) return false;
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -8053,6 +8270,7 @@ namespace openfmb.solarmodule {
       if (phaseMMTN_ != null) hash ^= PhaseMMTN.GetHashCode();
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -8087,6 +8305,10 @@ namespace openfmb.solarmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -8113,6 +8335,10 @@ namespace openfmb.solarmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -8134,6 +8360,9 @@ namespace openfmb.solarmodule {
       }
       if (readingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -8171,6 +8400,12 @@ namespace openfmb.solarmodule {
         }
         ReadingMMXU.MergeFrom(other.ReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -8182,7 +8417,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8214,6 +8453,13 @@ namespace openfmb.solarmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -8225,7 +8471,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8257,6 +8507,13 @@ namespace openfmb.solarmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -8267,6 +8524,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarReadingProfile : pb::IMessage<SolarReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8498,7 +8756,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8534,7 +8796,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8569,6 +8835,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Specialized 61850 ZGEN LN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarStatusZGEN : pb::IMessage<SolarStatusZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8765,7 +9032,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8794,7 +9065,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8822,6 +9097,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar status
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarStatus : pb::IMessage<SolarStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9018,7 +9294,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9047,7 +9327,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9075,6 +9359,7 @@ namespace openfmb.solarmodule {
   /// <summary>
   /// Solar status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SolarStatusProfile : pb::IMessage<SolarStatusProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9306,7 +9591,11 @@ namespace openfmb.solarmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9342,7 +9631,11 @@ namespace openfmb.solarmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;

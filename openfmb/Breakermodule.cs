@@ -47,30 +47,31 @@ namespace openfmb.breakermodule {
             "IAEoCzIeLmNvbW1vbm1vZHVsZS5FdmVudE1lc3NhZ2VJbmZvQgSAtRgBEjEK",
             "B2JyZWFrZXIYAiABKAsyFi5icmVha2VybW9kdWxlLkJyZWFrZXJCCIi1GAGQ",
             "tRgBEjsKDGJyZWFrZXJFdmVudBgDIAEoCzIbLmJyZWFrZXJtb2R1bGUuQnJl",
-            "YWtlckV2ZW50QgiItRgBkLUYAToEwPMYASK0AgoOQnJlYWtlclJlYWRpbmcS",
+            "YWtlckV2ZW50QgiItRgBkLUYAToEwPMYASLkAgoOQnJlYWtlclJlYWRpbmcS",
             "YgoiY29uZHVjdGluZ0VxdWlwbWVudFRlcm1pbmFsUmVhZGluZxgBIAEoCzIw",
             "LmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1aXBtZW50VGVybWluYWxSZWFk",
             "aW5nQgSAtRgBEjIKD2RpZmZSZWFkaW5nTU1YVRgCIAEoCzIZLmNvbW1vbm1v",
             "ZHVsZS5SZWFkaW5nTU1YVRIqCglwaGFzZU1NVE4YAyABKAsyFy5jb21tb25t",
             "b2R1bGUuUGhhc2VNTVROEi4KC3JlYWRpbmdNTVRSGAQgASgLMhkuY29tbW9u",
             "bW9kdWxlLlJlYWRpbmdNTVRSEi4KC3JlYWRpbmdNTVhVGAUgASgLMhkuY29t",
-            "bW9ubW9kdWxlLlJlYWRpbmdNTVhVItkBChVCcmVha2VyUmVhZGluZ1Byb2Zp",
-            "bGUSQgoScmVhZGluZ01lc3NhZ2VJbmZvGAEgASgLMiAuY29tbW9ubW9kdWxl",
-            "LlJlYWRpbmdNZXNzYWdlSW5mb0IEgLUYARIxCgdicmVha2VyGAIgASgLMhYu",
-            "YnJlYWtlcm1vZHVsZS5CcmVha2VyQgiItRgBkLUYARJDCg5icmVha2VyUmVh",
-            "ZGluZxgDIAMoCzIdLmJyZWFrZXJtb2R1bGUuQnJlYWtlclJlYWRpbmdCDIi1",
-            "GAGQtRgBmLUYAjoEwPMYASKDAQoNQnJlYWtlclN0YXR1cxI0CgtzdGF0dXNW",
-            "YWx1ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5TdGF0dXNWYWx1ZUIEgLUYARI8",
-            "ChJzdGF0dXNBbmRFdmVudFhDQlIYAiABKAsyIC5jb21tb25tb2R1bGUuU3Rh",
-            "dHVzQW5kRXZlbnRYQ0JSItABChRCcmVha2VyU3RhdHVzUHJvZmlsZRJAChFz",
-            "dGF0dXNNZXNzYWdlSW5mbxgBIAEoCzIfLmNvbW1vbm1vZHVsZS5TdGF0dXNN",
-            "ZXNzYWdlSW5mb0IEgLUYARIxCgdicmVha2VyGAIgASgLMhYuYnJlYWtlcm1v",
-            "ZHVsZS5CcmVha2VyQgiItRgBkLUYARI9Cg1icmVha2VyU3RhdHVzGAMgASgL",
-            "MhwuYnJlYWtlcm1vZHVsZS5CcmVha2VyU3RhdHVzQgiItRgBkLUYAToEwPMY",
-            "AUKHAQoVb3BlbmZtYi5icmVha2VybW9kdWxlUAFaVGdpdGxhYi5jb20vb3Bl",
-            "bmZtYi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3RvYnVm",
-            "L3YyL29wZW5mbWIvYnJlYWtlcm1vZHVsZaoCFW9wZW5mbWIuYnJlYWtlcm1v",
-            "ZHVsZWIGcHJvdG8z"));
+            "bW9ubW9kdWxlLlJlYWRpbmdNTVhVEi4KC3JlYWRpbmdNTURDGAYgASgLMhku",
+            "Y29tbW9ubW9kdWxlLlJlYWRpbmdNTURDItkBChVCcmVha2VyUmVhZGluZ1By",
+            "b2ZpbGUSQgoScmVhZGluZ01lc3NhZ2VJbmZvGAEgASgLMiAuY29tbW9ubW9k",
+            "dWxlLlJlYWRpbmdNZXNzYWdlSW5mb0IEgLUYARIxCgdicmVha2VyGAIgASgL",
+            "MhYuYnJlYWtlcm1vZHVsZS5CcmVha2VyQgiItRgBkLUYARJDCg5icmVha2Vy",
+            "UmVhZGluZxgDIAMoCzIdLmJyZWFrZXJtb2R1bGUuQnJlYWtlclJlYWRpbmdC",
+            "DIi1GAGQtRgBmLUYAjoEwPMYASKDAQoNQnJlYWtlclN0YXR1cxI0CgtzdGF0",
+            "dXNWYWx1ZRgBIAEoCzIZLmNvbW1vbm1vZHVsZS5TdGF0dXNWYWx1ZUIEgLUY",
+            "ARI8ChJzdGF0dXNBbmRFdmVudFhDQlIYAiABKAsyIC5jb21tb25tb2R1bGUu",
+            "U3RhdHVzQW5kRXZlbnRYQ0JSItABChRCcmVha2VyU3RhdHVzUHJvZmlsZRJA",
+            "ChFzdGF0dXNNZXNzYWdlSW5mbxgBIAEoCzIfLmNvbW1vbm1vZHVsZS5TdGF0",
+            "dXNNZXNzYWdlSW5mb0IEgLUYARIxCgdicmVha2VyGAIgASgLMhYuYnJlYWtl",
+            "cm1vZHVsZS5CcmVha2VyQgiItRgBkLUYARI9Cg1icmVha2VyU3RhdHVzGAMg",
+            "ASgLMhwuYnJlYWtlcm1vZHVsZS5CcmVha2VyU3RhdHVzQgiItRgBkLUYAToE",
+            "wPMYAUKHAQoVb3BlbmZtYi5icmVha2VybW9kdWxlUAFaVGdpdGxhYi5jb20v",
+            "b3BlbmZtYi9wc20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3Rv",
+            "YnVmL3YyL29wZW5mbWIvYnJlYWtlcm1vZHVsZaoCFW9wZW5mbWIuYnJlYWtl",
+            "cm1vZHVsZWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -80,7 +81,7 @@ namespace openfmb.breakermodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerDiscreteControlProfile), global::openfmb.breakermodule.BreakerDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "Breaker", "BreakerDiscreteControl" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerEvent), global::openfmb.breakermodule.BreakerEvent.Parser, new[]{ "EventValue", "StatusAndEventXCBR" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerEventProfile), global::openfmb.breakermodule.BreakerEventProfile.Parser, new[]{ "EventMessageInfo", "Breaker", "BreakerEvent" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerReading), global::openfmb.breakermodule.BreakerReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerReading), global::openfmb.breakermodule.BreakerReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "DiffReadingMMXU", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerReadingProfile), global::openfmb.breakermodule.BreakerReadingProfile.Parser, new[]{ "ReadingMessageInfo", "Breaker", "BreakerReading" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerStatus), global::openfmb.breakermodule.BreakerStatus.Parser, new[]{ "StatusValue", "StatusAndEventXCBR" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.breakermodule.BreakerStatusProfile), global::openfmb.breakermodule.BreakerStatusProfile.Parser, new[]{ "StatusMessageInfo", "Breaker", "BreakerStatus" }, null, null, null, null)
@@ -93,6 +94,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Reclose enabled
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerDiscreteControlXCBR : pb::IMessage<BreakerDiscreteControlXCBR>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -254,7 +256,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -276,7 +282,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -297,6 +307,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Breaker discrete control class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerDiscreteControl : pb::IMessage<BreakerDiscreteControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -528,7 +539,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -564,7 +579,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -601,6 +620,7 @@ namespace openfmb.breakermodule {
   /// circuit conditions and also making, carrying for a specified time, and breaking currents under
   /// specified abnormal circuit conditions e.g.  those of short circuit.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Breaker : pb::IMessage<Breaker>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -762,7 +782,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -784,7 +808,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -805,6 +833,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Instructs an end device (or an end device group) to perform a specified action.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerDiscreteControlProfile : pb::IMessage<BreakerDiscreteControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1036,7 +1065,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1072,7 +1105,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1107,6 +1144,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Breaker event class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerEvent : pb::IMessage<BreakerEvent>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1303,7 +1341,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1332,7 +1374,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1360,6 +1406,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Breaker event profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerEventProfile : pb::IMessage<BreakerEventProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1591,7 +1638,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1627,7 +1678,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1662,6 +1717,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// MISSING DOCUMENTATION!!!
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerReading : pb::IMessage<BreakerReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1701,6 +1757,7 @@ namespace openfmb.breakermodule {
       phaseMMTN_ = other.phaseMMTN_ != null ? other.phaseMMTN_.Clone() : null;
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1785,6 +1842,21 @@ namespace openfmb.breakermodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 6;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1805,6 +1877,7 @@ namespace openfmb.breakermodule {
       if (!object.Equals(PhaseMMTN, other.PhaseMMTN)) return false;
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1817,6 +1890,7 @@ namespace openfmb.breakermodule {
       if (phaseMMTN_ != null) hash ^= PhaseMMTN.GetHashCode();
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1855,6 +1929,10 @@ namespace openfmb.breakermodule {
         output.WriteRawTag(42);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1885,6 +1963,10 @@ namespace openfmb.breakermodule {
         output.WriteRawTag(42);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1909,6 +1991,9 @@ namespace openfmb.breakermodule {
       }
       if (readingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1952,6 +2037,12 @@ namespace openfmb.breakermodule {
         }
         ReadingMMXU.MergeFrom(other.ReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -1963,7 +2054,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2002,6 +2097,13 @@ namespace openfmb.breakermodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 50: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -2013,7 +2115,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2052,6 +2158,13 @@ namespace openfmb.breakermodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 50: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -2062,6 +2175,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Breaker reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerReadingProfile : pb::IMessage<BreakerReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2279,7 +2393,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2312,7 +2430,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2344,6 +2466,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Status of a breaker
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerStatus : pb::IMessage<BreakerStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2540,7 +2663,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2569,7 +2696,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2597,6 +2728,7 @@ namespace openfmb.breakermodule {
   /// <summary>
   /// Breaker status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BreakerStatusProfile : pb::IMessage<BreakerStatusProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2828,7 +2960,11 @@ namespace openfmb.breakermodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2864,7 +3000,11 @@ namespace openfmb.breakermodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;

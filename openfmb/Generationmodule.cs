@@ -130,81 +130,82 @@ namespace openfmb.generationmodule {
             "LmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGluZ1VuaXRCCIi1GAGQtRgBElgK",
             "GWdlbmVyYXRpb25EaXNjcmV0ZUNvbnRyb2wYAyABKAsyKy5nZW5lcmF0aW9u",
             "bW9kdWxlLkdlbmVyYXRpb25EaXNjcmV0ZUNvbnRyb2xCCIi1GAGQtRgBOgTA",
-            "8xgBIoMCChFHZW5lcmF0aW9uUmVhZGluZxJiCiJjb25kdWN0aW5nRXF1aXBt",
+            "8xgBIrMCChFHZW5lcmF0aW9uUmVhZGluZxJiCiJjb25kdWN0aW5nRXF1aXBt",
             "ZW50VGVybWluYWxSZWFkaW5nGAEgASgLMjAuY29tbW9ubW9kdWxlLkNvbmR1",
             "Y3RpbmdFcXVpcG1lbnRUZXJtaW5hbFJlYWRpbmdCBIC1GAESKgoJcGhhc2VN",
             "TVROGAIgASgLMhcuY29tbW9ubW9kdWxlLlBoYXNlTU1UThIuCgtyZWFkaW5n",
             "TU1UUhgDIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1UUhIuCgtyZWFk",
-            "aW5nTU1YVRgEIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1YVSLyAQoY",
-            "R2VuZXJhdGlvblJlYWRpbmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdlSW5m",
-            "bxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9CBIC1",
-            "GAESQgoOZ2VuZXJhdGluZ1VuaXQYAiABKAsyIC5nZW5lcmF0aW9ubW9kdWxl",
-            "LkdlbmVyYXRpbmdVbml0QgiItRgBkLUYARJIChFnZW5lcmF0aW9uUmVhZGlu",
-            "ZxgDIAEoCzIjLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvblJlYWRpbmdC",
-            "CIi1GAGQtRgBOgTA8xgBIs8IChVHZW5lcmF0aW9uUG9pbnRTdGF0dXMSMgoR",
-            "YmxhY2tTdGFydEVuYWJsZWQYASABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVz",
-            "U1BTEjkKGGZyZXF1ZW5jeVNldFBvaW50RW5hYmxlZBgCIAEoCzIXLmNvbW1v",
-            "bm1vZHVsZS5TdGF0dXNTUFMSLwoKcGN0SHpEcm9vcBgDIAEoCzIbLmdvb2ds",
-            "ZS5wcm90b2J1Zi5GbG9hdFZhbHVlEi4KCXBjdFZEcm9vcBgEIAEoCzIbLmdv",
-            "b2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEikKCXJhbXBSYXRlcxgFIAEoCzIW",
-            "LmNvbW1vbm1vZHVsZS5SYW1wUmF0ZRI7ChpyZWFjdGl2ZVB3clNldFBvaW50",
-            "RW5hYmxlZBgGIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNwoWcmVh",
-            "bFB3clNldFBvaW50RW5hYmxlZBgHIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0",
-            "dXNTUFMSLwoFc3RhdGUYCCABKAsyIC5jb21tb25tb2R1bGUuT3B0aW9uYWxf",
-            "U3RhdGVLaW5kEi8KDnN5bmNCYWNrVG9HcmlkGAkgASgLMhcuY29tbW9ubW9k",
-            "dWxlLlN0YXR1c1NQUxI+Ch10cmFuc1RvSXNsbmRPbkdyaWRMb3NzRW5hYmxl",
-            "ZBgKIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNwoWdm9sdGFnZVNl",
-            "dFBvaW50RW5hYmxlZBgLIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMS",
-            "PAoVZW50ZXJTZXJ2aWNlT3BlcmF0aW9uGAwgASgLMh0uY29tbW9ubW9kdWxl",
-            "LkVudGVyU2VydmljZUFQQxIqCgxoeldPcGVyYXRpb24YDSABKAsyFC5jb21t",
-            "b25tb2R1bGUuSHpXQVBDEjAKD2xpbWl0V09wZXJhdGlvbhgOIAEoCzIXLmNv",
-            "bW1vbm1vZHVsZS5MaW1pdFdBUEMSKAoLcEZPcGVyYXRpb24YDyABKAsyEy5j",
-            "b21tb25tb2R1bGUuUEZTUEMSMAoRdG1IelRyaXBPcGVyYXRpb24YECABKAsy",
-            "FS5jb21tb25tb2R1bGUuVG1IekNTRxI0ChN0bVZvbHRUcmlwT3BlcmF0aW9u",
-            "GBEgASgLMhcuY29tbW9ubW9kdWxlLlRtVm9sdENTRxIqCgx2QXJPcGVyYXRp",
-            "b24YEiABKAsyFC5jb21tb25tb2R1bGUuVmFyU1BDEjIKEHZvbHRWYXJPcGVy",
-            "YXRpb24YEyABKAsyGC5jb21tb25tb2R1bGUuVm9sdFZhckNTRxIuCg52b2x0",
-            "V09wZXJhdGlvbhgUIAEoCzIWLmNvbW1vbm1vZHVsZS5Wb2x0V0NTRxIsCg13",
-            "VmFyT3BlcmF0aW9uGBUgASgLMhUuY29tbW9ubW9kdWxlLldWYXJDU0ci3QQK",
-            "HEdlbmVyYXRpb25FdmVudEFuZFN0YXR1c1pHRU4SVgocbG9naWNhbE5vZGVG",
-            "b3JFdmVudEFuZFN0YXR1cxgBIAEoCzIqLmNvbW1vbm1vZHVsZS5Mb2dpY2Fs",
-            "Tm9kZUZvckV2ZW50QW5kU3RhdHVzQgSAtRgBEikKCEF1eFB3clN0GAIgASgL",
-            "MhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxI2CgtEeW5hbWljVGVzdBgDIAEo",
-            "CzIhLmNvbW1vbm1vZHVsZS5FTlNfRHluYW1pY1Rlc3RLaW5kEigKB0VtZ1N0",
-            "b3AYBCABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEigKB0duU3luU3QY",
-            "BSABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEjwKC1BvaW50U3RhdHVz",
-            "GAYgASgLMicuZ2VuZXJhdGlvbm1vZHVsZS5HZW5lcmF0aW9uUG9pbnRTdGF0",
-            "dXMSLQoEQWxybRgHIAEoCzIfLmNvbW1vbm1vZHVsZS5PcHRpb25hbF9BbHJt",
-            "S2luZBJLChNHcmlkQ29ubmVjdGlvblN0YXRlGAggASgLMi4uY29tbW9ubW9k",
-            "dWxlLk9wdGlvbmFsX0dyaWRDb25uZWN0aW9uU3RhdGVLaW5kEjEKC01hbkFs",
-            "cm1JbmZvGAkgASgLMhwuZ29vZ2xlLnByb3RvYnVmLlN0cmluZ1ZhbHVlEkEK",
-            "Dk9wZXJhdGluZ1N0YXRlGAogASgLMikuY29tbW9ubW9kdWxlLk9wdGlvbmFs",
-            "X09wZXJhdGluZ1N0YXRlS2luZCJxChNHZW5lcmF0aW9uRXZlbnRaR0VOEloK",
-            "HGdlbmVyYXRpb25FdmVudEFuZFN0YXR1c1pHRU4YASABKAsyLi5nZW5lcmF0",
-            "aW9ubW9kdWxlLkdlbmVyYXRpb25FdmVudEFuZFN0YXR1c1pHRU5CBIC1GAEi",
-            "iQEKD0dlbmVyYXRpb25FdmVudBIyCgpldmVudFZhbHVlGAEgASgLMhguY29t",
-            "bW9ubW9kdWxlLkV2ZW50VmFsdWVCBIC1GAESQgoTZ2VuZXJhdGlvbkV2ZW50",
-            "WkdFThgCIAEoCzIlLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvbkV2ZW50",
-            "WkdFTiLoAQoWR2VuZXJhdGlvbkV2ZW50UHJvZmlsZRI+ChBldmVudE1lc3Nh",
-            "Z2VJbmZvGAEgASgLMh4uY29tbW9ubW9kdWxlLkV2ZW50TWVzc2FnZUluZm9C",
+            "aW5nTU1YVRgEIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1YVRIuCgty",
+            "ZWFkaW5nTU1EQxgFIAEoCzIZLmNvbW1vbm1vZHVsZS5SZWFkaW5nTU1EQyLy",
+            "AQoYR2VuZXJhdGlvblJlYWRpbmdQcm9maWxlEkIKEnJlYWRpbmdNZXNzYWdl",
+            "SW5mbxgBIAEoCzIgLmNvbW1vbm1vZHVsZS5SZWFkaW5nTWVzc2FnZUluZm9C",
             "BIC1GAESQgoOZ2VuZXJhdGluZ1VuaXQYAiABKAsyIC5nZW5lcmF0aW9ubW9k",
-            "dWxlLkdlbmVyYXRpbmdVbml0QgiItRgBkLUYARJECg9nZW5lcmF0aW9uRXZl",
-            "bnQYAyABKAsyIS5nZW5lcmF0aW9ubW9kdWxlLkdlbmVyYXRpb25FdmVudEII",
-            "iLUYAZC1GAE6BMDzGAEicgoUR2VuZXJhdGlvblN0YXR1c1pHRU4SWgocZ2Vu",
-            "ZXJhdGlvbkV2ZW50QW5kU3RhdHVzWkdFThgBIAEoCzIuLmdlbmVyYXRpb25t",
-            "b2R1bGUuR2VuZXJhdGlvbkV2ZW50QW5kU3RhdHVzWkdFTkIEgLUYASKOAQoQ",
-            "R2VuZXJhdGlvblN0YXR1cxI0CgtzdGF0dXNWYWx1ZRgBIAEoCzIZLmNvbW1v",
-            "bm1vZHVsZS5TdGF0dXNWYWx1ZUIEgLUYARJEChRnZW5lcmF0aW9uU3RhdHVz",
-            "WkdFThgCIAEoCzImLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvblN0YXR1",
-            "c1pHRU4i7QEKF0dlbmVyYXRpb25TdGF0dXNQcm9maWxlEkAKEXN0YXR1c01l",
-            "c3NhZ2VJbmZvGAEgASgLMh8uY29tbW9ubW9kdWxlLlN0YXR1c01lc3NhZ2VJ",
-            "bmZvQgSAtRgBEkIKDmdlbmVyYXRpbmdVbml0GAIgASgLMiAuZ2VuZXJhdGlv",
-            "bm1vZHVsZS5HZW5lcmF0aW5nVW5pdEIIiLUYAZC1GAESRgoQZ2VuZXJhdGlv",
-            "blN0YXR1cxgDIAEoCzIiLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvblN0",
-            "YXR1c0IIiLUYAZC1GAE6BMDzGAFCkAEKGG9wZW5mbWIuZ2VuZXJhdGlvbm1v",
-            "ZHVsZVABWldnaXRsYWIuY29tL29wZW5mbWIvcHNtL29wcy9wcm90b2J1Zi9n",
-            "by1vcGVuZm1iLW9wcy1wcm90b2J1Zi92Mi9vcGVuZm1iL2dlbmVyYXRpb25t",
-            "b2R1bGWqAhhvcGVuZm1iLmdlbmVyYXRpb25tb2R1bGViBnByb3RvMw=="));
+            "dWxlLkdlbmVyYXRpbmdVbml0QgiItRgBkLUYARJIChFnZW5lcmF0aW9uUmVh",
+            "ZGluZxgDIAEoCzIjLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvblJlYWRp",
+            "bmdCCIi1GAGQtRgBOgTA8xgBIs8IChVHZW5lcmF0aW9uUG9pbnRTdGF0dXMS",
+            "MgoRYmxhY2tTdGFydEVuYWJsZWQYASABKAsyFy5jb21tb25tb2R1bGUuU3Rh",
+            "dHVzU1BTEjkKGGZyZXF1ZW5jeVNldFBvaW50RW5hYmxlZBgCIAEoCzIXLmNv",
+            "bW1vbm1vZHVsZS5TdGF0dXNTUFMSLwoKcGN0SHpEcm9vcBgDIAEoCzIbLmdv",
+            "b2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEi4KCXBjdFZEcm9vcBgEIAEoCzIb",
+            "Lmdvb2dsZS5wcm90b2J1Zi5GbG9hdFZhbHVlEikKCXJhbXBSYXRlcxgFIAEo",
+            "CzIWLmNvbW1vbm1vZHVsZS5SYW1wUmF0ZRI7ChpyZWFjdGl2ZVB3clNldFBv",
+            "aW50RW5hYmxlZBgGIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNwoW",
+            "cmVhbFB3clNldFBvaW50RW5hYmxlZBgHIAEoCzIXLmNvbW1vbm1vZHVsZS5T",
+            "dGF0dXNTUFMSLwoFc3RhdGUYCCABKAsyIC5jb21tb25tb2R1bGUuT3B0aW9u",
+            "YWxfU3RhdGVLaW5kEi8KDnN5bmNCYWNrVG9HcmlkGAkgASgLMhcuY29tbW9u",
+            "bW9kdWxlLlN0YXR1c1NQUxI+Ch10cmFuc1RvSXNsbmRPbkdyaWRMb3NzRW5h",
+            "YmxlZBgKIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNTUFMSNwoWdm9sdGFn",
+            "ZVNldFBvaW50RW5hYmxlZBgLIAEoCzIXLmNvbW1vbm1vZHVsZS5TdGF0dXNT",
+            "UFMSPAoVZW50ZXJTZXJ2aWNlT3BlcmF0aW9uGAwgASgLMh0uY29tbW9ubW9k",
+            "dWxlLkVudGVyU2VydmljZUFQQxIqCgxoeldPcGVyYXRpb24YDSABKAsyFC5j",
+            "b21tb25tb2R1bGUuSHpXQVBDEjAKD2xpbWl0V09wZXJhdGlvbhgOIAEoCzIX",
+            "LmNvbW1vbm1vZHVsZS5MaW1pdFdBUEMSKAoLcEZPcGVyYXRpb24YDyABKAsy",
+            "Ey5jb21tb25tb2R1bGUuUEZTUEMSMAoRdG1IelRyaXBPcGVyYXRpb24YECAB",
+            "KAsyFS5jb21tb25tb2R1bGUuVG1IekNTRxI0ChN0bVZvbHRUcmlwT3BlcmF0",
+            "aW9uGBEgASgLMhcuY29tbW9ubW9kdWxlLlRtVm9sdENTRxIqCgx2QXJPcGVy",
+            "YXRpb24YEiABKAsyFC5jb21tb25tb2R1bGUuVmFyU1BDEjIKEHZvbHRWYXJP",
+            "cGVyYXRpb24YEyABKAsyGC5jb21tb25tb2R1bGUuVm9sdFZhckNTRxIuCg52",
+            "b2x0V09wZXJhdGlvbhgUIAEoCzIWLmNvbW1vbm1vZHVsZS5Wb2x0V0NTRxIs",
+            "Cg13VmFyT3BlcmF0aW9uGBUgASgLMhUuY29tbW9ubW9kdWxlLldWYXJDU0ci",
+            "3QQKHEdlbmVyYXRpb25FdmVudEFuZFN0YXR1c1pHRU4SVgocbG9naWNhbE5v",
+            "ZGVGb3JFdmVudEFuZFN0YXR1cxgBIAEoCzIqLmNvbW1vbm1vZHVsZS5Mb2dp",
+            "Y2FsTm9kZUZvckV2ZW50QW5kU3RhdHVzQgSAtRgBEikKCEF1eFB3clN0GAIg",
+            "ASgLMhcuY29tbW9ubW9kdWxlLlN0YXR1c1NQUxI2CgtEeW5hbWljVGVzdBgD",
+            "IAEoCzIhLmNvbW1vbm1vZHVsZS5FTlNfRHluYW1pY1Rlc3RLaW5kEigKB0Vt",
+            "Z1N0b3AYBCABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEigKB0duU3lu",
+            "U3QYBSABKAsyFy5jb21tb25tb2R1bGUuU3RhdHVzU1BTEjwKC1BvaW50U3Rh",
+            "dHVzGAYgASgLMicuZ2VuZXJhdGlvbm1vZHVsZS5HZW5lcmF0aW9uUG9pbnRT",
+            "dGF0dXMSLQoEQWxybRgHIAEoCzIfLmNvbW1vbm1vZHVsZS5PcHRpb25hbF9B",
+            "bHJtS2luZBJLChNHcmlkQ29ubmVjdGlvblN0YXRlGAggASgLMi4uY29tbW9u",
+            "bW9kdWxlLk9wdGlvbmFsX0dyaWRDb25uZWN0aW9uU3RhdGVLaW5kEjEKC01h",
+            "bkFscm1JbmZvGAkgASgLMhwuZ29vZ2xlLnByb3RvYnVmLlN0cmluZ1ZhbHVl",
+            "EkEKDk9wZXJhdGluZ1N0YXRlGAogASgLMikuY29tbW9ubW9kdWxlLk9wdGlv",
+            "bmFsX09wZXJhdGluZ1N0YXRlS2luZCJxChNHZW5lcmF0aW9uRXZlbnRaR0VO",
+            "EloKHGdlbmVyYXRpb25FdmVudEFuZFN0YXR1c1pHRU4YASABKAsyLi5nZW5l",
+            "cmF0aW9ubW9kdWxlLkdlbmVyYXRpb25FdmVudEFuZFN0YXR1c1pHRU5CBIC1",
+            "GAEiiQEKD0dlbmVyYXRpb25FdmVudBIyCgpldmVudFZhbHVlGAEgASgLMhgu",
+            "Y29tbW9ubW9kdWxlLkV2ZW50VmFsdWVCBIC1GAESQgoTZ2VuZXJhdGlvbkV2",
+            "ZW50WkdFThgCIAEoCzIlLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvbkV2",
+            "ZW50WkdFTiLoAQoWR2VuZXJhdGlvbkV2ZW50UHJvZmlsZRI+ChBldmVudE1l",
+            "c3NhZ2VJbmZvGAEgASgLMh4uY29tbW9ubW9kdWxlLkV2ZW50TWVzc2FnZUlu",
+            "Zm9CBIC1GAESQgoOZ2VuZXJhdGluZ1VuaXQYAiABKAsyIC5nZW5lcmF0aW9u",
+            "bW9kdWxlLkdlbmVyYXRpbmdVbml0QgiItRgBkLUYARJECg9nZW5lcmF0aW9u",
+            "RXZlbnQYAyABKAsyIS5nZW5lcmF0aW9ubW9kdWxlLkdlbmVyYXRpb25FdmVu",
+            "dEIIiLUYAZC1GAE6BMDzGAEicgoUR2VuZXJhdGlvblN0YXR1c1pHRU4SWgoc",
+            "Z2VuZXJhdGlvbkV2ZW50QW5kU3RhdHVzWkdFThgBIAEoCzIuLmdlbmVyYXRp",
+            "b25tb2R1bGUuR2VuZXJhdGlvbkV2ZW50QW5kU3RhdHVzWkdFTkIEgLUYASKO",
+            "AQoQR2VuZXJhdGlvblN0YXR1cxI0CgtzdGF0dXNWYWx1ZRgBIAEoCzIZLmNv",
+            "bW1vbm1vZHVsZS5TdGF0dXNWYWx1ZUIEgLUYARJEChRnZW5lcmF0aW9uU3Rh",
+            "dHVzWkdFThgCIAEoCzImLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlvblN0",
+            "YXR1c1pHRU4i7QEKF0dlbmVyYXRpb25TdGF0dXNQcm9maWxlEkAKEXN0YXR1",
+            "c01lc3NhZ2VJbmZvGAEgASgLMh8uY29tbW9ubW9kdWxlLlN0YXR1c01lc3Nh",
+            "Z2VJbmZvQgSAtRgBEkIKDmdlbmVyYXRpbmdVbml0GAIgASgLMiAuZ2VuZXJh",
+            "dGlvbm1vZHVsZS5HZW5lcmF0aW5nVW5pdEIIiLUYAZC1GAESRgoQZ2VuZXJh",
+            "dGlvblN0YXR1cxgDIAEoCzIiLmdlbmVyYXRpb25tb2R1bGUuR2VuZXJhdGlv",
+            "blN0YXR1c0IIiLUYAZC1GAE6BMDzGAFCkAEKGG9wZW5mbWIuZ2VuZXJhdGlv",
+            "bm1vZHVsZVABWldnaXRsYWIuY29tL29wZW5mbWIvcHNtL29wcy9wcm90b2J1",
+            "Zi9nby1vcGVuZm1iLW9wcy1wcm90b2J1Zi92Mi9vcGVuZm1iL2dlbmVyYXRp",
+            "b25tb2R1bGWqAhhvcGVuZm1iLmdlbmVyYXRpb25tb2R1bGViBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -226,7 +227,7 @@ namespace openfmb.generationmodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.ReactivePowerControl), global::openfmb.generationmodule.ReactivePowerControl.Parser, new[]{ "DroopSetpoint", "PowerFactorSetpoint", "ReactivePowerControlMode", "ReactivePowerSetpoint", "VoltageSetpoint" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationDiscreteControl), global::openfmb.generationmodule.GenerationDiscreteControl.Parser, new[]{ "ControlValue", "Check", "ReactivePowerControl", "RealPowerControl" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationDiscreteControlProfile), global::openfmb.generationmodule.GenerationDiscreteControlProfile.Parser, new[]{ "ControlMessageInfo", "GeneratingUnit", "GenerationDiscreteControl" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationReading), global::openfmb.generationmodule.GenerationReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationReading), global::openfmb.generationmodule.GenerationReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationReadingProfile), global::openfmb.generationmodule.GenerationReadingProfile.Parser, new[]{ "ReadingMessageInfo", "GeneratingUnit", "GenerationReading" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationPointStatus), global::openfmb.generationmodule.GenerationPointStatus.Parser, new[]{ "BlackStartEnabled", "FrequencySetPointEnabled", "PctHzDroop", "PctVDroop", "RampRates", "ReactivePwrSetPointEnabled", "RealPwrSetPointEnabled", "State", "SyncBackToGrid", "TransToIslndOnGridLossEnabled", "VoltageSetPointEnabled", "EnterServiceOperation", "HzWOperation", "LimitWOperation", "PFOperation", "TmHzTripOperation", "TmVoltTripOperation", "VArOperation", "VoltVarOperation", "VoltWOperation", "WVarOperation" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.generationmodule.GenerationEventAndStatusZGEN), global::openfmb.generationmodule.GenerationEventAndStatusZGEN.Parser, new[]{ "LogicalNodeForEventAndStatus", "AuxPwrSt", "DynamicTest", "EmgStop", "GnSynSt", "PointStatus", "Alrm", "GridConnectionState", "ManAlrmInfo", "OperatingState" }, null, null, null, null),
@@ -248,6 +249,7 @@ namespace openfmb.generationmodule {
   /// single control signal is derived for the set. In this case there would be a GeneratingUnit for each
   /// member of the set and an additional GeneratingUnit corresponding to the set.
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GeneratingUnit : pb::IMessage<GeneratingUnit>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -444,7 +446,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -473,7 +479,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -501,6 +511,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Configured setting
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCapabilityConfiguration : pb::IMessage<GenerationCapabilityConfiguration>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -662,7 +673,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -684,7 +699,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -705,6 +724,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation capability
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCapabilityOverride : pb::IMessage<GenerationCapabilityOverride>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -901,7 +921,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -930,7 +954,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -958,6 +986,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation capability profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCapabilityOverrideProfile : pb::IMessage<GenerationCapabilityOverrideProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1189,7 +1218,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1225,7 +1258,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1260,6 +1297,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Capability ratings
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCapabilityRatings : pb::IMessage<GenerationCapabilityRatings>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1421,7 +1459,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1443,7 +1485,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1464,6 +1510,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation capability
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCapability : pb::IMessage<GenerationCapability>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1695,7 +1742,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1731,7 +1782,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1766,6 +1821,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation capability profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCapabilityProfile : pb::IMessage<GenerationCapabilityProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1997,7 +2053,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2033,7 +2093,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2071,6 +2135,7 @@ namespace openfmb.generationmodule {
   /// (constant)  Schedule (to Circuit Segment Management service) - Contains time  Direct Control  - No
   /// time, but only the objective sent to the Circuit Segment Management)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationPoint : pb::IMessage<GenerationPoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3000,7 +3065,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3176,7 +3245,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3351,6 +3424,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationCSG : pb::IMessage<GenerationCSG>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3498,7 +3572,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3517,7 +3595,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3535,6 +3617,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// OpenFMB specialization for control schedule using:  LN: Schedule   Name: FSCH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationControlScheduleFSCH : pb::IMessage<GenerationControlScheduleFSCH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3696,7 +3779,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3718,7 +3805,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3739,6 +3830,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// LN: Schedule controller   Name: FSCC
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationControlFSCC : pb::IMessage<GenerationControlFSCC>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3935,7 +4027,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3964,7 +4060,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3992,6 +4092,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationControl : pb::IMessage<GenerationControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4223,7 +4324,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4259,7 +4364,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4294,6 +4403,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationControlProfile : pb::IMessage<GenerationControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4525,7 +4635,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4561,7 +4675,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4596,6 +4714,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation discrete control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DroopParameter : pb::IMessage<DroopParameter>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4790,7 +4909,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4819,7 +4942,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4847,6 +4974,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation real power control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RealPowerControl : pb::IMessage<RealPowerControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5111,7 +5239,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5154,7 +5286,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5196,6 +5332,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation real power control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ReactivePowerControl : pb::IMessage<ReactivePowerControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5494,7 +5631,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5544,7 +5685,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5593,6 +5738,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation discrete control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationDiscreteControl : pb::IMessage<GenerationDiscreteControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -5859,7 +6005,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -5902,7 +6052,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -5944,6 +6098,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation discrete control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationDiscreteControlProfile : pb::IMessage<GenerationDiscreteControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6175,7 +6330,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -6211,7 +6370,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -6246,6 +6409,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation reading value
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationReading : pb::IMessage<GenerationReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6284,6 +6448,7 @@ namespace openfmb.generationmodule {
       phaseMMTN_ = other.phaseMMTN_ != null ? other.phaseMMTN_.Clone() : null;
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -6353,6 +6518,21 @@ namespace openfmb.generationmodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 5;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -6372,6 +6552,7 @@ namespace openfmb.generationmodule {
       if (!object.Equals(PhaseMMTN, other.PhaseMMTN)) return false;
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -6383,6 +6564,7 @@ namespace openfmb.generationmodule {
       if (phaseMMTN_ != null) hash ^= PhaseMMTN.GetHashCode();
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -6417,6 +6599,10 @@ namespace openfmb.generationmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -6443,6 +6629,10 @@ namespace openfmb.generationmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -6464,6 +6654,9 @@ namespace openfmb.generationmodule {
       }
       if (readingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -6501,6 +6694,12 @@ namespace openfmb.generationmodule {
         }
         ReadingMMXU.MergeFrom(other.ReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -6512,7 +6711,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -6544,6 +6747,13 @@ namespace openfmb.generationmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -6555,7 +6765,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -6587,6 +6801,13 @@ namespace openfmb.generationmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -6597,6 +6818,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationReadingProfile : pb::IMessage<GenerationReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6828,7 +7050,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -6864,7 +7090,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -6899,6 +7129,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationPointStatus : pb::IMessage<GenerationPointStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -7758,7 +7989,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -7920,7 +8155,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8081,6 +8320,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationEventAndStatusZGEN : pb::IMessage<GenerationEventAndStatusZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8556,7 +8796,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8641,7 +8885,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8725,6 +8973,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Specialized generation event ZGEN
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationEventZGEN : pb::IMessage<GenerationEventZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -8886,7 +9135,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -8908,7 +9161,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -8929,6 +9186,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation event
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationEvent : pb::IMessage<GenerationEvent>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9125,7 +9383,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9154,7 +9416,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9182,6 +9448,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation event profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationEventProfile : pb::IMessage<GenerationEventProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9413,7 +9680,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9449,7 +9720,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9484,6 +9759,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Specialized 61850 ZGEN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationStatusZGEN : pb::IMessage<GenerationStatusZGEN>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9645,7 +9921,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9667,7 +9947,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9688,6 +9972,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation status
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationStatus : pb::IMessage<GenerationStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -9884,7 +10169,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -9913,7 +10202,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -9941,6 +10234,7 @@ namespace openfmb.generationmodule {
   /// <summary>
   /// Generation status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GenerationStatusProfile : pb::IMessage<GenerationStatusProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -10172,7 +10466,11 @@ namespace openfmb.generationmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -10208,7 +10506,11 @@ namespace openfmb.generationmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;

@@ -69,31 +69,32 @@ namespace openfmb.loadmodule {
             "bmZvGAEgASgLMh4uY29tbW9ubW9kdWxlLkV2ZW50TWVzc2FnZUluZm9CBIC1",
             "GAESPgoOZW5lcmd5Q29uc3VtZXIYAiABKAsyHC5jb21tb25tb2R1bGUuRW5l",
             "cmd5Q29uc3VtZXJCCIi1GAGQtRgBEjIKCWxvYWRFdmVudBgDIAEoCzIVLmxv",
-            "YWRtb2R1bGUuTG9hZEV2ZW50QgiItRgBkLUYAToEwPMYASL9AQoLTG9hZFJl",
+            "YWRtb2R1bGUuTG9hZEV2ZW50QgiItRgBkLUYAToEwPMYASKtAgoLTG9hZFJl",
             "YWRpbmcSYgoiY29uZHVjdGluZ0VxdWlwbWVudFRlcm1pbmFsUmVhZGluZxgB",
             "IAEoCzIwLmNvbW1vbm1vZHVsZS5Db25kdWN0aW5nRXF1aXBtZW50VGVybWlu",
             "YWxSZWFkaW5nQgSAtRgBEioKCXBoYXNlTU1UThgCIAEoCzIXLmNvbW1vbm1v",
             "ZHVsZS5QaGFzZU1NVE4SLgoLcmVhZGluZ01NVFIYAyABKAsyGS5jb21tb25t",
             "b2R1bGUuUmVhZGluZ01NVFISLgoLcmVhZGluZ01NWFUYBCABKAsyGS5jb21t",
-            "b25tb2R1bGUuUmVhZGluZ01NWFUi1gEKEkxvYWRSZWFkaW5nUHJvZmlsZRJC",
-            "ChJyZWFkaW5nTWVzc2FnZUluZm8YASABKAsyIC5jb21tb25tb2R1bGUuUmVh",
-            "ZGluZ01lc3NhZ2VJbmZvQgSAtRgBEj4KDmVuZXJneUNvbnN1bWVyGAIgASgL",
-            "MhwuY29tbW9ubW9kdWxlLkVuZXJneUNvbnN1bWVyQgiItRgBkLUYARI2Cgts",
-            "b2FkUmVhZGluZxgDIAEoCzIXLmxvYWRtb2R1bGUuTG9hZFJlYWRpbmdCCIi1",
-            "GAGQtRgBOgTA8xgBIloKDkxvYWRTdGF0dXNaR0xEEkgKFmxvYWRFdmVudEFu",
-            "ZFN0YXR1c1pHTEQYASABKAsyIi5sb2FkbW9kdWxlLkxvYWRFdmVudEFuZFN0",
-            "YXR1c1pHTERCBIC1GAEirAEKCkxvYWRTdGF0dXMSNAoLc3RhdHVzVmFsdWUY",
-            "ASABKAsyGS5jb21tb25tb2R1bGUuU3RhdHVzVmFsdWVCBIC1GAESNAoQaXNV",
-            "bmNvbnRyb2xsYWJsZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5Cb29sVmFs",
-            "dWUSMgoObG9hZFN0YXR1c1pHTEQYAyABKAsyGi5sb2FkbW9kdWxlLkxvYWRT",
-            "dGF0dXNaR0xEItEBChFMb2FkU3RhdHVzUHJvZmlsZRJAChFzdGF0dXNNZXNz",
-            "YWdlSW5mbxgBIAEoCzIfLmNvbW1vbm1vZHVsZS5TdGF0dXNNZXNzYWdlSW5m",
-            "b0IEgLUYARI+Cg5lbmVyZ3lDb25zdW1lchgCIAEoCzIcLmNvbW1vbm1vZHVs",
-            "ZS5FbmVyZ3lDb25zdW1lckIIiLUYAZC1GAESNAoKbG9hZFN0YXR1cxgDIAEo",
-            "CzIWLmxvYWRtb2R1bGUuTG9hZFN0YXR1c0IIiLUYAZC1GAE6BMDzGAFCfgoS",
-            "b3BlbmZtYi5sb2FkbW9kdWxlUAFaUWdpdGxhYi5jb20vb3BlbmZtYi9wc20v",
-            "b3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3RvYnVmL3YyL29wZW5m",
-            "bWIvbG9hZG1vZHVsZaoCEm9wZW5mbWIubG9hZG1vZHVsZWIGcHJvdG8z"));
+            "b25tb2R1bGUuUmVhZGluZ01NWFUSLgoLcmVhZGluZ01NREMYBSABKAsyGS5j",
+            "b21tb25tb2R1bGUuUmVhZGluZ01NREMi1gEKEkxvYWRSZWFkaW5nUHJvZmls",
+            "ZRJCChJyZWFkaW5nTWVzc2FnZUluZm8YASABKAsyIC5jb21tb25tb2R1bGUu",
+            "UmVhZGluZ01lc3NhZ2VJbmZvQgSAtRgBEj4KDmVuZXJneUNvbnN1bWVyGAIg",
+            "ASgLMhwuY29tbW9ubW9kdWxlLkVuZXJneUNvbnN1bWVyQgiItRgBkLUYARI2",
+            "Cgtsb2FkUmVhZGluZxgDIAEoCzIXLmxvYWRtb2R1bGUuTG9hZFJlYWRpbmdC",
+            "CIi1GAGQtRgBOgTA8xgBIloKDkxvYWRTdGF0dXNaR0xEEkgKFmxvYWRFdmVu",
+            "dEFuZFN0YXR1c1pHTEQYASABKAsyIi5sb2FkbW9kdWxlLkxvYWRFdmVudEFu",
+            "ZFN0YXR1c1pHTERCBIC1GAEirAEKCkxvYWRTdGF0dXMSNAoLc3RhdHVzVmFs",
+            "dWUYASABKAsyGS5jb21tb25tb2R1bGUuU3RhdHVzVmFsdWVCBIC1GAESNAoQ",
+            "aXNVbmNvbnRyb2xsYWJsZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5Cb29s",
+            "VmFsdWUSMgoObG9hZFN0YXR1c1pHTEQYAyABKAsyGi5sb2FkbW9kdWxlLkxv",
+            "YWRTdGF0dXNaR0xEItEBChFMb2FkU3RhdHVzUHJvZmlsZRJAChFzdGF0dXNN",
+            "ZXNzYWdlSW5mbxgBIAEoCzIfLmNvbW1vbm1vZHVsZS5TdGF0dXNNZXNzYWdl",
+            "SW5mb0IEgLUYARI+Cg5lbmVyZ3lDb25zdW1lchgCIAEoCzIcLmNvbW1vbm1v",
+            "ZHVsZS5FbmVyZ3lDb25zdW1lckIIiLUYAZC1GAESNAoKbG9hZFN0YXR1cxgD",
+            "IAEoCzIWLmxvYWRtb2R1bGUuTG9hZFN0YXR1c0IIiLUYAZC1GAE6BMDzGAFC",
+            "fgoSb3BlbmZtYi5sb2FkbW9kdWxlUAFaUWdpdGxhYi5jb20vb3BlbmZtYi9w",
+            "c20vb3BzL3Byb3RvYnVmL2dvLW9wZW5mbWItb3BzLXByb3RvYnVmL3YyL29w",
+            "ZW5mbWIvbG9hZG1vZHVsZaoCEm9wZW5mbWIubG9hZG1vZHVsZWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::openfmb.UmlReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::openfmb.commonmodule.CommonmoduleReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -108,7 +109,7 @@ namespace openfmb.loadmodule {
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadEventZGLD), global::openfmb.loadmodule.LoadEventZGLD.Parser, new[]{ "LoadEventAndStatusZGLD" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadEvent), global::openfmb.loadmodule.LoadEvent.Parser, new[]{ "EventValue", "LoadEventZGLD" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadEventProfile), global::openfmb.loadmodule.LoadEventProfile.Parser, new[]{ "EventMessageInfo", "EnergyConsumer", "LoadEvent" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadReading), global::openfmb.loadmodule.LoadReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadReading), global::openfmb.loadmodule.LoadReading.Parser, new[]{ "ConductingEquipmentTerminalReading", "PhaseMMTN", "ReadingMMTR", "ReadingMMXU", "ReadingMMDC" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadReadingProfile), global::openfmb.loadmodule.LoadReadingProfile.Parser, new[]{ "ReadingMessageInfo", "EnergyConsumer", "LoadReading" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadStatusZGLD), global::openfmb.loadmodule.LoadStatusZGLD.Parser, new[]{ "LoadEventAndStatusZGLD" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::openfmb.loadmodule.LoadStatus), global::openfmb.loadmodule.LoadStatus.Parser, new[]{ "StatusValue", "IsUncontrollable", "LoadStatusZGLD" }, null, null, null, null),
@@ -122,6 +123,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadPoint : pb::IMessage<LoadPoint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -458,7 +460,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -515,7 +521,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -571,6 +581,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Curve shape setting (FC=SP) (CSG_SP)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadCSG : pb::IMessage<LoadCSG>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -718,7 +729,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -737,7 +752,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -755,6 +774,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// OpenFMB specialization for control schedule using:  LN: Schedule   Name: FSCH
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadControlScheduleFSCH : pb::IMessage<LoadControlScheduleFSCH>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -916,7 +936,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -938,7 +962,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -959,6 +987,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Specialized FSCC 61850 class.  LN: Schedule controller   Name: FSCC
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadControlFSCC : pb::IMessage<LoadControlFSCC>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1155,7 +1184,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1184,7 +1217,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1212,6 +1249,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load control
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadControl : pb::IMessage<LoadControl>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1443,7 +1481,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1479,7 +1521,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1514,6 +1560,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load control profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadControlProfile : pb::IMessage<LoadControlProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1745,7 +1792,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1781,7 +1832,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1816,6 +1871,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Point definition (Point)
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadPointStatus : pb::IMessage<LoadPointStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2117,7 +2173,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2167,7 +2227,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2216,6 +2280,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Specialized 61850 ZGLD class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadEventAndStatusZGLD : pb::IMessage<LoadEventAndStatusZGLD>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2482,7 +2547,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2525,7 +2594,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2567,6 +2640,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Specialized 61850 ZGLD LN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadEventZGLD : pb::IMessage<LoadEventZGLD>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2728,7 +2802,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2750,7 +2828,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2771,6 +2853,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load event
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadEvent : pb::IMessage<LoadEvent>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2967,7 +3050,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2996,7 +3083,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3024,6 +3115,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load event profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadEventProfile : pb::IMessage<LoadEventProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3255,7 +3347,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3291,7 +3387,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3326,6 +3426,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load reading value
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadReading : pb::IMessage<LoadReading>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3364,6 +3465,7 @@ namespace openfmb.loadmodule {
       phaseMMTN_ = other.phaseMMTN_ != null ? other.phaseMMTN_.Clone() : null;
       readingMMTR_ = other.readingMMTR_ != null ? other.readingMMTR_.Clone() : null;
       readingMMXU_ = other.readingMMXU_ != null ? other.readingMMXU_.Clone() : null;
+      readingMMDC_ = other.readingMMDC_ != null ? other.readingMMDC_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3433,6 +3535,21 @@ namespace openfmb.loadmodule {
       }
     }
 
+    /// <summary>Field number for the "readingMMDC" field.</summary>
+    public const int ReadingMMDCFieldNumber = 5;
+    private global::openfmb.commonmodule.ReadingMMDC readingMMDC_;
+    /// <summary>
+    /// MISSING DOCUMENTATION!!!
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::openfmb.commonmodule.ReadingMMDC ReadingMMDC {
+      get { return readingMMDC_; }
+      set {
+        readingMMDC_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3452,6 +3569,7 @@ namespace openfmb.loadmodule {
       if (!object.Equals(PhaseMMTN, other.PhaseMMTN)) return false;
       if (!object.Equals(ReadingMMTR, other.ReadingMMTR)) return false;
       if (!object.Equals(ReadingMMXU, other.ReadingMMXU)) return false;
+      if (!object.Equals(ReadingMMDC, other.ReadingMMDC)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3463,6 +3581,7 @@ namespace openfmb.loadmodule {
       if (phaseMMTN_ != null) hash ^= PhaseMMTN.GetHashCode();
       if (readingMMTR_ != null) hash ^= ReadingMMTR.GetHashCode();
       if (readingMMXU_ != null) hash ^= ReadingMMXU.GetHashCode();
+      if (readingMMDC_ != null) hash ^= ReadingMMDC.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3497,6 +3616,10 @@ namespace openfmb.loadmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3523,6 +3646,10 @@ namespace openfmb.loadmodule {
         output.WriteRawTag(34);
         output.WriteMessage(ReadingMMXU);
       }
+      if (readingMMDC_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ReadingMMDC);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3544,6 +3671,9 @@ namespace openfmb.loadmodule {
       }
       if (readingMMXU_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMXU);
+      }
+      if (readingMMDC_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReadingMMDC);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -3581,6 +3711,12 @@ namespace openfmb.loadmodule {
         }
         ReadingMMXU.MergeFrom(other.ReadingMMXU);
       }
+      if (other.readingMMDC_ != null) {
+        if (readingMMDC_ == null) {
+          ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+        }
+        ReadingMMDC.MergeFrom(other.ReadingMMDC);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -3592,7 +3728,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3624,6 +3764,13 @@ namespace openfmb.loadmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     #endif
@@ -3635,7 +3782,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3667,6 +3818,13 @@ namespace openfmb.loadmodule {
             input.ReadMessage(ReadingMMXU);
             break;
           }
+          case 42: {
+            if (readingMMDC_ == null) {
+              ReadingMMDC = new global::openfmb.commonmodule.ReadingMMDC();
+            }
+            input.ReadMessage(ReadingMMDC);
+            break;
+          }
         }
       }
     }
@@ -3677,6 +3835,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load reading profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadReadingProfile : pb::IMessage<LoadReadingProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3908,7 +4067,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3944,7 +4107,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3979,6 +4146,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Specialized 61850 ZGLD LN class
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadStatusZGLD : pb::IMessage<LoadStatusZGLD>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4140,7 +4308,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4162,7 +4334,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4183,6 +4359,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load status
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadStatus : pb::IMessage<LoadStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4413,7 +4590,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4449,7 +4630,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -4484,6 +4669,7 @@ namespace openfmb.loadmodule {
   /// <summary>
   /// Load status profile
   /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoadStatusProfile : pb::IMessage<LoadStatusProfile>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -4715,7 +4901,11 @@ namespace openfmb.loadmodule {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -4751,7 +4941,11 @@ namespace openfmb.loadmodule {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-        switch(tag) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
